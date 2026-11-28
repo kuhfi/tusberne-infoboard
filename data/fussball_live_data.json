@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T19:30:17+01:00",
+  "generated_at": "2026-11-28T21:10:15+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -1269,6 +1269,16 @@
         },
         {
           "place": 5,
+          "team": "GW Eimsbüttel 1.C-Jun. (A1)",
+          "games": 8,
+          "won": 4,
+          "draw": 1,
+          "lost": 3,
+          "goals": "22:13",
+          "points": 13
+        },
+        {
+          "place": 6,
           "team": "VfL 93 2.C-Jun. (A2)",
           "games": 8,
           "won": 4,
@@ -1276,16 +1286,6 @@
           "lost": 3,
           "goals": "28:23",
           "points": 13
-        },
-        {
-          "place": 6,
-          "team": "GW Eimsbüttel 1.C-Jun. (A1)",
-          "games": 7,
-          "won": 3,
-          "draw": 1,
-          "lost": 3,
-          "goals": "20:13",
-          "points": 10
         },
         {
           "place": 7,
@@ -1320,11 +1320,11 @@
         {
           "place": 10,
           "team": "Sasel 4.C-Jun. (A2)",
-          "games": 7,
+          "games": 8,
           "won": 0,
           "draw": 0,
-          "lost": 7,
-          "goals": "9:42",
+          "lost": 8,
+          "goals": "9:44",
           "points": 0
         }
       ]
