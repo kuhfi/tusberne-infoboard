@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T19:00:17+01:00",
+  "generated_at": "2026-11-28T19:30:17+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -941,15 +941,6 @@
       "display_name": "tus BERNE 1.B",
       "league_line": "B-Junioren Landesliga · U16-LL 04 · Saison 2026/27",
       "last_game": {
-        "date": "21.11.2026",
-        "time": "13:00",
-        "competition": "Landesliga",
-        "home": "tus BERNE 1.B-Jun. (J1)",
-        "away": "BU 2.B-Jun. (J1)",
-        "home_score": "3",
-        "away_score": "2"
-      },
-      "next_game": {
         "date": "28.11.2026",
         "time": "16:30",
         "competition": "Landesliga",
@@ -957,6 +948,15 @@
         "away": "tus BERNE 1.B-Jun. (J1)",
         "home_score": "2",
         "away_score": "2"
+      },
+      "next_game": {
+        "date": "06.12.2026",
+        "time": "15:00",
+        "competition": "Landesliga",
+        "home": "tus BERNE 1.B-Jun. (J1)",
+        "away": "Curslack-Neuengamme 1.B-Jun. (J1)",
+        "home_score": null,
+        "away_score": null
       },
       "table": [
         {
