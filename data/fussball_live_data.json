@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:00:16+01:00",
+  "generated_at": "2026-11-29T16:10:22+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -251,11 +251,11 @@
         {
           "place": 5,
           "team": "HSV 5.Hr.",
-          "games": 15,
+          "games": 16,
           "won": 9,
           "draw": 3,
-          "lost": 3,
-          "goals": "63:25",
+          "lost": 4,
+          "goals": "64:27",
           "points": 30
         },
         {
@@ -280,6 +280,16 @@
         },
         {
           "place": 8,
+          "team": "Sasel 4.Hr.",
+          "games": 16,
+          "won": 8,
+          "draw": 2,
+          "lost": 6,
+          "goals": "49:46",
+          "points": 26
+        },
+        {
+          "place": 9,
           "team": "Farmsen 2.Hr.",
           "games": 15,
           "won": 7,
@@ -287,16 +297,6 @@
           "lost": 5,
           "goals": "56:34",
           "points": 24
-        },
-        {
-          "place": 9,
-          "team": "Sasel 4.Hr.",
-          "games": 15,
-          "won": 7,
-          "draw": 2,
-          "lost": 6,
-          "goals": "47:45",
-          "points": 23
         },
         {
           "place": 10,
