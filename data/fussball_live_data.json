@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:00:16+01:00",
+  "generated_at": "2026-11-29T19:20:14+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -85,22 +85,22 @@
         },
         {
           "place": 7,
+          "team": "Harksheide 2.Hr.",
+          "games": 16,
+          "won": 6,
+          "draw": 4,
+          "lost": 6,
+          "goals": "32:34",
+          "points": 22
+        },
+        {
+          "place": 8,
           "team": "VfL 93 1.Hr.",
           "games": 13,
           "won": 6,
           "draw": 3,
           "lost": 4,
           "goals": "32:19",
-          "points": 21
-        },
-        {
-          "place": 8,
-          "team": "Harksheide 2.Hr.",
-          "games": 15,
-          "won": 6,
-          "draw": 3,
-          "lost": 6,
-          "goals": "31:33",
           "points": 21
         },
         {
@@ -116,12 +116,12 @@
         {
           "place": 10,
           "team": "Croatia 1.Hr.",
-          "games": 15,
+          "games": 16,
           "won": 5,
-          "draw": 2,
+          "draw": 3,
           "lost": 8,
-          "goals": "32:41",
-          "points": 17
+          "goals": "33:42",
+          "points": 18
         },
         {
           "place": 11,
