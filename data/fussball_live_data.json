@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:30:16+01:00",
+  "generated_at": "2026-11-29T15:00:15+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -19,8 +19,8 @@
         "competition": "Bezirksliga",
         "home": "tus BERNE 1.Hr.",
         "away": "SV Groß Borstel 1.Hr.",
-        "home_score": null,
-        "away_score": null
+        "home_score": "0",
+        "away_score": "4"
       },
       "table": [
         {
@@ -45,6 +45,16 @@
         },
         {
           "place": 3,
+          "team": "SV Groß Borstel 1.Hr.",
+          "games": 15,
+          "won": 8,
+          "draw": 4,
+          "lost": 3,
+          "goals": "39:26",
+          "points": 28
+        },
+        {
+          "place": 4,
           "team": "Duvenstedt 1.Hr.",
           "games": 14,
           "won": 8,
@@ -52,16 +62,6 @@
           "lost": 4,
           "goals": "44:35",
           "points": 26
-        },
-        {
-          "place": 4,
-          "team": "SV Groß Borstel 1.Hr.",
-          "games": 14,
-          "won": 7,
-          "draw": 4,
-          "lost": 3,
-          "goals": "35:26",
-          "points": 25
         },
         {
           "place": 5,
@@ -156,11 +156,11 @@
         {
           "place": 14,
           "team": "tus BERNE 1.Hr.",
-          "games": 13,
+          "games": 14,
           "won": 4,
           "draw": 0,
-          "lost": 9,
-          "goals": "20:45",
+          "lost": 10,
+          "goals": "20:49",
           "points": 12
         },
         {
@@ -522,19 +522,19 @@
         "competition": "Landesliga",
         "home": "Billstedt-Horn 1.Ü40",
         "away": "tus BERNE 1.Ü40",
-        "home_score": null,
-        "away_score": null
+        "home_score": "1",
+        "away_score": "9"
       },
       "table": [
         {
           "place": 1,
           "team": "tus BERNE 1.Ü40",
-          "games": 8,
-          "won": 8,
+          "games": 9,
+          "won": 9,
           "draw": 0,
           "lost": 0,
-          "goals": "46:8",
-          "points": 24
+          "goals": "55:9",
+          "points": 27
         },
         {
           "place": 2,
@@ -598,22 +598,22 @@
         },
         {
           "place": 8,
-          "team": "Billstedt-Horn 1.Ü40",
-          "games": 8,
-          "won": 3,
-          "draw": 0,
-          "lost": 5,
-          "goals": "16:26",
-          "points": 9
-        },
-        {
-          "place": 9,
           "team": "Tonndorf-Lohe/​Condor 1.Ü40 SG",
           "games": 9,
           "won": 3,
           "draw": 0,
           "lost": 6,
           "goals": "13:23",
+          "points": 9
+        },
+        {
+          "place": 9,
+          "team": "Billstedt-Horn 1.Ü40",
+          "games": 9,
+          "won": 3,
+          "draw": 0,
+          "lost": 6,
+          "goals": "17:35",
           "points": 9
         },
         {
