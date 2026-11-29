@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T10:40:16+01:00",
+  "generated_at": "2026-11-29T10:50:16+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -393,6 +393,16 @@
       "table": [
         {
           "place": 1,
+          "team": "Eilbek 1.Ü32",
+          "games": 9,
+          "won": 6,
+          "draw": 1,
+          "lost": 2,
+          "goals": "11:5",
+          "points": 19
+        },
+        {
+          "place": 2,
           "team": "Poppenbüttel 1.Ü32",
           "games": 8,
           "won": 5,
@@ -402,23 +412,13 @@
           "points": 17
         },
         {
-          "place": 2,
-          "team": "Eilbek 1.Ü32",
-          "games": 8,
-          "won": 5,
-          "draw": 1,
-          "lost": 2,
-          "goals": "9:5",
-          "points": 16
-        },
-        {
           "place": 3,
           "team": "Bergstedt 1.Ü32",
-          "games": 7,
+          "games": 8,
           "won": 4,
           "draw": 2,
-          "lost": 1,
-          "goals": "16:6",
+          "lost": 2,
+          "goals": "16:8",
           "points": 14
         },
         {
