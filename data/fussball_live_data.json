@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:10:15+01:00",
+  "generated_at": "2026-11-29T13:20:16+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -1096,6 +1096,16 @@
         },
         {
           "place": 2,
+          "team": "BU 4.B-Jun. (J2)",
+          "games": 8,
+          "won": 6,
+          "draw": 1,
+          "lost": 1,
+          "goals": "47:24",
+          "points": 19
+        },
+        {
+          "place": 3,
           "team": "UH-Adler 2.B-Jun. (J1)",
           "games": 7,
           "won": 6,
@@ -1105,23 +1115,13 @@
           "points": 18
         },
         {
-          "place": 3,
+          "place": 4,
           "team": "GW Eimsbüttel 2.B-Jun. (J2)",
           "games": 7,
           "won": 5,
           "draw": 1,
           "lost": 1,
           "goals": "46:12",
-          "points": 16
-        },
-        {
-          "place": 4,
-          "team": "BU 4.B-Jun. (J2)",
-          "games": 7,
-          "won": 5,
-          "draw": 1,
-          "lost": 1,
-          "goals": "42:23",
           "points": 16
         },
         {
@@ -1177,11 +1177,11 @@
         {
           "place": 10,
           "team": "Glashütte 2.B-Jun. (J2)",
-          "games": 7,
+          "games": 8,
           "won": 1,
           "draw": 2,
-          "lost": 4,
-          "goals": "11:23",
+          "lost": 5,
+          "goals": "12:28",
           "points": 5
         },
         {
