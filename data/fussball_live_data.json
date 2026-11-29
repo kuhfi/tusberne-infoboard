@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:10:15+01:00",
+  "generated_at": "2026-11-29T14:30:16+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -1374,23 +1374,23 @@
         },
         {
           "place": 3,
-          "team": "TuS Hamburg 2.C-Jun. (A1)",
-          "games": 5,
+          "team": "Poppenbüttel 3.C-Jun. (A2)",
+          "games": 6,
           "won": 2,
-          "draw": 1,
+          "draw": 2,
           "lost": 2,
-          "goals": "9:13",
-          "points": 7
+          "goals": "22:23",
+          "points": 8
         },
         {
           "place": 4,
-          "team": "Poppenbüttel 3.C-Jun. (A2)",
-          "games": 5,
-          "won": 1,
-          "draw": 2,
-          "lost": 2,
-          "goals": "15:18",
-          "points": 5
+          "team": "TuS Hamburg 2.C-Jun. (A1)",
+          "games": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "goals": "14:20",
+          "points": 7
         },
         {
           "place": 5,
