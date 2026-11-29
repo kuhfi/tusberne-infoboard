@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-29T15:30:15+01:00",
+  "generated_at": "2026-11-29T15:40:15+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
       "league_line": "Herren Bezirksliga · BZL 02 · Saison 2026/27",
       "last_game": {
-        "date": "22.11.2026",
+        "date": "29.11.2026",
         "time": "12:30",
         "competition": "Bezirksliga",
         "home": "tus BERNE 1.Hr.",
-        "away": "Duvenstedt 1.Hr.",
-        "home_score": "1",
-        "away_score": "8"
+        "away": "SV Groß Borstel 1.Hr.",
+        "home_score": "0",
+        "away_score": "4"
       },
       "next_game": {
         "date": "06.12.2026",
@@ -982,6 +982,16 @@
         },
         {
           "place": 3,
+          "team": "Vorw. Wacker 2.B-Jun. (J1)",
+          "games": 8,
+          "won": 5,
+          "draw": 2,
+          "lost": 1,
+          "goals": "35:16",
+          "points": 17
+        },
+        {
+          "place": 4,
           "team": "BU 2.B-Jun. (J1)",
           "games": 8,
           "won": 5,
@@ -989,16 +999,6 @@
           "lost": 3,
           "goals": "23:16",
           "points": 15
-        },
-        {
-          "place": 4,
-          "team": "Vorw. Wacker 2.B-Jun. (J1)",
-          "games": 7,
-          "won": 4,
-          "draw": 2,
-          "lost": 1,
-          "goals": "29:15",
-          "points": 14
         },
         {
           "place": 5,
@@ -1043,11 +1043,11 @@
         {
           "place": 9,
           "team": "Curslack-Neuengamme 1.B-Jun. (J1)",
-          "games": 7,
+          "games": 8,
           "won": 0,
           "draw": 1,
-          "lost": 6,
-          "goals": "8:25",
+          "lost": 7,
+          "goals": "9:31",
           "points": 1
         },
         {
