@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:00:30+01:00",
+  "generated_at": "2026-11-29T12:20:16+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -1085,6 +1085,16 @@
       "table": [
         {
           "place": 1,
+          "team": "Meiendorf 1.B-Jun. (J1)",
+          "games": 8,
+          "won": 6,
+          "draw": 1,
+          "lost": 1,
+          "goals": "57:9",
+          "points": 19
+        },
+        {
+          "place": 2,
           "team": "UH-Adler 2.B-Jun. (J1)",
           "games": 7,
           "won": 6,
@@ -1092,16 +1102,6 @@
           "lost": 1,
           "goals": "58:11",
           "points": 18
-        },
-        {
-          "place": 2,
-          "team": "Meiendorf 1.B-Jun. (J1)",
-          "games": 7,
-          "won": 5,
-          "draw": 1,
-          "lost": 1,
-          "goals": "44:9",
-          "points": 16
         },
         {
           "place": 3,
@@ -1156,11 +1156,11 @@
         {
           "place": 8,
           "team": "Condor 3.B-Jun. (J1)",
-          "games": 7,
+          "games": 8,
           "won": 2,
           "draw": 2,
-          "lost": 3,
-          "goals": "20:14",
+          "lost": 4,
+          "goals": "20:27",
           "points": 8
         },
         {
