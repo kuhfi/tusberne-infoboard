@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:50:16+01:00",
+  "generated_at": "2026-11-29T17:10:15+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -45,6 +45,16 @@
         },
         {
           "place": 3,
+          "team": "Duvenstedt 1.Hr.",
+          "games": 15,
+          "won": 9,
+          "draw": 2,
+          "lost": 4,
+          "goals": "47:35",
+          "points": 29
+        },
+        {
+          "place": 4,
           "team": "SV Groß Borstel 1.Hr.",
           "games": 15,
           "won": 8,
@@ -52,16 +62,6 @@
           "lost": 3,
           "goals": "39:26",
           "points": 28
-        },
-        {
-          "place": 4,
-          "team": "Duvenstedt 1.Hr.",
-          "games": 14,
-          "won": 8,
-          "draw": 2,
-          "lost": 4,
-          "goals": "44:35",
-          "points": 26
         },
         {
           "place": 5,
@@ -106,11 +106,11 @@
         {
           "place": 9,
           "team": "HEBC 2.Hr.",
-          "games": 15,
+          "games": 16,
           "won": 5,
           "draw": 4,
-          "lost": 6,
-          "goals": "36:38",
+          "lost": 7,
+          "goals": "36:41",
           "points": 19
         },
         {
@@ -270,6 +270,16 @@
         },
         {
           "place": 7,
+          "team": "Farmsen 2.Hr.",
+          "games": 16,
+          "won": 8,
+          "draw": 3,
+          "lost": 5,
+          "goals": "58:34",
+          "points": 27
+        },
+        {
+          "place": 8,
           "team": "Nordlichter im NSV 2.Hr.",
           "games": 15,
           "won": 8,
@@ -279,7 +289,7 @@
           "points": 27
         },
         {
-          "place": 8,
+          "place": 9,
           "team": "Sasel 4.Hr.",
           "games": 16,
           "won": 8,
@@ -287,16 +297,6 @@
           "lost": 6,
           "goals": "49:46",
           "points": 26
-        },
-        {
-          "place": 9,
-          "team": "Farmsen 2.Hr.",
-          "games": 15,
-          "won": 7,
-          "draw": 3,
-          "lost": 5,
-          "goals": "56:34",
-          "points": 24
         },
         {
           "place": 10,
@@ -331,11 +331,11 @@
         {
           "place": 13,
           "team": "Condor 4.Hr.",
-          "games": 15,
+          "games": 16,
           "won": 1,
           "draw": 2,
-          "lost": 12,
-          "goals": "17:72",
+          "lost": 13,
+          "goals": "17:74",
           "points": 5
         },
         {
