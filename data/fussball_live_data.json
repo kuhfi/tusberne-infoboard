@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:00:16+01:00",
+  "generated_at": "2026-11-29T13:10:15+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -808,6 +808,16 @@
         },
         {
           "place": 2,
+          "team": "Sternschanze 2.A-Jun. (J1)",
+          "games": 10,
+          "won": 8,
+          "draw": 1,
+          "lost": 1,
+          "goals": "46:16",
+          "points": 25
+        },
+        {
+          "place": 3,
           "team": "Niendorf 2.A-Jun. (J1)",
           "games": 10,
           "won": 7,
@@ -815,16 +825,6 @@
           "lost": 1,
           "goals": "36:11",
           "points": 23
-        },
-        {
-          "place": 3,
-          "team": "Sternschanze 2.A-Jun. (J1)",
-          "games": 9,
-          "won": 7,
-          "draw": 1,
-          "lost": 1,
-          "goals": "39:15",
-          "points": 22
         },
         {
           "place": 4,
@@ -889,11 +889,11 @@
         {
           "place": 10,
           "team": "Teutonia 05 3.A-Jun. (J2)",
-          "games": 8,
+          "games": 9,
           "won": 3,
           "draw": 1,
-          "lost": 4,
-          "goals": "26:22",
+          "lost": 5,
+          "goals": "27:29",
           "points": 10
         },
         {
