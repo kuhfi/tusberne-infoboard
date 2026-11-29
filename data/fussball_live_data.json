@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:20:16+01:00",
+  "generated_at": "2026-11-29T13:40:15+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -1430,6 +1430,16 @@
       "table": [
         {
           "place": 1,
+          "team": "Walddörfer 2.C-Jun. (J1)",
+          "games": 7,
+          "won": 6,
+          "draw": 0,
+          "lost": 1,
+          "goals": "37:12",
+          "points": 18
+        },
+        {
+          "place": 2,
           "team": "Bramfeld 2.C-Jun. (J1)",
           "games": 6,
           "won": 6,
@@ -1437,16 +1447,6 @@
           "lost": 0,
           "goals": "33:10",
           "points": 18
-        },
-        {
-          "place": 2,
-          "team": "Walddörfer 2.C-Jun. (J1)",
-          "games": 6,
-          "won": 5,
-          "draw": 0,
-          "lost": 1,
-          "goals": "29:7",
-          "points": 15
         },
         {
           "place": 3,
@@ -1471,11 +1471,11 @@
         {
           "place": 5,
           "team": "Sperber 1.C-Jun. (J1)",
-          "games": 6,
+          "games": 7,
           "won": 3,
           "draw": 0,
-          "lost": 3,
-          "goals": "22:21",
+          "lost": 4,
+          "goals": "27:29",
           "points": 9
         },
         {
