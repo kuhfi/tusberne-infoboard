@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T06:31:35+01:00",
+  "generated_at": "2026-11-30T09:21:39+01:00",
   "period": {
     "weeks": [
       {
@@ -76,26 +76,14 @@
     },
     {
       "date": "2026-12-06",
-      "time": "12:30",
-      "kind": "Meisterschaft",
-      "league": "Landesliga",
-      "home": "tus BERNE 1.Ü40",
-      "away": "Tonndorf-Lohe/​Condor 1.Ü40 SG",
-      "home_cabin": "2",
-      "guest_cabin": "4",
-      "sr_cabin": "SR2",
-      "festival": false
-    },
-    {
-      "date": "2026-12-06",
       "time": "15:00",
       "kind": "Meisterschaft",
       "league": "Landesliga",
       "home": "tus BERNE 1.B (J1)",
       "away": "Curslack-Neuengamme 1.B (J1)",
-      "home_cabin": "1",
-      "guest_cabin": "3",
-      "sr_cabin": "SR1",
+      "home_cabin": "2",
+      "guest_cabin": "4",
+      "sr_cabin": "SR2",
       "festival": false
     },
     {
@@ -105,9 +93,9 @@
       "league": "Kreisliga",
       "home": "tus BERNE 2.C (A2)",
       "away": "DUWO 08 1.C (A1)",
-      "home_cabin": "2",
-      "guest_cabin": "4",
-      "sr_cabin": "SR2",
+      "home_cabin": "1",
+      "guest_cabin": "3",
+      "sr_cabin": "SR1",
       "festival": false
     },
     {
