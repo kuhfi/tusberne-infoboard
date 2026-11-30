@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T09:30:46+01:00",
+  "generated_at": "2026-11-30T10:11:49+01:00",
   "period": {
     "weeks": [
       {
@@ -21,21 +21,9 @@
       "league": "Landesliga",
       "home": "tus BERNE 1.Ü32",
       "away": "Alstertal-Langenhorn 1.Ü32",
-      "home_cabin": "2",
+      "home_cabin": "1",
       "guest_cabin": "3",
       "sr_cabin": "SR1",
-      "festival": false
-    },
-    {
-      "date": "2026-12-05",
-      "time": "13:00",
-      "kind": "Meisterschaft",
-      "league": "Kreisliga",
-      "home": "tus BERNE 2.B (J2)",
-      "away": "GW Eimsbüttel 2.B (J2)",
-      "home_cabin": "1",
-      "guest_cabin": "4",
-      "sr_cabin": "SR2",
       "festival": false
     },
     {
@@ -46,8 +34,8 @@
       "home": "tus BERNE 3.Hr.",
       "away": "Poppenbüttel 2.Hr.",
       "home_cabin": "2",
-      "guest_cabin": "3",
-      "sr_cabin": "SR1",
+      "guest_cabin": "4",
+      "sr_cabin": "SR2",
       "festival": false
     },
     {
@@ -57,9 +45,9 @@
       "league": "Bezirksfreundschaftsspiele",
       "home": "tus BERNE 1.D (A1)",
       "away": "Niedersachsen Döhren",
-      "home_cabin": "2",
-      "guest_cabin": "4",
-      "sr_cabin": "SR2",
+      "home_cabin": "1",
+      "guest_cabin": "3",
+      "sr_cabin": "SR1",
       "festival": false
     },
     {
