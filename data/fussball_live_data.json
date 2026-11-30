@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T09:50:17+01:00",
+  "generated_at": "2026-11-30T11:30:21+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -657,9 +657,8 @@
         "competition": "Kreisklasse",
         "home": "Düneberg 1.Ü50",
         "away": "tus BERNE 1.Ü50",
-        "home_score": null,
-        "away_score": null,
-        "status": "NICHTANTRITT GAST"
+        "home_score": "3",
+        "away_score": "0"
       },
       "next_game": {
         "date": "06.12.2026",
@@ -713,6 +712,16 @@
         },
         {
           "place": 5,
+          "team": "Düneberg 1.Ü50",
+          "games": 8,
+          "won": 4,
+          "draw": 1,
+          "lost": 3,
+          "goals": "13:12",
+          "points": 13
+        },
+        {
+          "place": 6,
           "team": "SC V. M./​ Alteng./​ Cursl.-N. 1.Ü50 SG",
           "games": 7,
           "won": 4,
@@ -722,24 +731,14 @@
           "points": 12
         },
         {
-          "place": 6,
+          "place": 7,
           "team": "tus BERNE 1.Ü50",
-          "games": 6,
+          "games": 7,
           "won": 4,
           "draw": 0,
-          "lost": 2,
-          "goals": "16:13",
-          "points": 12
-        },
-        {
-          "place": 7,
-          "team": "Düneberg 1.Ü50",
-          "games": 7,
-          "won": 3,
-          "draw": 1,
           "lost": 3,
-          "goals": "10:12",
-          "points": 10
+          "goals": "16:16",
+          "points": 12
         },
         {
           "place": 8,
