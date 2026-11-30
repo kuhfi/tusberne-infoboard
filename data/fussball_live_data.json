@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:30:21+01:00",
+  "generated_at": "2026-11-30T11:40:17+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -1105,6 +1105,16 @@
         },
         {
           "place": 3,
+          "team": "GW Eimsbüttel 2.B-Jun. (J2)",
+          "games": 8,
+          "won": 6,
+          "draw": 1,
+          "lost": 1,
+          "goals": "49:12",
+          "points": 19
+        },
+        {
+          "place": 4,
           "team": "BU 4.B-Jun. (J2)",
           "games": 8,
           "won": 6,
@@ -1112,16 +1122,6 @@
           "lost": 1,
           "goals": "47:24",
           "points": 19
-        },
-        {
-          "place": 4,
-          "team": "GW Eimsbüttel 2.B-Jun. (J2)",
-          "games": 7,
-          "won": 5,
-          "draw": 1,
-          "lost": 1,
-          "goals": "46:12",
-          "points": 16
         },
         {
           "place": 5,
@@ -1146,11 +1146,11 @@
         {
           "place": 7,
           "team": "Bramfeld 1.B-Jun. (J1)",
-          "games": 7,
+          "games": 8,
           "won": 2,
           "draw": 3,
-          "lost": 2,
-          "goals": "18:28",
+          "lost": 3,
+          "goals": "18:31",
           "points": 9
         },
         {
@@ -1429,22 +1429,22 @@
       "table": [
         {
           "place": 1,
+          "team": "Bramfeld 2.C-Jun. (J1)",
+          "games": 7,
+          "won": 7,
+          "draw": 0,
+          "lost": 0,
+          "goals": "36:10",
+          "points": 21
+        },
+        {
+          "place": 2,
           "team": "Walddörfer 2.C-Jun. (J1)",
           "games": 7,
           "won": 6,
           "draw": 0,
           "lost": 1,
           "goals": "37:12",
-          "points": 18
-        },
-        {
-          "place": 2,
-          "team": "Bramfeld 2.C-Jun. (J1)",
-          "games": 6,
-          "won": 6,
-          "draw": 0,
-          "lost": 0,
-          "goals": "33:10",
           "points": 18
         },
         {
@@ -1490,11 +1490,11 @@
         {
           "place": 7,
           "team": "Duvenstedt 1.C-Jun. (J1)",
-          "games": 6,
+          "games": 7,
           "won": 1,
           "draw": 0,
-          "lost": 5,
-          "goals": "6:31",
+          "lost": 6,
+          "goals": "6:34",
           "points": 3
         },
         {
@@ -1683,6 +1683,16 @@
         },
         {
           "place": 2,
+          "team": "Germania 1.D-Jun. (J1)",
+          "games": 2,
+          "won": 1,
+          "draw": 0,
+          "lost": 1,
+          "goals": "7:5",
+          "points": 3
+        },
+        {
+          "place": 3,
           "team": "tus BERNE 2.D-Jun. (J1)",
           "games": 2,
           "won": 1,
@@ -1692,23 +1702,13 @@
           "points": 3
         },
         {
-          "place": 3,
-          "team": "Germania 1.D-Jun. (J1)",
-          "games": 1,
-          "won": 0,
-          "draw": 0,
-          "lost": 1,
-          "goals": "4:5",
-          "points": 0
-        },
-        {
           "place": 4,
           "team": "Sasel 13.D-Jun. (J7)",
-          "games": 1,
+          "games": 2,
           "won": 0,
           "draw": 0,
-          "lost": 1,
-          "goals": "2:6",
+          "lost": 2,
+          "goals": "2:9",
           "points": 0
         }
       ]
