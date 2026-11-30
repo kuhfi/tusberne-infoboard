@@ -1,91 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T15:50:55+01:00",
+  "generated_at": "2026-11-30T06:31:35+01:00",
   "period": {
     "weeks": [
       {
-        "start": "2026-11-23",
-        "end": "2026-11-29"
-      },
-      {
         "start": "2026-11-30",
         "end": "2026-12-06"
+      },
+      {
+        "start": "2026-12-07",
+        "end": "2026-12-13"
       }
     ]
   },
   "games": [
-    {
-      "date": "2026-11-28",
-      "time": "09:00",
-      "kind": "Meisterschaft",
-      "league": "Kreisliga",
-      "home": "tus BERNE 3.C (J1)",
-      "away": "SV Groß Borstel 4.C (J2)",
-      "home_cabin": "2",
-      "guest_cabin": "3",
-      "sr_cabin": "SR1",
-      "festival": false
-    },
-    {
-      "date": "2026-11-28",
-      "time": "11:00",
-      "kind": "Meisterschaft",
-      "league": "Bezirksliga",
-      "home": "tus BERNE 1.C (A1)",
-      "away": "Bramfeld 1.C (A1)",
-      "home_cabin": "1",
-      "guest_cabin": "4",
-      "sr_cabin": "SR2",
-      "festival": false
-    },
-    {
-      "date": "2026-11-28",
-      "time": "13:00",
-      "kind": "Meisterschaft",
-      "league": "Landesliga",
-      "home": "tus BERNE 1.A (J1)",
-      "away": "Altona 93 2.A (J2)",
-      "home_cabin": "2",
-      "guest_cabin": "3",
-      "sr_cabin": "SR1",
-      "festival": false
-    },
-    {
-      "date": "2026-11-28",
-      "time": "15:00",
-      "kind": "Meisterschaft",
-      "league": "Kreisliga",
-      "home": "tus BERNE 2.B (J2)",
-      "away": "Blankenese 3.B (J3)",
-      "home_cabin": "1",
-      "guest_cabin": "4",
-      "sr_cabin": "SR2",
-      "festival": false
-    },
-    {
-      "date": "2026-11-29",
-      "time": "10:00",
-      "kind": "Meisterschaft",
-      "league": "Landesliga",
-      "home": "tus BERNE 2.D (J1)",
-      "away": "Rahlstedt 3.D (J1)",
-      "home_cabin": "1",
-      "guest_cabin": "3",
-      "sr_cabin": "SR1",
-      "festival": false
-    },
-    {
-      "date": "2026-11-29",
-      "time": "12:30",
-      "kind": "Meisterschaft",
-      "league": "Bezirksliga",
-      "home": "tus BERNE 1.Hr.",
-      "away": "SV Groß Borstel 1.Hr.",
-      "home_cabin": "2",
-      "guest_cabin": "4",
-      "sr_cabin": "SR2",
-      "festival": false
-    },
     {
       "date": "2026-12-05",
       "time": "11:00",
@@ -177,6 +105,30 @@
       "league": "Kreisliga",
       "home": "tus BERNE 2.C (A2)",
       "away": "DUWO 08 1.C (A1)",
+      "home_cabin": "2",
+      "guest_cabin": "4",
+      "sr_cabin": "SR2",
+      "festival": false
+    },
+    {
+      "date": "2026-12-12",
+      "time": "10:00",
+      "kind": "Meisterschaft",
+      "league": "Bezirksliga",
+      "home": "tus BERNE 7.D (J4)",
+      "away": "Sasel 5.D (J2)",
+      "home_cabin": "1",
+      "guest_cabin": "3",
+      "sr_cabin": "SR1",
+      "festival": false
+    },
+    {
+      "date": "2026-12-12",
+      "time": "12:00",
+      "kind": "Pokal",
+      "league": "Verbandspokal",
+      "home": "tus BERNE 1.A (J1)",
+      "away": "Nordlichter im NSV 1.A (J1)",
       "home_cabin": "2",
       "guest_cabin": "4",
       "sr_cabin": "SR2",
