@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T09:30:16+01:00",
+  "generated_at": "2026-11-30T09:40:17+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -658,8 +658,7 @@
         "home": "Düneberg 1.Ü50",
         "away": "tus BERNE 1.Ü50",
         "home_score": null,
-        "away_score": null,
-        "status": "NICHTANTRITT GAST"
+        "away_score": null
       },
       "next_game": {
         "date": "06.12.2026",
