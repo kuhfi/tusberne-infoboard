@@ -3,7 +3,7 @@
   "location_id": "berne",
   "location": "Sportplatz „Berner Allee“",
   "season": "Saison 2026/27",
-  "source_modified_at": "2026-11-24T07:59:49.030Z",
+  "source_modified_at": "2026-12-03T06:09:42.053Z",
   "days": [
     {
       "name": "Montag",
@@ -71,7 +71,7 @@
           "block": "Block 3",
           "time": "20:00–21:30",
           "front": [
-            "1. Herren"
+            "frei"
           ],
           "back": [
             "3. Herren"
