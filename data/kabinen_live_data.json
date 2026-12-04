@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T14:00:48+01:00",
+  "generated_at": "2026-12-04T16:01:31+01:00",
   "period": {
     "weeks": [
       {
@@ -120,18 +120,6 @@
       "home_cabin": "2",
       "guest_cabin": "4",
       "sr_cabin": "SR2",
-      "festival": false
-    },
-    {
-      "date": "2026-12-13",
-      "time": "13:00",
-      "kind": "Freundschaftsspiel",
-      "league": "Bezirksfreundschaftsspiele",
-      "home": "tus BERNE 1.C (A1)",
-      "away": "Bergstedt 1.C (A1)",
-      "home_cabin": "1",
-      "guest_cabin": "3",
-      "sr_cabin": "SR1",
       "festival": false
     }
   ],
