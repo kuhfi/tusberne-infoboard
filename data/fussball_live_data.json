@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:50:16+01:00",
+  "generated_at": "2026-12-04T21:20:16+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -444,16 +444,6 @@
         },
         {
           "place": 6,
-          "team": "Wellingsbüttel 1.Ü32",
-          "games": 8,
-          "won": 3,
-          "draw": 2,
-          "lost": 3,
-          "goals": "16:13",
-          "points": 11
-        },
-        {
-          "place": 7,
           "team": "Victoria 2.Ü32",
           "games": 7,
           "won": 3,
@@ -463,14 +453,24 @@
           "points": 11
         },
         {
+          "place": 7,
+          "team": "Wellingsbüttel 1.Ü32",
+          "games": 9,
+          "won": 3,
+          "draw": 2,
+          "lost": 4,
+          "goals": "18:17",
+          "points": 11
+        },
+        {
           "place": 8,
           "team": "BU 2.Ü32",
-          "games": 8,
-          "won": 2,
+          "games": 9,
+          "won": 3,
           "draw": 1,
           "lost": 5,
-          "goals": "9:16",
-          "points": 7
+          "goals": "13:18",
+          "points": 10
         },
         {
           "place": 9,
@@ -598,6 +598,16 @@
         },
         {
           "place": 8,
+          "team": "Voran Ohe 1.Ü40",
+          "games": 9,
+          "won": 3,
+          "draw": 1,
+          "lost": 5,
+          "goals": "16:27",
+          "points": 10
+        },
+        {
+          "place": 9,
           "team": "Tonndorf-Lohe/​Condor 1.Ü40 SG",
           "games": 9,
           "won": 3,
@@ -607,7 +617,7 @@
           "points": 9
         },
         {
-          "place": 9,
+          "place": 10,
           "team": "Billstedt-Horn 1.Ü40",
           "games": 9,
           "won": 3,
@@ -617,23 +627,13 @@
           "points": 9
         },
         {
-          "place": 10,
-          "team": "Voran Ohe 1.Ü40",
-          "games": 8,
-          "won": 2,
-          "draw": 1,
-          "lost": 5,
-          "goals": "13:25",
-          "points": 7
-        },
-        {
           "place": 11,
           "team": "Curslack-Neuengamme 1.Ü40",
-          "games": 8,
+          "games": 9,
           "won": 2,
           "draw": 1,
-          "lost": 5,
-          "goals": "10:23",
+          "lost": 6,
+          "goals": "12:26",
           "points": 7
         },
         {
