@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:40:16+01:00",
+  "generated_at": "2026-12-04T22:10:17+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -66,15 +66,25 @@
         {
           "place": 5,
           "team": "HSV 3.Hr.",
-          "games": 16,
-          "won": 6,
+          "games": 17,
+          "won": 7,
           "draw": 6,
           "lost": 4,
-          "goals": "42:27",
-          "points": 24
+          "goals": "46:27",
+          "points": 27
         },
         {
           "place": 6,
+          "team": "Harksheide 2.Hr.",
+          "games": 17,
+          "won": 7,
+          "draw": 4,
+          "lost": 6,
+          "goals": "34:35",
+          "points": 25
+        },
+        {
+          "place": 7,
           "team": "Sasel 2.Hr.",
           "games": 16,
           "won": 7,
@@ -82,16 +92,6 @@
           "lost": 4,
           "goals": "39:29",
           "points": 23
-        },
-        {
-          "place": 7,
-          "team": "Harksheide 2.Hr.",
-          "games": 16,
-          "won": 6,
-          "draw": 4,
-          "lost": 6,
-          "goals": "32:34",
-          "points": 22
         },
         {
           "place": 8,
@@ -116,21 +116,21 @@
         {
           "place": 10,
           "team": "Croatia 1.Hr.",
-          "games": 16,
+          "games": 17,
           "won": 5,
           "draw": 3,
-          "lost": 8,
-          "goals": "33:42",
+          "lost": 9,
+          "goals": "33:46",
           "points": 18
         },
         {
           "place": 11,
           "team": "Polonia 1.Hr.",
-          "games": 14,
+          "games": 15,
           "won": 4,
           "draw": 4,
-          "lost": 6,
-          "goals": "29:38",
+          "lost": 7,
+          "goals": "30:40",
           "points": 16
         },
         {
@@ -271,11 +271,11 @@
         {
           "place": 7,
           "team": "Farmsen 2.Hr.",
-          "games": 16,
+          "games": 17,
           "won": 8,
           "draw": 3,
-          "lost": 5,
-          "goals": "58:34",
+          "lost": 6,
+          "goals": "58:39",
           "points": 27
         },
         {
@@ -311,12 +311,12 @@
         {
           "place": 11,
           "team": "Friedrichsgabe 1.Hr.",
-          "games": 15,
-          "won": 5,
+          "games": 16,
+          "won": 6,
           "draw": 5,
           "lost": 5,
-          "goals": "44:30",
-          "points": 20
+          "goals": "49:30",
+          "points": 23
         },
         {
           "place": 12,
