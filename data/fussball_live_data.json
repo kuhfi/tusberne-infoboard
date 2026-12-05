@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:00:38+01:00",
+  "generated_at": "2026-12-05T18:30:16+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -826,12 +826,12 @@
         {
           "place": 4,
           "team": "Sasel 1.A-Jun. (J1)",
-          "games": 10,
-          "won": 6,
+          "games": 11,
+          "won": 7,
           "draw": 3,
           "lost": 1,
-          "goals": "28:9",
-          "points": 21
+          "goals": "37:9",
+          "points": 24
         },
         {
           "place": 5,
@@ -926,11 +926,11 @@
         {
           "place": 14,
           "team": "Walddörfer 3.A-Jun. (J2)",
-          "games": 10,
+          "games": 11,
           "won": 0,
           "draw": 0,
-          "lost": 10,
-          "goals": "7:71",
+          "lost": 11,
+          "goals": "7:80",
           "points": 0
         }
       ]
