@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:20:31+01:00",
+  "generated_at": "2026-12-05T15:30:28+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -75,6 +75,16 @@
         },
         {
           "place": 6,
+          "team": "Sasel 2.Hr.",
+          "games": 17,
+          "won": 8,
+          "draw": 5,
+          "lost": 4,
+          "goals": "41:30",
+          "points": 26
+        },
+        {
+          "place": 7,
           "team": "Harksheide 2.Hr.",
           "games": 17,
           "won": 7,
@@ -82,16 +92,6 @@
           "lost": 6,
           "goals": "34:35",
           "points": 25
-        },
-        {
-          "place": 7,
-          "team": "Sasel 2.Hr.",
-          "games": 16,
-          "won": 7,
-          "draw": 5,
-          "lost": 4,
-          "goals": "39:29",
-          "points": 23
         },
         {
           "place": 8,
@@ -146,11 +146,11 @@
         {
           "place": 13,
           "team": "Wellingsbüttel 1.Hr.",
-          "games": 15,
+          "games": 16,
           "won": 4,
           "draw": 4,
-          "lost": 7,
-          "goals": "33:35",
+          "lost": 8,
+          "goals": "34:37",
           "points": 13
         },
         {
