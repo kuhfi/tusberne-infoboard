@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:10:16+01:00",
+  "generated_at": "2026-12-05T21:00:16+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -1578,15 +1578,6 @@
       "display_name": "tus BERNE 1.D",
       "league_line": "D-Junioren Verbandsliga · U13-OL 02 Herbst · Saison 2026/27",
       "last_game": {
-        "date": "14.11.2026",
-        "time": "17:00",
-        "competition": "Bezirksfreundschaftsspiele",
-        "home": "tus BERNE 1.D-Jun. (A1)",
-        "away": "Rahlstedt 1.D-Jun. (A1)",
-        "home_score": "4",
-        "away_score": "2"
-      },
-      "next_game": {
         "date": "05.12.2026",
         "time": "18:00",
         "competition": "Bezirksfreundschaftsspiele",
@@ -1595,6 +1586,7 @@
         "home_score": null,
         "away_score": null
       },
+      "next_game": null,
       "table": [
         {
           "place": 1,
