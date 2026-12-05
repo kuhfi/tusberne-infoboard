@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:40:32+01:00",
+  "generated_at": "2026-12-05T15:50:20+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -1261,22 +1261,22 @@
         {
           "place": 4,
           "team": "Rahlstedt 3.C-Jun. (A2)",
-          "games": 8,
+          "games": 9,
           "won": 5,
           "draw": 1,
-          "lost": 2,
-          "goals": "26:11",
+          "lost": 3,
+          "goals": "26:12",
           "points": 16
         },
         {
           "place": 5,
           "team": "GW Eimsbüttel 1.C-Jun. (A1)",
-          "games": 8,
-          "won": 4,
+          "games": 9,
+          "won": 5,
           "draw": 1,
           "lost": 3,
-          "goals": "22:13",
-          "points": 13
+          "goals": "23:13",
+          "points": 16
         },
         {
           "place": 6,
