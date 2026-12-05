@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:30:17+01:00",
+  "generated_at": "2026-12-05T20:10:16+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -1673,12 +1673,12 @@
         {
           "place": 1,
           "team": "Rahlstedt 3.D-Jun. (J1)",
-          "games": 2,
-          "won": 2,
+          "games": 3,
+          "won": 3,
           "draw": 0,
           "lost": 0,
-          "goals": "13:4",
-          "points": 6
+          "goals": "20:8",
+          "points": 9
         },
         {
           "place": 2,
@@ -1703,11 +1703,11 @@
         {
           "place": 4,
           "team": "Sasel 13.D-Jun. (J7)",
-          "games": 2,
+          "games": 3,
           "won": 0,
           "draw": 0,
-          "lost": 2,
-          "goals": "2:9",
+          "lost": 3,
+          "goals": "6:16",
           "points": 0
         }
       ]
