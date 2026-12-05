@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:50:16+01:00",
+  "generated_at": "2026-12-05T13:10:33+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -992,22 +992,22 @@
         {
           "place": 4,
           "team": "BU 2.B-Jun. (J1)",
-          "games": 8,
+          "games": 9,
           "won": 5,
-          "draw": 0,
+          "draw": 1,
           "lost": 3,
-          "goals": "23:16",
-          "points": 15
+          "goals": "25:18",
+          "points": 16
         },
         {
           "place": 5,
           "team": "Rahlstedt 2.B-Jun. (J1)",
-          "games": 8,
+          "games": 9,
           "won": 4,
-          "draw": 1,
+          "draw": 2,
           "lost": 3,
-          "goals": "24:18",
-          "points": 13
+          "goals": "26:20",
+          "points": 14
         },
         {
           "place": 6,
@@ -1127,12 +1127,12 @@
         {
           "place": 5,
           "team": "Walddörfer 1.B-Jun. (J1)",
-          "games": 8,
-          "won": 5,
+          "games": 9,
+          "won": 6,
           "draw": 1,
           "lost": 2,
-          "goals": "26:17",
-          "points": 16
+          "goals": "33:20",
+          "points": 19
         },
         {
           "place": 6,
@@ -1147,11 +1147,11 @@
         {
           "place": 7,
           "team": "Bramfeld 1.B-Jun. (J1)",
-          "games": 8,
+          "games": 9,
           "won": 2,
           "draw": 3,
-          "lost": 3,
-          "goals": "18:31",
+          "lost": 4,
+          "goals": "21:38",
           "points": 9
         },
         {
