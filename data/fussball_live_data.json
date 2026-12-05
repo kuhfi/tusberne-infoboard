@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:30:16+01:00",
+  "generated_at": "2026-12-05T19:30:17+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -269,22 +269,22 @@
         },
         {
           "place": 7,
+          "team": "Nordlichter im NSV 2.Hr.",
+          "games": 16,
+          "won": 9,
+          "draw": 3,
+          "lost": 4,
+          "goals": "37:25",
+          "points": 30
+        },
+        {
+          "place": 8,
           "team": "Farmsen 2.Hr.",
           "games": 17,
           "won": 8,
           "draw": 3,
           "lost": 6,
           "goals": "58:39",
-          "points": 27
-        },
-        {
-          "place": 8,
-          "team": "Nordlichter im NSV 2.Hr.",
-          "games": 15,
-          "won": 8,
-          "draw": 3,
-          "lost": 4,
-          "goals": "32:22",
           "points": 27
         },
         {
@@ -300,11 +300,11 @@
         {
           "place": 10,
           "team": "Bramfeld 4.Hr.",
-          "games": 16,
+          "games": 17,
           "won": 8,
           "draw": 0,
-          "lost": 8,
-          "goals": "36:66",
+          "lost": 9,
+          "goals": "39:71",
           "points": 24
         },
         {
