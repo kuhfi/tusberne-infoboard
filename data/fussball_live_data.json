@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:20:15+01:00",
+  "generated_at": "2026-12-05T10:40:15+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -1668,8 +1668,8 @@
         "competition": "Landesliga",
         "home": "Germania 1.D-Jun. (J1)",
         "away": "tus BERNE 2.D-Jun. (J1)",
-        "home_score": null,
-        "away_score": null
+        "home_score": "6",
+        "away_score": "2"
       },
       "table": [
         {
@@ -1685,21 +1685,21 @@
         {
           "place": 2,
           "team": "Germania 1.D-Jun. (J1)",
-          "games": 2,
-          "won": 1,
+          "games": 3,
+          "won": 2,
           "draw": 0,
           "lost": 1,
-          "goals": "7:5",
-          "points": 3
+          "goals": "13:7",
+          "points": 6
         },
         {
           "place": 3,
           "team": "tus BERNE 2.D-Jun. (J1)",
-          "games": 2,
+          "games": 3,
           "won": 1,
           "draw": 0,
-          "lost": 1,
-          "goals": "6:10",
+          "lost": 2,
+          "goals": "8:16",
           "points": 3
         },
         {
