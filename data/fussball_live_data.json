@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:00:16+01:00",
+  "generated_at": "2026-12-05T17:50:17+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -797,12 +797,12 @@
         {
           "place": 1,
           "team": "Süderelbe 1.A-Jun. (J1)",
-          "games": 10,
-          "won": 10,
+          "games": 11,
+          "won": 11,
           "draw": 0,
           "lost": 0,
-          "goals": "53:14",
-          "points": 30
+          "goals": "57:14",
+          "points": 33
         },
         {
           "place": 2,
@@ -877,11 +877,11 @@
         {
           "place": 9,
           "team": "Rissen 1.A-Jun. (J1)",
-          "games": 10,
+          "games": 11,
           "won": 3,
           "draw": 2,
-          "lost": 5,
-          "goals": "28:34",
+          "lost": 6,
+          "goals": "28:38",
           "points": 11
         },
         {
