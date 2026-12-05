@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:40:35+01:00",
+  "generated_at": "2026-12-05T16:50:16+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -1095,6 +1095,16 @@
         },
         {
           "place": 2,
+          "team": "BU 4.B-Jun. (J2)",
+          "games": 9,
+          "won": 7,
+          "draw": 1,
+          "lost": 1,
+          "goals": "55:24",
+          "points": 22
+        },
+        {
+          "place": 3,
           "team": "Meiendorf 1.B-Jun. (J1)",
           "games": 8,
           "won": 6,
@@ -1104,23 +1114,13 @@
           "points": 19
         },
         {
-          "place": 3,
+          "place": 4,
           "team": "GW Eimsbüttel 2.B-Jun. (J2)",
           "games": 8,
           "won": 6,
           "draw": 1,
           "lost": 1,
           "goals": "49:12",
-          "points": 19
-        },
-        {
-          "place": 4,
-          "team": "BU 4.B-Jun. (J2)",
-          "games": 8,
-          "won": 6,
-          "draw": 1,
-          "lost": 1,
-          "goals": "47:24",
           "points": 19
         },
         {
@@ -1156,11 +1156,11 @@
         {
           "place": 8,
           "team": "Condor 3.B-Jun. (J1)",
-          "games": 8,
+          "games": 9,
           "won": 2,
           "draw": 2,
-          "lost": 4,
-          "goals": "20:27",
+          "lost": 5,
+          "goals": "20:35",
           "points": 8
         },
         {
