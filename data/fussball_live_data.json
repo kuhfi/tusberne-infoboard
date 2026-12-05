@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:50:20+01:00",
+  "generated_at": "2026-12-05T16:00:31+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -776,21 +776,20 @@
       "display_name": "tus BERNE 1.A",
       "league_line": "A-Junioren Landesliga · U18-LL 02 · Saison 2026/27",
       "last_game": {
-        "date": "29.11.2026",
-        "time": "14:45",
-        "competition": "Landesfreundschaftsspiele",
-        "home": "tus BERNE 1.A-Jun. (J1)",
-        "away": "TSG Bergedorf 1.A-Jun. (J1)",
-        "home_score": null,
-        "away_score": null,
-        "status": "ABGESETZT"
-      },
-      "next_game": {
         "date": "05.12.2026",
         "time": "13:00",
         "competition": "Landesliga",
         "home": "Glashütte 2.A-Jun. (J1)",
         "away": "tus BERNE 1.A-Jun. (J1)",
+        "home_score": null,
+        "away_score": null
+      },
+      "next_game": {
+        "date": "12.12.2026",
+        "time": "12:00",
+        "competition": "Verbandspokal",
+        "home": "tus BERNE 1.A-Jun. (J1)",
+        "away": "Nordlichter im NSV 1.A-Jun. (J1)",
         "home_score": null,
         "away_score": null
       },
@@ -807,6 +806,16 @@
         },
         {
           "place": 2,
+          "team": "Niendorf 2.A-Jun. (J1)",
+          "games": 11,
+          "won": 8,
+          "draw": 2,
+          "lost": 1,
+          "goals": "38:12",
+          "points": 26
+        },
+        {
+          "place": 3,
           "team": "Sternschanze 2.A-Jun. (J1)",
           "games": 10,
           "won": 8,
@@ -814,16 +823,6 @@
           "lost": 1,
           "goals": "46:16",
           "points": 25
-        },
-        {
-          "place": 3,
-          "team": "Niendorf 2.A-Jun. (J1)",
-          "games": 10,
-          "won": 7,
-          "draw": 2,
-          "lost": 1,
-          "goals": "36:11",
-          "points": 23
         },
         {
           "place": 4,
@@ -838,11 +837,11 @@
         {
           "place": 5,
           "team": "Nienstedten 2.A-Jun. (J1)",
-          "games": 10,
+          "games": 11,
           "won": 6,
           "draw": 1,
-          "lost": 3,
-          "goals": "58:30",
+          "lost": 4,
+          "goals": "59:32",
           "points": 19
         },
         {
@@ -1065,15 +1064,6 @@
       "display_name": "tus BERNE 2.B",
       "league_line": "B-Junioren Kreisliga · U16-KL 03 · Saison 2026/27",
       "last_game": {
-        "date": "28.11.2026",
-        "time": "15:00",
-        "competition": "Kreisliga",
-        "home": "tus BERNE 2.B-Jun. (J2)",
-        "away": "Blankenese 3.B-Jun. (J3)",
-        "home_score": "2",
-        "away_score": "6"
-      },
-      "next_game": {
         "date": "05.12.2026",
         "time": "13:00",
         "competition": "Kreisliga",
@@ -1082,6 +1072,15 @@
         "home_score": null,
         "away_score": null,
         "status": "NICHTANTRITT HEIM"
+      },
+      "next_game": {
+        "date": "24.01.2027",
+        "time": "12:00",
+        "competition": "Kreisliga",
+        "home": "Walddörfer 1.B-Jun. (J1)",
+        "away": "tus BERNE 2.B-Jun. (J2)",
+        "home_score": null,
+        "away_score": null
       },
       "table": [
         {
@@ -1718,15 +1717,6 @@
       "display_name": "tus BERNE 3.D",
       "league_line": "D-Junioren Kreisliga · U13-KL 03 Herbst · Saison 2026/27",
       "last_game": {
-        "date": "21.11.2026",
-        "time": "09:40",
-        "competition": "Kreisturnier",
-        "home": "Eilbek 4.D-Jun. (J3)-S",
-        "away": "tus BERNE 3.D-Jun. (A2)-S",
-        "home_score": "2",
-        "away_score": "0"
-      },
-      "next_game": {
         "date": "05.12.2026",
         "time": "13:00",
         "competition": "Kreisturnier",
@@ -1734,6 +1724,15 @@
         "away": "tus BERNE 3.D-Jun. (A2)-S",
         "home_score": "0",
         "away_score": "3"
+      },
+      "next_game": {
+        "date": "05.12.2026",
+        "time": "13:35",
+        "competition": "Kreisturnier",
+        "home": "tus BERNE 3.D-Jun. (A2)-S",
+        "away": "Meiendorf 3.D-Jun. (A2)-S",
+        "home_score": "3",
+        "away_score": "0"
       },
       "table": [
         {
