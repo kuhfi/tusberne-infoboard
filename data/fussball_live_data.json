@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:40:17+01:00",
+  "generated_at": "2026-12-06T17:00:17+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -96,12 +96,12 @@
         {
           "place": 8,
           "team": "VfL 93 1.Hr.",
-          "games": 13,
-          "won": 6,
+          "games": 14,
+          "won": 7,
           "draw": 3,
           "lost": 4,
-          "goals": "32:19",
-          "points": 21
+          "goals": "36:21",
+          "points": 24
         },
         {
           "place": 9,
@@ -176,11 +176,11 @@
         {
           "place": 16,
           "team": "Walddörfer 1.Hr.",
-          "games": 15,
+          "games": 16,
           "won": 3,
           "draw": 2,
-          "lost": 10,
-          "goals": "29:49",
+          "lost": 11,
+          "goals": "31:53",
           "points": 8
         }
       ]
@@ -1164,23 +1164,23 @@
         },
         {
           "place": 9,
-          "team": "Blankenese 3.B-Jun. (J3)",
-          "games": 8,
+          "team": "Glashütte 2.B-Jun. (J2)",
+          "games": 9,
           "won": 2,
-          "draw": 1,
+          "draw": 2,
           "lost": 5,
-          "goals": "19:42",
-          "points": 7
+          "goals": "14:29",
+          "points": 8
         },
         {
           "place": 10,
-          "team": "Glashütte 2.B-Jun. (J2)",
-          "games": 8,
-          "won": 1,
-          "draw": 2,
-          "lost": 5,
-          "goals": "12:28",
-          "points": 5
+          "team": "Blankenese 3.B-Jun. (J3)",
+          "games": 9,
+          "won": 2,
+          "draw": 1,
+          "lost": 6,
+          "goals": "20:44",
+          "points": 7
         },
         {
           "place": 11,
