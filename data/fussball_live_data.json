@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:00:15+01:00",
+  "generated_at": "2026-12-06T13:10:17+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -19,19 +19,19 @@
         "competition": "Bezirksliga",
         "home": "DSC Hanseat 1.Hr.",
         "away": "tus BERNE 1.Hr.",
-        "home_score": null,
-        "away_score": null
+        "home_score": "2",
+        "away_score": "2"
       },
       "table": [
         {
           "place": 1,
           "team": "DSC Hanseat 1.Hr.",
-          "games": 13,
+          "games": 14,
           "won": 12,
-          "draw": 0,
+          "draw": 1,
           "lost": 1,
-          "goals": "53:10",
-          "points": 36
+          "goals": "55:12",
+          "points": 37
         },
         {
           "place": 2,
@@ -156,12 +156,12 @@
         {
           "place": 14,
           "team": "tus BERNE 1.Hr.",
-          "games": 14,
+          "games": 15,
           "won": 4,
-          "draw": 0,
+          "draw": 1,
           "lost": 10,
-          "goals": "20:49",
-          "points": 12
+          "goals": "22:51",
+          "points": 13
         },
         {
           "place": 15,
@@ -875,6 +875,16 @@
         },
         {
           "place": 9,
+          "team": "Teutonia 05 3.A-Jun. (J2)",
+          "games": 10,
+          "won": 3,
+          "draw": 2,
+          "lost": 5,
+          "goals": "30:32",
+          "points": 11
+        },
+        {
+          "place": 10,
           "team": "Rissen 1.A-Jun. (J1)",
           "games": 11,
           "won": 3,
@@ -884,24 +894,14 @@
           "points": 11
         },
         {
-          "place": 10,
-          "team": "Teutonia 05 3.A-Jun. (J2)",
-          "games": 9,
-          "won": 3,
-          "draw": 1,
-          "lost": 5,
-          "goals": "27:29",
-          "points": 10
-        },
-        {
           "place": 11,
           "team": "Nordlichter im NSV 1.A-Jun. (J1)",
-          "games": 10,
+          "games": 11,
           "won": 3,
-          "draw": 0,
+          "draw": 1,
           "lost": 7,
-          "goals": "18:29",
-          "points": 9
+          "goals": "21:32",
+          "points": 10
         },
         {
           "place": 12,
@@ -1223,7 +1223,8 @@
         "home": "tus BERNE 1.C-Jun. (A1)",
         "away": "Bergstedt 1.C-Jun. (A1)",
         "home_score": null,
-        "away_score": null
+        "away_score": null,
+        "status": "ABGESETZT"
       },
       "table": [
         {
