@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:20:33+01:00",
+  "generated_at": "2026-12-06T16:30:26+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -513,7 +513,8 @@
         "home": "Billstedt-Horn 1.Ü40",
         "away": "tus BERNE 1.Ü40",
         "home_score": "1",
-        "away_score": "9"
+        "away_score": "9",
+        "status": null
       },
       "next_game": {
         "date": "11.12.2026",
@@ -522,7 +523,8 @@
         "home": "Hoisbüttel 1.Ü40",
         "away": "tus BERNE 1.Ü40",
         "home_score": null,
-        "away_score": null
+        "away_score": null,
+        "status": null
       },
       "table": [
         {
