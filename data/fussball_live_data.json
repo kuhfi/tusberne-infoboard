@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:20:17+01:00",
+  "generated_at": "2026-12-06T13:40:16+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -413,6 +413,16 @@
         },
         {
           "place": 3,
+          "team": "Bergstedt 1.Ü32",
+          "games": 9,
+          "won": 5,
+          "draw": 2,
+          "lost": 2,
+          "goals": "19:10",
+          "points": 17
+        },
+        {
+          "place": 4,
           "team": "Rahlstedt 1.Ü32",
           "games": 9,
           "won": 4,
@@ -420,16 +430,6 @@
           "lost": 2,
           "goals": "17:12",
           "points": 15
-        },
-        {
-          "place": 4,
-          "team": "Bergstedt 1.Ü32",
-          "games": 8,
-          "won": 4,
-          "draw": 2,
-          "lost": 2,
-          "goals": "16:8",
-          "points": 14
         },
         {
           "place": 5,
@@ -443,22 +443,22 @@
         },
         {
           "place": 6,
-          "team": "Victoria 2.Ü32",
-          "games": 7,
-          "won": 3,
-          "draw": 2,
-          "lost": 2,
-          "goals": "15:13",
-          "points": 11
-        },
-        {
-          "place": 7,
           "team": "Wellingsbüttel 1.Ü32",
           "games": 9,
           "won": 3,
           "draw": 2,
           "lost": 4,
           "goals": "18:17",
+          "points": 11
+        },
+        {
+          "place": 7,
+          "team": "Victoria 2.Ü32",
+          "games": 8,
+          "won": 3,
+          "draw": 2,
+          "lost": 3,
+          "goals": "17:16",
           "points": 11
         },
         {
@@ -547,16 +547,36 @@
         },
         {
           "place": 3,
-          "team": "SC Wentorf 1.Ü40",
-          "games": 9,
+          "team": "Wellingsbüttel 1.Ü40",
+          "games": 10,
           "won": 5,
           "draw": 1,
-          "lost": 3,
-          "goals": "23:14",
+          "lost": 4,
+          "goals": "25:16",
           "points": 16
         },
         {
           "place": 4,
+          "team": "SC Wentorf 1.Ü40",
+          "games": 10,
+          "won": 5,
+          "draw": 1,
+          "lost": 4,
+          "goals": "25:17",
+          "points": 16
+        },
+        {
+          "place": 5,
+          "team": "Hoisbüttel 1.Ü40",
+          "games": 10,
+          "won": 5,
+          "draw": 1,
+          "lost": 4,
+          "goals": "20:15",
+          "points": 16
+        },
+        {
+          "place": 6,
           "team": "Rahlstedt 1.Ü40",
           "games": 10,
           "won": 5,
@@ -566,34 +586,14 @@
           "points": 16
         },
         {
-          "place": 5,
-          "team": "Wellingsbüttel 1.Ü40",
-          "games": 9,
-          "won": 5,
-          "draw": 0,
-          "lost": 4,
-          "goals": "25:16",
-          "points": 15
-        },
-        {
-          "place": 6,
+          "place": 7,
           "team": "Wandsetal 1.Ü40",
-          "games": 8,
+          "games": 9,
           "won": 4,
-          "draw": 1,
+          "draw": 2,
           "lost": 3,
           "goals": "26:18",
-          "points": 13
-        },
-        {
-          "place": 7,
-          "team": "Hoisbüttel 1.Ü40",
-          "games": 9,
-          "won": 4,
-          "draw": 1,
-          "lost": 4,
-          "goals": "17:13",
-          "points": 13
+          "points": 14
         },
         {
           "place": 8,
