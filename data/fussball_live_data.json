@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:00:16+01:00",
+  "generated_at": "2026-12-06T18:40:17+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -320,12 +320,12 @@
         {
           "place": 12,
           "team": "Hummelsbüttel 1.Hr.",
-          "games": 16,
-          "won": 5,
+          "games": 17,
+          "won": 6,
           "draw": 0,
           "lost": 11,
-          "goals": "34:67",
-          "points": 15
+          "goals": "49:67",
+          "points": 18
         },
         {
           "place": 13,
@@ -360,11 +360,11 @@
         {
           "place": 16,
           "team": "Walddörfer 3.Hr.",
-          "games": 15,
+          "games": 16,
           "won": 0,
           "draw": 2,
-          "lost": 13,
-          "goals": "11:120",
+          "lost": 14,
+          "goals": "11:135",
           "points": 2
         }
       ]
@@ -1347,8 +1347,8 @@
         "competition": "Kreisliga",
         "home": "tus BERNE 2.C-Jun. (A2)",
         "away": "DUWO 08 1.C-Jun. (A1)",
-        "home_score": null,
-        "away_score": null
+        "home_score": "9",
+        "away_score": "0"
       },
       "table": [
         {
@@ -1383,6 +1383,16 @@
         },
         {
           "place": 4,
+          "team": "tus BERNE 2.C-Jun. (A2)",
+          "games": 7,
+          "won": 2,
+          "draw": 1,
+          "lost": 4,
+          "goals": "21:24",
+          "points": 7
+        },
+        {
+          "place": 5,
           "team": "TuS Hamburg 2.C-Jun. (A1)",
           "games": 7,
           "won": 2,
@@ -1392,23 +1402,13 @@
           "points": 7
         },
         {
-          "place": 5,
-          "team": "tus BERNE 2.C-Jun. (A2)",
-          "games": 6,
-          "won": 1,
-          "draw": 1,
-          "lost": 4,
-          "goals": "12:24",
-          "points": 4
-        },
-        {
           "place": 6,
           "team": "DUWO 08 1.C-Jun. (A1)",
-          "games": 5,
+          "games": 6,
           "won": 0,
           "draw": 3,
-          "lost": 2,
-          "goals": "11:15",
+          "lost": 3,
+          "goals": "11:24",
           "points": 3
         }
       ]
