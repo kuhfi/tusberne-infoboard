@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:40:17+01:00",
+  "generated_at": "2026-12-06T12:50:17+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -538,12 +538,12 @@
         {
           "place": 2,
           "team": "Schwarzenbek 1.Ü40",
-          "games": 8,
-          "won": 6,
+          "games": 9,
+          "won": 7,
           "draw": 0,
           "lost": 2,
-          "goals": "30:13",
-          "points": 18
+          "goals": "36:14",
+          "points": 21
         },
         {
           "place": 3,
@@ -558,11 +558,11 @@
         {
           "place": 4,
           "team": "Rahlstedt 1.Ü40",
-          "games": 9,
+          "games": 10,
           "won": 5,
           "draw": 1,
-          "lost": 3,
-          "goals": "18:26",
+          "lost": 4,
+          "goals": "19:32",
           "points": 16
         },
         {
@@ -1094,6 +1094,16 @@
         },
         {
           "place": 2,
+          "team": "Meiendorf 1.B-Jun. (J1)",
+          "games": 9,
+          "won": 7,
+          "draw": 1,
+          "lost": 1,
+          "goals": "61:10",
+          "points": 22
+        },
+        {
+          "place": 3,
           "team": "BU 4.B-Jun. (J2)",
           "games": 9,
           "won": 7,
@@ -1101,16 +1111,6 @@
           "lost": 1,
           "goals": "55:24",
           "points": 22
-        },
-        {
-          "place": 3,
-          "team": "Meiendorf 1.B-Jun. (J1)",
-          "games": 8,
-          "won": 6,
-          "draw": 1,
-          "lost": 1,
-          "goals": "57:9",
-          "points": 19
         },
         {
           "place": 4,
@@ -1135,11 +1135,11 @@
         {
           "place": 6,
           "team": "Lemsahl 2.B-Jun. (J2)",
-          "games": 8,
+          "games": 9,
           "won": 3,
           "draw": 2,
-          "lost": 3,
-          "goals": "32:22",
+          "lost": 4,
+          "goals": "33:26",
           "points": 11
         },
         {
