@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:40:16+01:00",
+  "generated_at": "2026-12-06T14:00:18+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -329,6 +329,16 @@
         },
         {
           "place": 13,
+          "team": "FC Hamburg 1.Hr.",
+          "games": 17,
+          "won": 2,
+          "draw": 2,
+          "lost": 13,
+          "goals": "38:95",
+          "points": 8
+        },
+        {
+          "place": 14,
           "team": "Condor 4.Hr.",
           "games": 16,
           "won": 1,
@@ -338,23 +348,13 @@
           "points": 5
         },
         {
-          "place": 14,
-          "team": "FC Hamburg 1.Hr.",
-          "games": 16,
-          "won": 1,
-          "draw": 2,
-          "lost": 13,
-          "goals": "32:92",
-          "points": 5
-        },
-        {
           "place": 15,
           "team": "Tonndorf-Lohe 2.Hr.",
-          "games": 15,
+          "games": 16,
           "won": 1,
           "draw": 1,
-          "lost": 13,
-          "goals": "26:97",
+          "lost": 14,
+          "goals": "29:103",
           "points": 4
         },
         {
@@ -651,15 +651,6 @@
       "display_name": "tus BERNE 1.Ü50",
       "league_line": "Herren Ü50 Kreisklasse · Ü50-KK 01 · Saison 2026/27",
       "last_game": {
-        "date": "28.11.2026",
-        "time": "16:00",
-        "competition": "Kreisklasse",
-        "home": "Düneberg 1.Ü50",
-        "away": "tus BERNE 1.Ü50",
-        "home_score": "3",
-        "away_score": "0"
-      },
-      "next_game": {
         "date": "06.12.2026",
         "time": "11:00",
         "competition": "Kreisklasse",
@@ -667,6 +658,15 @@
         "away": "Alteng./​SC V. M./​Cursl.-N. 1.Ü50 SG",
         "home_score": "5",
         "away_score": "1"
+      },
+      "next_game": {
+        "date": "13.12.2026",
+        "time": "11:00",
+        "competition": "Kreisklasse",
+        "home": "Dassendorf/​Aumühle 1.Ü50 SG",
+        "away": "tus BERNE 1.Ü50",
+        "home_score": null,
+        "away_score": null
       },
       "table": [
         {
