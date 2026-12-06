@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:00:29+01:00",
+  "generated_at": "2026-12-06T16:11:03+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -224,12 +224,12 @@
         {
           "place": 2,
           "team": "Polonia 4.Hr.",
-          "games": 15,
-          "won": 12,
+          "games": 16,
+          "won": 13,
           "draw": 2,
           "lost": 1,
-          "goals": "111:26",
-          "points": 38
+          "goals": "114:27",
+          "points": 41
         },
         {
           "place": 3,
@@ -294,11 +294,11 @@
         {
           "place": 9,
           "team": "Sasel 4.Hr.",
-          "games": 16,
+          "games": 17,
           "won": 8,
           "draw": 2,
-          "lost": 6,
-          "goals": "49:46",
+          "lost": 7,
+          "goals": "50:49",
           "points": 26
         },
         {
