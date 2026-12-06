@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:30:23+01:00",
+  "generated_at": "2026-12-06T15:50:23+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -106,12 +106,12 @@
         {
           "place": 9,
           "team": "HEBC 2.Hr.",
-          "games": 16,
+          "games": 17,
           "won": 5,
-          "draw": 4,
+          "draw": 5,
           "lost": 7,
-          "goals": "36:41",
-          "points": 19
+          "goals": "37:42",
+          "points": 20
         },
         {
           "place": 10,
@@ -136,12 +136,12 @@
         {
           "place": 12,
           "team": "Alstertal-Langenhorn 1.Hr.",
-          "games": 16,
+          "games": 17,
           "won": 5,
-          "draw": 3,
+          "draw": 4,
           "lost": 8,
-          "goals": "27:40",
-          "points": 15
+          "goals": "28:41",
+          "points": 16
         },
         {
           "place": 13,
