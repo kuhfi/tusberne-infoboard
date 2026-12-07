@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:20:14+01:00",
+  "generated_at": "2026-12-07T20:50:16+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -681,6 +681,16 @@
         },
         {
           "place": 2,
+          "team": "Concordia 1.Ü50",
+          "games": 7,
+          "won": 5,
+          "draw": 1,
+          "lost": 1,
+          "goals": "21:5",
+          "points": 16
+        },
+        {
+          "place": 3,
           "team": "Alteng./​SC V. M./​Cursl.-N. 1.Ü50 SG",
           "games": 8,
           "won": 5,
@@ -690,7 +700,7 @@
           "points": 16
         },
         {
-          "place": 3,
+          "place": 4,
           "team": "tus BERNE 1.Ü50",
           "games": 8,
           "won": 5,
@@ -698,16 +708,6 @@
           "lost": 3,
           "goals": "21:17",
           "points": 14
-        },
-        {
-          "place": 4,
-          "team": "Concordia 1.Ü50",
-          "games": 6,
-          "won": 4,
-          "draw": 1,
-          "lost": 1,
-          "goals": "17:4",
-          "points": 13
         },
         {
           "place": 5,
@@ -751,22 +751,22 @@
         },
         {
           "place": 9,
-          "team": "Stapelfeld 1.Ü50",
-          "games": 8,
-          "won": 0,
-          "draw": 1,
-          "lost": 7,
-          "goals": "11:31",
-          "points": 1
-        },
-        {
-          "place": 10,
           "team": "Schwarzenbek 1.Ü50",
           "games": 8,
           "won": 0,
           "draw": 1,
           "lost": 7,
           "goals": "6:26",
+          "points": 1
+        },
+        {
+          "place": 10,
+          "team": "Stapelfeld 1.Ü50",
+          "games": 9,
+          "won": 0,
+          "draw": 1,
+          "lost": 8,
+          "goals": "12:35",
           "points": 1
         }
       ]
