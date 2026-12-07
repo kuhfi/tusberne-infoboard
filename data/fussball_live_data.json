@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:10:30+01:00",
+  "generated_at": "2026-12-07T09:20:13+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -1715,8 +1715,7 @@
         "home": "tus BERNE 3.D-Jun. (A2)-S",
         "away": "Meiendorf 3.D-Jun. (A2)-S",
         "home_score": "3",
-        "away_score": "0",
-        "status": null
+        "away_score": "0"
       },
       "next_game": {
         "date": "23.01.2027",
@@ -1725,8 +1724,7 @@
         "home": "Meiendorf 1.D-Jun. (A1)-S",
         "away": "tus BERNE 3.D-Jun. (A2)-S",
         "home_score": null,
-        "away_score": null,
-        "status": null
+        "away_score": null
       },
       "table": [
         {
@@ -1801,8 +1799,7 @@
         "home": "tus BERNE 4.D-Jun. (J2)",
         "away": "tus BERNE 1.E-Jun. (A1)",
         "home_score": "3",
-        "away_score": "6",
-        "status": null
+        "away_score": "6"
       },
       "next_game": null,
       "table": [
