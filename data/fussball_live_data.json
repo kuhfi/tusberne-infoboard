@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:42:02+01:00",
+  "generated_at": "2026-12-08T07:50:26+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -11,8 +11,7 @@
         "home": "DSC Hanseat 1.Hr.",
         "away": "tus BERNE 1.Hr.",
         "home_score": "2",
-        "away_score": "2",
-        "status": null
+        "away_score": "2"
       },
       "next_game": {
         "date": "12.12.2026",
@@ -21,8 +20,7 @@
         "home": "Wellingsbüttel 1.Hr.",
         "away": "tus BERNE 1.Hr.",
         "home_score": null,
-        "away_score": null,
-        "status": null
+        "away_score": null
       },
       "table": [
         {
@@ -197,8 +195,7 @@
         "home": "tus BERNE 3.Hr.",
         "away": "Poppenbüttel 2.Hr.",
         "home_score": "2",
-        "away_score": "4",
-        "status": null
+        "away_score": "4"
       },
       "next_game": {
         "date": "23.01.2027",
@@ -207,8 +204,7 @@
         "home": "Sperber 2.Hr.",
         "away": "tus BERNE 3.Hr.",
         "home_score": null,
-        "away_score": null,
-        "status": null
+        "away_score": null
       },
       "table": [
         {
@@ -383,8 +379,7 @@
         "home": "tus BERNE  1.Ü32",
         "away": "Alstertal-Langenhorn 1.Ü32",
         "home_score": "3",
-        "away_score": "3",
-        "status": null
+        "away_score": "3"
       },
       "next_game": {
         "date": "13.12.2026",
@@ -393,8 +388,7 @@
         "home": "Bergstedt 1.Ü32",
         "away": "tus BERNE  1.Ü32",
         "home_score": null,
-        "away_score": null,
-        "status": null
+        "away_score": null
       },
       "table": [
         {
@@ -519,8 +513,7 @@
         "home": "Billstedt-Horn 1.Ü40",
         "away": "tus BERNE 1.Ü40",
         "home_score": "1",
-        "away_score": "9",
-        "status": null
+        "away_score": "9"
       },
       "next_game": {
         "date": "11.12.2026",
@@ -529,8 +522,7 @@
         "home": "Hoisbüttel 1.Ü40",
         "away": "tus BERNE 1.Ü40",
         "home_score": null,
-        "away_score": null,
-        "status": null
+        "away_score": null
       },
       "table": [
         {
@@ -665,8 +657,7 @@
         "home": "tus BERNE 1.Ü50",
         "away": "Alteng./​SC V. M./​Cursl.-N. 1.Ü50 SG",
         "home_score": "5",
-        "away_score": "1",
-        "status": null
+        "away_score": "1"
       },
       "next_game": {
         "date": "13.12.2026",
@@ -675,8 +666,7 @@
         "home": "Dassendorf/​Aumühle 1.Ü50 SG",
         "away": "tus BERNE 1.Ü50",
         "home_score": null,
-        "away_score": null,
-        "status": null
+        "away_score": null
       },
       "table": [
         {
@@ -791,8 +781,7 @@
         "home": "Glashütte 2.A-Jun. (J1)",
         "away": "tus BERNE 1.A-Jun. (J1)",
         "home_score": "2",
-        "away_score": "1",
-        "status": null
+        "away_score": "1"
       },
       "next_game": {
         "date": "12.12.2026",
@@ -801,8 +790,7 @@
         "home": "tus BERNE 1.A-Jun. (J1)",
         "away": "Nordlichter im NSV 1.A-Jun. (J1)",
         "home_score": null,
-        "away_score": null,
-        "status": null
+        "away_score": null
       },
       "table": [
         {
@@ -957,8 +945,7 @@
         "home": "tus BERNE 1.B-Jun. (J1)",
         "away": "Curslack-Neuengamme 1.B-Jun. (J1)",
         "home_score": "3",
-        "away_score": "0",
-        "status": null
+        "away_score": "0"
       },
       "next_game": {
         "date": "13.12.2026",
@@ -967,8 +954,7 @@
         "home": "SC V. M. 2.B-Jun. (J1)",
         "away": "tus BERNE 1.B-Jun. (J1)",
         "home_score": null,
-        "away_score": null,
-        "status": null
+        "away_score": null
       },
       "table": [
         {
@@ -1082,9 +1068,8 @@
         "competition": "Kreisliga",
         "home": "tus BERNE 2.B-Jun. (J2)",
         "away": "GW Eimsbüttel 2.B-Jun. (J2)",
-        "home_score": null,
-        "away_score": null,
-        "status": "Nichtantritt HEIM"
+        "home_score": "0",
+        "away_score": "3"
       },
       "next_game": {
         "date": "24.01.2027",
@@ -1093,8 +1078,7 @@
         "home": "Walddörfer 1.B-Jun. (J1)",
         "away": "tus BERNE 2.B-Jun. (J2)",
         "home_score": null,
-        "away_score": null,
-        "status": null
+        "away_score": null
       },
       "table": [
         {
@@ -1119,6 +1103,16 @@
         },
         {
           "place": 3,
+          "team": "GW Eimsbüttel 2.B-Jun. (J2)",
+          "games": 9,
+          "won": 7,
+          "draw": 1,
+          "lost": 1,
+          "goals": "52:12",
+          "points": 22
+        },
+        {
+          "place": 4,
           "team": "BU 4.B-Jun. (J2)",
           "games": 9,
           "won": 7,
@@ -1126,16 +1120,6 @@
           "lost": 1,
           "goals": "55:24",
           "points": 22
-        },
-        {
-          "place": 4,
-          "team": "GW Eimsbüttel 2.B-Jun. (J2)",
-          "games": 8,
-          "won": 6,
-          "draw": 1,
-          "lost": 1,
-          "goals": "49:12",
-          "points": 19
         },
         {
           "place": 5,
@@ -1200,11 +1184,11 @@
         {
           "place": 11,
           "team": "tus BERNE 2.B-Jun. (J2)",
-          "games": 8,
+          "games": 9,
           "won": 1,
           "draw": 0,
-          "lost": 7,
-          "goals": "13:69",
+          "lost": 8,
+          "goals": "13:72",
           "points": 3
         },
         {
@@ -1229,8 +1213,7 @@
         "home": "Alstertal-Langenhorn 2.C-Jun. (A1)",
         "away": "tus BERNE 1.C-Jun. (A1)",
         "home_score": "3",
-        "away_score": "0",
-        "status": null
+        "away_score": "0"
       },
       "next_game": {
         "date": "13.12.2026",
@@ -1240,7 +1223,7 @@
         "away": "Bergstedt 1.C-Jun. (A1)",
         "home_score": null,
         "away_score": null,
-        "status": "Absetzung"
+        "status": "ABGESETZT"
       },
       "table": [
         {
@@ -1255,6 +1238,16 @@
         },
         {
           "place": 2,
+          "team": "Farmsen 1.C-Jun. (A1)",
+          "games": 9,
+          "won": 6,
+          "draw": 1,
+          "lost": 2,
+          "goals": "28:8",
+          "points": 19
+        },
+        {
+          "place": 3,
           "team": "Bramfeld 1.C-Jun. (A1)",
           "games": 8,
           "won": 6,
@@ -1262,16 +1255,6 @@
           "lost": 2,
           "goals": "27:15",
           "points": 18
-        },
-        {
-          "place": 3,
-          "team": "Farmsen 1.C-Jun. (A1)",
-          "games": 8,
-          "won": 5,
-          "draw": 1,
-          "lost": 2,
-          "goals": "25:8",
-          "points": 16
         },
         {
           "place": 4,
@@ -1336,11 +1319,11 @@
         {
           "place": 10,
           "team": "Sasel 4.C-Jun. (A2)",
-          "games": 8,
+          "games": 9,
           "won": 0,
           "draw": 0,
-          "lost": 8,
-          "goals": "9:44",
+          "lost": 9,
+          "goals": "9:47",
           "points": 0
         }
       ]
@@ -1355,8 +1338,7 @@
         "home": "tus BERNE 2.C-Jun. (A2)",
         "away": "DUWO 08 1.C-Jun. (A1)",
         "home_score": "9",
-        "away_score": "0",
-        "status": null
+        "away_score": "0"
       },
       "next_game": {
         "date": "24.01.2027",
@@ -1365,8 +1347,7 @@
         "home": "TuS Hamburg 2.C-Jun. (A1)",
         "away": "tus BERNE 2.C-Jun. (A2)",
         "home_score": null,
-        "away_score": null,
-        "status": null
+        "away_score": null
       },
       "table": [
         {
@@ -1441,8 +1422,7 @@
         "home": "tus BERNE 3.C-Jun. (J1)",
         "away": "SV Groß Borstel 4.C-Jun. (J2)",
         "home_score": "3",
-        "away_score": "2",
-        "status": null
+        "away_score": "2"
       },
       "next_game": null,
       "table": [
@@ -1538,8 +1518,7 @@
         "home": "Polonia 1.C-Jun. (A1) 7er",
         "away": "tus BERNE 4.C-Jun. (A3) 7er",
         "home_score": "12",
-        "away_score": "1",
-        "status": null
+        "away_score": "1"
       },
       "next_game": null,
       "table": [
@@ -1556,12 +1535,12 @@
         {
           "place": 2,
           "team": "Polonia 1.C-Jun. (A1) 7er",
-          "games": 6,
-          "won": 3,
+          "games": 7,
+          "won": 4,
           "draw": 1,
           "lost": 2,
-          "goals": "34:11",
-          "points": 10
+          "goals": "37:11",
+          "points": 13
         },
         {
           "place": 3,
@@ -1586,11 +1565,11 @@
         {
           "place": 5,
           "team": "Sternschanze 3.C-Jun. (A1)",
-          "games": 7,
+          "games": 8,
           "won": 2,
           "draw": 0,
-          "lost": 5,
-          "goals": "13:33",
+          "lost": 6,
+          "goals": "13:36",
           "points": 6
         }
       ]
@@ -1605,8 +1584,7 @@
         "home": "tus BERNE 1.D-Jun. (A1)",
         "away": "Niedersachsen Döhren",
         "home_score": "4",
-        "away_score": "1",
-        "status": null
+        "away_score": "1"
       },
       "next_game": null,
       "table": [
@@ -1672,8 +1650,7 @@
         "home": "Germania 1.D-Jun. (J1)",
         "away": "tus BERNE 2.D-Jun. (J1)",
         "home_score": "6",
-        "away_score": "2",
-        "status": null
+        "away_score": "2"
       },
       "next_game": {
         "date": "13.12.2026",
@@ -1682,8 +1659,7 @@
         "home": "Sasel 13.D-Jun. (J7)",
         "away": "tus BERNE 2.D-Jun. (J1)",
         "home_score": null,
-        "away_score": null,
-        "status": null
+        "away_score": null
       },
       "table": [
         {
@@ -1738,8 +1714,7 @@
         "home": "tus BERNE 3.D-Jun. (A2)-S",
         "away": "Meiendorf 3.D-Jun. (A2)-S",
         "home_score": "2",
-        "away_score": "0",
-        "status": null
+        "away_score": "0"
       },
       "next_game": {
         "date": "23.01.2027",
@@ -1748,8 +1723,7 @@
         "home": "Meiendorf 1.D-Jun. (A1)-S",
         "away": "tus BERNE 3.D-Jun. (A2)-S",
         "home_score": null,
-        "away_score": null,
-        "status": null
+        "away_score": null
       },
       "table": [
         {
@@ -1824,8 +1798,7 @@
         "home": "tus BERNE 4.D-Jun. (J2)",
         "away": "tus BERNE 1.E-Jun. (A1)",
         "home_score": "3",
-        "away_score": "6",
-        "status": null
+        "away_score": "6"
       },
       "next_game": null,
       "table": [
