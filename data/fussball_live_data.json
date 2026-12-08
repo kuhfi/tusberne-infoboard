@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:10:20+01:00",
+  "generated_at": "2026-12-08T16:40:16+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -1084,85 +1084,65 @@
         {
           "place": 1,
           "team": "UH-Adler 2.B-Jun. (J1)",
-          "games": 9,
-          "won": 8,
+          "games": 8,
+          "won": 7,
           "draw": 0,
           "lost": 1,
-          "goals": "72:12",
-          "points": 24
+          "goals": "70:12",
+          "points": 21
         },
         {
           "place": 2,
           "team": "Meiendorf 1.B-Jun. (J1)",
-          "games": 9,
-          "won": 7,
+          "games": 8,
+          "won": 6,
           "draw": 1,
           "lost": 1,
-          "goals": "61:10",
-          "points": 22
+          "goals": "48:10",
+          "points": 19
         },
         {
           "place": 3,
           "team": "GW Eimsbüttel 2.B-Jun. (J2)",
-          "games": 9,
-          "won": 7,
+          "games": 8,
+          "won": 6,
           "draw": 1,
           "lost": 1,
-          "goals": "52:12",
-          "points": 22
+          "goals": "46:11",
+          "points": 19
         },
         {
           "place": 4,
           "team": "BU 4.B-Jun. (J2)",
-          "games": 9,
-          "won": 7,
+          "games": 8,
+          "won": 6,
           "draw": 1,
           "lost": 1,
-          "goals": "55:24",
-          "points": 22
+          "goals": "47:24",
+          "points": 19
         },
         {
           "place": 5,
           "team": "Walddörfer 1.B-Jun. (J1)",
-          "games": 9,
-          "won": 6,
+          "games": 8,
+          "won": 5,
           "draw": 1,
           "lost": 2,
-          "goals": "33:20",
-          "points": 19
+          "goals": "30:20",
+          "points": 16
         },
         {
           "place": 6,
           "team": "Lemsahl 2.B-Jun. (J2)",
-          "games": 9,
+          "games": 8,
           "won": 3,
-          "draw": 2,
+          "draw": 1,
           "lost": 4,
           "goals": "33:26",
-          "points": 11
+          "points": 10
         },
         {
           "place": 7,
-          "team": "Bramfeld 1.B-Jun. (J1)",
-          "games": 9,
-          "won": 2,
-          "draw": 3,
-          "lost": 4,
-          "goals": "21:38",
-          "points": 9
-        },
-        {
-          "place": 8,
-          "team": "Condor 3.B-Jun. (J1)",
-          "games": 9,
-          "won": 2,
-          "draw": 2,
-          "lost": 5,
-          "goals": "20:35",
-          "points": 8
-        },
-        {
-          "place": 9,
           "team": "Glashütte 2.B-Jun. (J2)",
           "games": 9,
           "won": 2,
@@ -1172,7 +1152,17 @@
           "points": 8
         },
         {
-          "place": 10,
+          "place": 8,
+          "team": "Bramfeld 1.B-Jun. (J1)",
+          "games": 8,
+          "won": 2,
+          "draw": 2,
+          "lost": 4,
+          "goals": "18:35",
+          "points": 8
+        },
+        {
+          "place": 9,
           "team": "Blankenese 3.B-Jun. (J3)",
           "games": 9,
           "won": 2,
@@ -1182,23 +1172,23 @@
           "points": 7
         },
         {
-          "place": 11,
+          "place": 10,
           "team": "tus BERNE 2.B-Jun. (J2)",
-          "games": 9,
+          "games": 8,
           "won": 1,
           "draw": 0,
-          "lost": 8,
-          "goals": "13:72",
+          "lost": 7,
+          "goals": "13:62",
           "points": 3
         },
         {
-          "place": 12,
+          "place": 11,
           "team": "Urania 1.B-Jun. (J1)",
-          "games": 9,
+          "games": 8,
           "won": 0,
           "draw": 0,
-          "lost": 9,
-          "goals": "7:79",
+          "lost": 8,
+          "goals": "7:73",
           "points": 0
         }
       ]
