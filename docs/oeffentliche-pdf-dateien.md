@@ -57,3 +57,20 @@ Anzahl der übernommenen PDFs, neue PDF-Einträge, entfernte PDF-Einträge
 und `PDF-Loeschung durch Drive belegt: JA/NEIN`.
 
 Automatische Tests auf GitHub: `python3 -m unittest discover -s tests -v`.
+
+## Externe HFV-PDF-Verweise – 10.12.2026
+
+In `intern/index.html`, Bereich `#hfv-dfbnet`, wurde ausschließlich das Ziel
+von „Rahmenterminkalender 2026/2027“ aktualisiert:
+
+- Vorher: https://www.hfv.de/wp-content/uploads/2026/08/26-08-27-RTK-26_27.pdf
+- Jetzt: https://www.hfv.de/wp-content/uploads/2026/12/26-12-03-RTK-26_27.pdf
+
+Die Ziel-PDF wurde im Browser geöffnet; die erste Seite nennt „Stand 03.12.26“.
+Der Vergleich des HTML-Kandidaten bestätigt genau einen geänderten Link bei
+35 vorhandenen href-Attributen. Linktext, Layout und JavaScript bleiben gleich.
+Änderungscommit: `1684d9c6ab67f47c5b5d38dc3f02a37f1bc979ba`.
+Rücknahme bei Bedarf durch gezieltes Revert dieses Commits; ursprünglicher
+HTML-Blob: `3d8e3541a0dbe27206cd5fd85a99809f55864c7a`.
+Der Pi-Publisher führt `intern/index.html` nicht in seiner Veröffentlichungsliste.
+Es wurden keine Pi-, Timer- oder Drive-Pfadänderungen vorgenommen.
