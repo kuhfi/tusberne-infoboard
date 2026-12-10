@@ -176,6 +176,24 @@
       "url": "./files/drive/kachel3/winterpause-7f0910e9.png",
       "source_path": "kachel3/03 Winterpause.png",
       "managed_by": "pi-public-sync"
+    },
+    {
+      "public": true,
+      "category": "tabellen-news",
+      "title": "01 Einladung zum Trainerabend",
+      "kind": "image",
+      "url": "./files/drive/kachel3/01-einladung-zum-trainerabend-ca2e682d.png",
+      "source_path": "kachel3/06_01 Einladung zum Trainerabend.png",
+      "managed_by": "pi-public-sync"
+    },
+    {
+      "public": true,
+      "category": "tabellen-news",
+      "title": "02 Notfallfortbildung",
+      "kind": "image",
+      "url": "./files/drive/kachel3/02-notfallfortbildung-c0af5ce5.png",
+      "source_path": "kachel3/06_02 Notfallfortbildung.png",
+      "managed_by": "pi-public-sync"
     }
   ]
 }
