@@ -170,19 +170,19 @@
     {
       "public": true,
       "category": "tabellen-news",
-      "title": "01 Einladung zum Trainerabend",
+      "title": "Einladung zum Trainerabend",
       "kind": "image",
-      "url": "./files/drive/kachel3/01-einladung-zum-trainerabend-ca2e682d.png",
-      "source_path": "kachel3/06_01 Einladung zum Trainerabend.png",
+      "url": "./files/drive/kachel3/einladung-zum-trainerabend-257aad6e.png",
+      "source_path": "kachel3/06 Einladung zum Trainerabend.png",
       "managed_by": "pi-public-sync"
     },
     {
       "public": true,
       "category": "tabellen-news",
-      "title": "02 Notfallfortbildung",
+      "title": "Notfallfortbildung",
       "kind": "image",
-      "url": "./files/drive/kachel3/02-notfallfortbildung-c0af5ce5.png",
-      "source_path": "kachel3/06_02 Notfallfortbildung.png",
+      "url": "./files/drive/kachel3/notfallfortbildung-f6f44563.png",
+      "source_path": "kachel3/06 Notfallfortbildung.png",
       "managed_by": "pi-public-sync"
     }
   ]
