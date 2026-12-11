@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:50:37+01:00",
+  "generated_at": "2026-12-11T21:00:30+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -58,11 +58,11 @@
         {
           "place": 4,
           "team": "SV Groß Borstel 1.Hr.",
-          "games": 16,
+          "games": 17,
           "won": 8,
           "draw": 4,
-          "lost": 4,
-          "goals": "39:27",
+          "lost": 5,
+          "goals": "40:30",
           "points": 28
         },
         {
@@ -77,6 +77,16 @@
         },
         {
           "place": 6,
+          "team": "VfL 93 1.Hr.",
+          "games": 15,
+          "won": 8,
+          "draw": 3,
+          "lost": 4,
+          "goals": "39:22",
+          "points": 27
+        },
+        {
+          "place": 7,
           "team": "Sasel 2.Hr.",
           "games": 17,
           "won": 8,
@@ -86,7 +96,7 @@
           "points": 26
         },
         {
-          "place": 7,
+          "place": 8,
           "team": "Harksheide 2.Hr.",
           "games": 17,
           "won": 7,
@@ -94,16 +104,6 @@
           "lost": 6,
           "goals": "34:35",
           "points": 25
-        },
-        {
-          "place": 8,
-          "team": "VfL 93 1.Hr.",
-          "games": 14,
-          "won": 7,
-          "draw": 3,
-          "lost": 4,
-          "goals": "36:21",
-          "points": 24
         },
         {
           "place": 9,
