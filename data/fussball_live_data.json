@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:10:22+01:00",
+  "generated_at": "2026-12-11T20:40:23+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -538,31 +538,31 @@
         {
           "place": 2,
           "team": "Schwarzenbek 1.Ü40",
-          "games": 9,
+          "games": 10,
           "won": 7,
           "draw": 0,
-          "lost": 2,
-          "goals": "36:14",
+          "lost": 3,
+          "goals": "36:16",
           "points": 21
         },
         {
           "place": 3,
+          "team": "SC Wentorf 1.Ü40",
+          "games": 11,
+          "won": 6,
+          "draw": 1,
+          "lost": 4,
+          "goals": "27:17",
+          "points": 19
+        },
+        {
+          "place": 4,
           "team": "Wellingsbüttel 1.Ü40",
           "games": 10,
           "won": 5,
           "draw": 1,
           "lost": 4,
           "goals": "25:16",
-          "points": 16
-        },
-        {
-          "place": 4,
-          "team": "SC Wentorf 1.Ü40",
-          "games": 10,
-          "won": 5,
-          "draw": 1,
-          "lost": 4,
-          "goals": "25:17",
           "points": 16
         },
         {
