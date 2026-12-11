@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:20:42+01:00",
+  "generated_at": "2026-12-11T19:33:43+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -1083,7 +1083,8 @@
         "home": "tus BERNE 1.C-Jun. (A1)",
         "away": "tus BERNE 2.B-Jun. (J2)",
         "home_score": "0",
-        "away_score": "0"
+        "away_score": "0",
+        "status": null
       },
       "next_game": null,
       "table": [
@@ -1199,7 +1200,8 @@
         "home": "Alstertal-Langenhorn 2.C-Jun. (A1)",
         "away": "tus BERNE 1.C-Jun. (A1)",
         "home_score": "3",
-        "away_score": "0"
+        "away_score": "0",
+        "status": null
       },
       "next_game": {
         "date": "13.12.2026",
@@ -1209,7 +1211,7 @@
         "away": "Bergstedt 1.C-Jun. (A1)",
         "home_score": null,
         "away_score": null,
-        "status": "ABGESETZT"
+        "status": "Absetzung"
       },
       "table": [
         {
@@ -1324,7 +1326,8 @@
         "home": "tus BERNE 2.C-Jun. (A2)",
         "away": "DUWO 08 1.C-Jun. (A1)",
         "home_score": "9",
-        "away_score": "0"
+        "away_score": "0",
+        "status": null
       },
       "next_game": {
         "date": "24.01.2027",
@@ -1333,7 +1336,8 @@
         "home": "TuS Hamburg 2.C-Jun. (A1)",
         "away": "tus BERNE 2.C-Jun. (A2)",
         "home_score": null,
-        "away_score": null
+        "away_score": null,
+        "status": null
       },
       "table": [
         {
