@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T13:40:15+01:00",
+  "generated_at": "2026-12-12T14:40:16+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -789,8 +789,8 @@
         "competition": "Verbandspokal",
         "home": "tus BERNE 1.A-Jun. (J1)",
         "away": "Nordlichter im NSV 1.A-Jun. (J1)",
-        "home_score": null,
-        "away_score": null
+        "home_score": "1",
+        "away_score": "3"
       },
       "table": [
         {
