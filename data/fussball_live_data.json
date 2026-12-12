@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T17:30:15+01:00",
+  "generated_at": "2026-12-12T18:10:15+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -568,6 +568,16 @@
         },
         {
           "place": 5,
+          "team": "Rahlstedt 1.Ü40",
+          "games": 11,
+          "won": 5,
+          "draw": 2,
+          "lost": 4,
+          "goals": "19:32",
+          "points": 17
+        },
+        {
+          "place": 6,
           "team": "Wellingsbüttel 1.Ü40",
           "games": 10,
           "won": 5,
@@ -577,23 +587,13 @@
           "points": 16
         },
         {
-          "place": 6,
+          "place": 7,
           "team": "Hoisbüttel 1.Ü40",
           "games": 11,
           "won": 5,
           "draw": 1,
           "lost": 5,
           "goals": "21:18",
-          "points": 16
-        },
-        {
-          "place": 7,
-          "team": "Rahlstedt 1.Ü40",
-          "games": 10,
-          "won": 5,
-          "draw": 1,
-          "lost": 4,
-          "goals": "19:32",
           "points": 16
         },
         {
@@ -619,12 +619,12 @@
         {
           "place": 10,
           "team": "Voran Ohe 1.Ü40",
-          "games": 9,
+          "games": 10,
           "won": 3,
-          "draw": 1,
+          "draw": 2,
           "lost": 5,
           "goals": "16:27",
-          "points": 10
+          "points": 11
         },
         {
           "place": 11,
