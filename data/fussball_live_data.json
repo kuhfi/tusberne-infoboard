@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:30:14+01:00",
+  "generated_at": "2026-12-12T08:30:15+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -198,11 +198,11 @@
         "away_score": "4"
       },
       "next_game": {
-        "date": "23.01.2027",
-        "time": "12:30",
+        "date": "17.01.2027",
+        "time": "15:00",
         "competition": "Kreisfreundschaftsspiele",
-        "home": "Sperber 2.Hr.",
-        "away": "tus BERNE 3.Hr.",
+        "home": "tus BERNE 3.Hr.",
+        "away": "HEBC 4.Hr.",
         "home_score": null,
         "away_score": null
       },
