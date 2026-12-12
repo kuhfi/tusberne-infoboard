@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:10:28+01:00",
+  "generated_at": "2026-12-12T06:30:14+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -507,15 +507,6 @@
       "display_name": "tus BERNE 1.Ü40",
       "league_line": "Herren Ü40 Landesliga · Ü40-LL 01 · Saison 2026/27",
       "last_game": {
-        "date": "29.11.2026",
-        "time": "13:00",
-        "competition": "Landesliga",
-        "home": "Billstedt-Horn 1.Ü40",
-        "away": "tus BERNE 1.Ü40",
-        "home_score": "1",
-        "away_score": "9"
-      },
-      "next_game": {
         "date": "11.12.2026",
         "time": "19:45",
         "competition": "Landesliga",
@@ -523,6 +514,15 @@
         "away": "tus BERNE 1.Ü40",
         "home_score": "1",
         "away_score": "3"
+      },
+      "next_game": {
+        "date": "14.02.2027",
+        "time": "11:30",
+        "competition": "Landesliga",
+        "home": "Tonndorf-Lohe/​Condor 1.Ü40 SG",
+        "away": "tus BERNE 1.Ü40",
+        "home_score": null,
+        "away_score": null
       },
       "table": [
         {
