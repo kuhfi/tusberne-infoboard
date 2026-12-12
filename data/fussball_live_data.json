@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:20:15+01:00",
+  "generated_at": "2026-12-12T17:20:15+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -558,6 +558,16 @@
         },
         {
           "place": 4,
+          "team": "Wandsetal 1.Ü40",
+          "games": 10,
+          "won": 5,
+          "draw": 2,
+          "lost": 3,
+          "goals": "30:18",
+          "points": 17
+        },
+        {
+          "place": 5,
           "team": "Wellingsbüttel 1.Ü40",
           "games": 10,
           "won": 5,
@@ -567,7 +577,7 @@
           "points": 16
         },
         {
-          "place": 5,
+          "place": 6,
           "team": "Hoisbüttel 1.Ü40",
           "games": 11,
           "won": 5,
@@ -577,7 +587,7 @@
           "points": 16
         },
         {
-          "place": 6,
+          "place": 7,
           "team": "Rahlstedt 1.Ü40",
           "games": 10,
           "won": 5,
@@ -585,16 +595,6 @@
           "lost": 4,
           "goals": "19:32",
           "points": 16
-        },
-        {
-          "place": 7,
-          "team": "Wandsetal 1.Ü40",
-          "games": 9,
-          "won": 4,
-          "draw": 2,
-          "lost": 3,
-          "goals": "26:18",
-          "points": 14
         },
         {
           "place": 8,
@@ -629,11 +629,11 @@
         {
           "place": 11,
           "team": "Curslack-Neuengamme 1.Ü40",
-          "games": 9,
+          "games": 10,
           "won": 2,
           "draw": 1,
-          "lost": 6,
-          "goals": "12:26",
+          "lost": 7,
+          "goals": "12:30",
           "points": 7
         },
         {
