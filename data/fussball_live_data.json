@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:20:15+01:00",
+  "generated_at": "2026-12-13T12:50:15+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -1633,7 +1633,8 @@
         "home": "Sasel 13.D-Jun. (J7)",
         "away": "tus BERNE 2.D-Jun. (J1)",
         "home_score": null,
-        "away_score": null
+        "away_score": null,
+        "status": "AUSGEFALLEN"
       },
       "table": [
         {
