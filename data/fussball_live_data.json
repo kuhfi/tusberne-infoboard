@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:40:15+01:00",
+  "generated_at": "2026-12-13T17:50:15+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -1559,8 +1559,7 @@
         "home": "tus BERNE 1.D-Jun. (A1)",
         "away": "Niedersachsen Döhren",
         "home_score": "4",
-        "away_score": "1",
-        "status": null
+        "away_score": "1"
       },
       "next_game": null,
       "table": [
@@ -1627,7 +1626,7 @@
         "away": "tus BERNE 2.D-Jun. (J1)",
         "home_score": null,
         "away_score": null,
-        "status": "Ausfall"
+        "status": "AUSGEFALLEN"
       },
       "next_game": null,
       "table": [
