@@ -1,42 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T06:31:48+01:00",
+  "generated_at": "2026-12-14T06:30:54+01:00",
   "period": {
     "weeks": [
       {
-        "start": "2026-12-07",
-        "end": "2026-12-13"
-      },
-      {
         "start": "2026-12-14",
         "end": "2026-12-20"
+      },
+      {
+        "start": "2026-12-21",
+        "end": "2026-12-27"
       }
     ]
   },
-  "games": [
-    {
-      "date": "2026-12-12",
-      "time": "10:00",
-      "kind": "Meisterschaft",
-      "league": "Bezirksliga",
-      "home": "tus BERNE 7.D (J4)",
-      "away": "Sasel 5.D (J2)",
-      "home_cabin": "1",
-      "guest_cabin": "3",
-      "sr_cabin": "SR1",
-      "festival": false
-    },
-    {
-      "date": "2026-12-12",
-      "time": "12:00",
-      "kind": "Pokal",
-      "league": "Verbandspokal",
-      "home": "tus BERNE 1.A (J1)",
-      "away": "Nordlichter im NSV 1.A (J1)",
-      "home_cabin": "2",
-      "guest_cabin": "4",
-      "sr_cabin": "SR2",
-      "festival": false
-    }
-  ]
+  "games": []
 }
