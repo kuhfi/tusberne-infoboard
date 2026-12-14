@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:10:15+01:00",
+  "generated_at": "2026-12-14T12:20:16+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -1510,21 +1510,21 @@
         {
           "place": 2,
           "team": "Polonia 1.C-Jun. (A1) 7er",
-          "games": 7,
-          "won": 4,
+          "games": 8,
+          "won": 5,
           "draw": 1,
           "lost": 2,
-          "goals": "37:11",
-          "points": 13
+          "goals": "40:11",
+          "points": 16
         },
         {
           "place": 3,
           "team": "Hummelsbüttel 1.C-Jun. (A1) 7er",
-          "games": 7,
+          "games": 8,
           "won": 2,
           "draw": 1,
-          "lost": 4,
-          "goals": "12:30",
+          "lost": 5,
+          "goals": "12:33",
           "points": 7
         },
         {
