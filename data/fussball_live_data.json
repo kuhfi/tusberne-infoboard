@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T11:10:39+01:00",
+  "generated_at": "2026-12-15T11:52:02+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -1204,11 +1204,11 @@
         "status": "Absetzung"
       },
       "next_game": {
-        "date": "31.01.2027",
-        "time": "11:00",
+        "date": "23.01.2027",
+        "time": "12:30",
         "competition": "Bezirksliga",
-        "home": "VfL 93 2.C-Jun. (A2)",
-        "away": "tus BERNE 1.C-Jun. (A1)",
+        "home": "tus BERNE 1.C-Jun. (A1)",
+        "away": "HSV 4.C-Jun. (A3)",
         "home_score": null,
         "away_score": null,
         "status": null
