@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:00:17+01:00",
+  "generated_at": "2026-12-15T17:00:15+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -380,8 +380,7 @@
         "home": "Bergstedt 1.Ü32",
         "away": "tus BERNE  1.Ü32",
         "home_score": null,
-        "away_score": null,
-        "status": "AUSGEFALLEN"
+        "away_score": null
       },
       "next_game": {
         "date": "21.02.2027",
