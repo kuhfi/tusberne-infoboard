@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:20:24+01:00",
+  "generated_at": "2026-12-16T12:10:16+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -657,8 +657,8 @@
         "competition": "Kreisklasse",
         "home": "tus BERNE 1.Ü50",
         "away": "Alteng./​SC V. M./​Cursl.-N. 1.Ü50 SG",
-        "home_score": "5",
-        "away_score": "1"
+        "home_score": "0",
+        "away_score": "3"
       },
       "next_game": {
         "date": "07.02.2027",
@@ -682,6 +682,16 @@
         },
         {
           "place": 2,
+          "team": "Alteng./​SC V. M./​Cursl.-N. 1.Ü50 SG",
+          "games": 8,
+          "won": 6,
+          "draw": 1,
+          "lost": 1,
+          "goals": "25:7",
+          "points": 19
+        },
+        {
+          "place": 3,
           "team": "Concordia 1.Ü50",
           "games": 7,
           "won": 5,
@@ -691,27 +701,7 @@
           "points": 16
         },
         {
-          "place": 3,
-          "team": "Alteng./​SC V. M./​Cursl.-N. 1.Ü50 SG",
-          "games": 8,
-          "won": 5,
-          "draw": 1,
-          "lost": 2,
-          "goals": "23:12",
-          "points": 16
-        },
-        {
           "place": 4,
-          "team": "tus BERNE 1.Ü50",
-          "games": 8,
-          "won": 5,
-          "draw": 0,
-          "lost": 3,
-          "goals": "21:17",
-          "points": 14
-        },
-        {
-          "place": 5,
           "team": "Dassendorf/​Aumühle 1.Ü50 SG",
           "games": 7,
           "won": 4,
@@ -721,7 +711,7 @@
           "points": 13
         },
         {
-          "place": 6,
+          "place": 5,
           "team": "Düneberg 1.Ü50",
           "games": 8,
           "won": 4,
@@ -731,7 +721,7 @@
           "points": 13
         },
         {
-          "place": 7,
+          "place": 6,
           "team": "SC V. M./​ Alteng./​ Cursl.-N. 1.Ü50 SG",
           "games": 7,
           "won": 4,
@@ -739,6 +729,16 @@
           "lost": 2,
           "goals": "18:9",
           "points": 12
+        },
+        {
+          "place": 7,
+          "team": "tus BERNE 1.Ü50",
+          "games": 8,
+          "won": 4,
+          "draw": 0,
+          "lost": 4,
+          "goals": "16:19",
+          "points": 11
         },
         {
           "place": 8,
