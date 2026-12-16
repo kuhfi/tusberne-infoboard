@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:40:19+01:00",
+  "generated_at": "2026-12-16T15:30:17+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -1160,11 +1160,11 @@
         {
           "place": 1,
           "team": "Alstertal-Langenhorn 2.C-Jun. (A1)",
-          "games": 9,
+          "games": 8,
           "won": 8,
           "draw": 0,
-          "lost": 1,
-          "goals": "32:8",
+          "lost": 0,
+          "goals": "30:5",
           "points": 24
         },
         {
@@ -1179,16 +1179,6 @@
         },
         {
           "place": 3,
-          "team": "Bramfeld 1.C-Jun. (A1)",
-          "games": 8,
-          "won": 6,
-          "draw": 0,
-          "lost": 2,
-          "goals": "27:15",
-          "points": 18
-        },
-        {
-          "place": 4,
           "team": "Rahlstedt 3.C-Jun. (A2)",
           "games": 9,
           "won": 5,
@@ -1198,7 +1188,7 @@
           "points": 16
         },
         {
-          "place": 5,
+          "place": 4,
           "team": "GW Eimsbüttel 1.C-Jun. (A1)",
           "games": 9,
           "won": 5,
@@ -1206,6 +1196,16 @@
           "lost": 3,
           "goals": "23:13",
           "points": 16
+        },
+        {
+          "place": 5,
+          "team": "Bramfeld 1.C-Jun. (A1)",
+          "games": 7,
+          "won": 5,
+          "draw": 0,
+          "lost": 2,
+          "goals": "24:13",
+          "points": 15
         },
         {
           "place": 6,
