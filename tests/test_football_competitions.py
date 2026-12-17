@@ -50,15 +50,14 @@ class CompetitionTests(unittest.TestCase):
         out = fc.update_tables(current(), {}, src.__getitem__)["teams"][0]
         self.assertIn(SPRING, out["league_line"])
         self.assertEqual(out["table"][-1]["points"], 4)
-        self.assertIn(AUTUMN, out["table_archive"][0]["league_line"])
-        self.assertEqual(out["table_archive"][0]["table"][0]["points"], 15)
+        self.assertNotIn("table_archive", out)
 
     def test_wrong_team_title_or_season_never_relabels_rows(self):
         self.assertIsNone(fc.table_from_page(page(AUTUMN), SPRING, "26/27", IDENTITY))
         self.assertIsNone(fc.table_from_page(page(SPRING, "25/26"), SPRING, "26/27", IDENTITY))
         self.assertIsNone(fc.table_from_page(page(SPRING, club_id="other"), SPRING, "26/27", IDENTITY))
 
-    def test_network_failure_keeps_the_verified_pair_and_archive(self):
+    def test_network_failure_keeps_the_verified_pair(self):
         src = {fc.CLUB: club(AUTUMN, SPRING), url(1): page(SPRING)}
         used = fc.update_tables(current(), {}, src.__getitem__)
         def offline(_):
@@ -85,7 +84,9 @@ class CompetitionTests(unittest.TestCase):
 
     def test_frontend_uses_label_and_rows_of_same_round(self):
         html = (path.parents[1] / "files/fussball-tabellen.html").read_text()
-        self.assertIn("const t=archive[round-1]||team,rows=t.table||[]", html)
+        self.assertIn("rows=t.table||[]", html)
+        self.assertNotIn("table_archive", html)
+        self.assertNotIn("roundPick", html)
         self.assertIn("esc(t.league_line)", html)
 
 

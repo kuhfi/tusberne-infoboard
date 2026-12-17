@@ -250,7 +250,7 @@ def update_tables(current, previous, get=fetch):
         k = key(t["display_name"])
         old = old_teams.get(k, {})
         same_season = published_season(old.get("league_line", "")) == season
-        archive = list(old.get("table_archive", [])) if same_season else []
+        t.pop("table_archive", None)  # Alte Exportformate nicht weiter veroeffentlichen.
         option = selections.get(k)
         verified = None
         if option:
@@ -259,26 +259,11 @@ def update_tables(current, previous, get=fetch):
             if verified and same_season and old.get("table_verified") and phase(name) < phase(old["league_line"]):
                 verified = None
         if verified:
-            if same_season and old.get("table_verified"):
-                prior = old
-            else:
-                prior = t
-            old_label = prior.get("league_line", "")
-            # Normalise the season and category separately from the staffel name.
-            label_parts = old_label.split(" · ")
-            if len(label_parts) >= 3 and label_parts[1].casefold() != name.casefold() and prior.get("table"):
-                archive.insert(0, {"league_line": old_label, "table": prior["table"]})
             t.update(verified, table_verified=True, table_source=url)
         elif same_season and old.get("table_verified"):
             for field in ("league_line", "table", "table_verified", "table_source"):
                 t[field] = old[field]
 
-        unique = {}
-        for entry in archive:
-            if entry["league_line"] != t["league_line"]:
-                unique.setdefault(entry["league_line"], entry)
-        if unique:
-            t["table_archive"] = list(unique.values())[:3]
         new_teams.append(t)
     return {**current, "teams": new_teams}
 

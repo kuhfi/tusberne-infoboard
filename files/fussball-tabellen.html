@@ -53,7 +53,6 @@ a{color:#0055a5}
 .table tbody tr.berne{background:#0055a5}
 .error{height:auto;min-height:160px;padding:25px}
 .footer{color:#60758b;text-align:center;font-size:13px;padding:25px 0 15px}
-#roundNav[hidden]{display:none}
 .footer strong{color:#063f78}
 @media(max-width:670px){
  #app{display:flex;flex-direction:column;gap:12px}
@@ -64,31 +63,21 @@ a{color:#0055a5}
 }
 </style><meta name="robots" content="noindex,nofollow"></head><body><header class="web-top"><a class="back" href="../index.html">← Zurück zum Infoboard</a><h1>Fußballtabellen</h1><div id="dataStatus" role="status" hidden></div></header>
 <nav class="web-nav" aria-label="Mannschaften auswählen"><label for="teamPick">Mannschaft</label><div class="web-controls"><select id="teamPick" disabled><option>Wird geladen …</option></select><button type="button" id="previous" aria-label="Vorherige Mannschaft">←</button><button type="button" id="following" aria-label="Nächste Mannschaft">→</button></div></nav>
-<div class="web-nav" id="roundNav" hidden><label for="roundPick">Tabellenrunde</label><select id="roundPick"></select></div>
 <div id="count" class="web-count" aria-live="polite"></div><div id="app"><div class="error">Lade Fußballdaten …</div></div><script>
-const app=document.getElementById('app');let data=null,index=0,round=0;
+const app=document.getElementById('app');let data=null,index=0;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const short=s=>String(s??'').replace(/-Jun\./g,'').replace(/\s*\((?:J|A)\d\)\s*/g,'').replace(/\s+/g,' ').trim();
 const dt=g=>g?`${esc(g.date||'')}${g.time?` · ${esc(g.time)} Uhr`:''}${g.competition?` · ${esc(g.competition)}`:''}`:'Keine Daten';
 function game(g,last,label){if(!g)return `<section class="game"><div class="label">${label}</div><div class="gamebody"><div class="date">Keine Daten</div><div class="match"><div class="team">–</div><div class="vs">–</div><div class="team right">–</div></div></div></section>`;const status=String(g.status||'').trim();const scored=last&&g.home_score!=null&&g.away_score!=null;const middle=scored?`<div class="score">${esc(g.home_score)}:${esc(g.away_score)}</div>`:(status?'<div class="vs">–</div>':'<div class="vs">VS</div>');return `<section class="game"><div class="label">${label}</div><div class="gamebody${status?' status-active':''}"><div class="date">${dt(g)}</div><div class="match"><div class="team">${esc(short(g.home))}</div>${middle}<div class="team right">${esc(short(g.away))}</div></div>${status?`<div class="game-status">${esc(status)}</div>`:''}</div></section>`}
-function render(){if(!data?.teams?.length){app.innerHTML='<div class="error">Keine Fußballdaten vorhanden.</div>';return}const team=data.teams[index%data.teams.length],archive=team.table_archive||[];
-const t=archive[round-1]||team,rows=t.table||[],archiveOpen=t!==team;
-const archivePicker=document.getElementById('roundPick');
-document.getElementById('roundNav').hidden=!archive.length;
-archivePicker.replaceChildren(...[team,...archive].map((r,i)=>{
- const o=document.createElement('option');o.value=String(i);
- o.textContent=(i?'Rückblick: ':'Aktuell: ')+r.league_line;return o;
-}));
-archivePicker.value=String(archiveOpen?round:0);
-const goalDifference=rows.some(r=>r.goal_difference!=null&&r.goals==null);const fs=rows.length<=10?22:rows.length<=12?20:rows.length<=14?18:17;app.innerHTML=`<div class="hero"><h1>${esc(team.display_name)}</h1><div class="league">${esc(t.league_line)}</div><div class="count">${index+1}/${data.teams.length}</div></div>${archiveOpen?'':game(team.last_game,true,'LETZTES SPIEL DER MANNSCHAFT')+game(team.next_game,false,'NÄCHSTES SPIEL DER MANNSCHAFT')}<section class="tablecard"><div class="tabletitle">TABELLE · KOMPLETT</div><div class="wrap"><table class="table" style="font-size:${fs}px"><thead><tr><th>Pl</th><th>Mannschaft</th><th>Sp</th><th>G</th><th>U</th><th>V</th><th>${goalDifference?'TD':'Tore'}</th><th>Pkt</th></tr></thead><tbody>${rows.map(r=>`<tr class="${String(r.team).toLowerCase().includes('berne')?'berne':''}"><td>${esc(r.place)}.</td><td>${esc(short(r.team))}</td><td>${esc(r.games)}</td><td>${esc(r.won??'–')}</td><td>${esc(r.draw??'–')}</td><td>${esc(r.lost??'–')}</td><td>${esc(goalDifference?(r.goal_difference??'–'):(r.goals??'–'))}</td><td>${esc(r.points)}</td></tr>`).join('')}</tbody></table></div></section>`}
+function render(){if(!data?.teams?.length){app.innerHTML='<div class="error">Keine Fußballdaten vorhanden.</div>';return}const t=data.teams[index%data.teams.length],rows=t.table||[];
+const goalDifference=rows.some(r=>r.goal_difference!=null&&r.goals==null);const fs=rows.length<=10?22:rows.length<=12?20:rows.length<=14?18:17;app.innerHTML=`<div class="hero"><h1>${esc(t.display_name)}</h1><div class="league">${esc(t.league_line)}</div><div class="count">${index+1}/${data.teams.length}</div></div>${game(t.last_game,true,'LETZTES SPIEL DER MANNSCHAFT')}${game(t.next_game,false,'NÄCHSTES SPIEL DER MANNSCHAFT')}<section class="tablecard"><div class="tabletitle">TABELLE · KOMPLETT</div><div class="wrap"><table class="table" style="font-size:${fs}px"><thead><tr><th>Pl</th><th>Mannschaft</th><th>Sp</th><th>G</th><th>U</th><th>V</th><th>${goalDifference?'TD':'Tore'}</th><th>Pkt</th></tr></thead><tbody>${rows.map(r=>`<tr class="${String(r.team).toLowerCase().includes('berne')?'berne':''}"><td>${esc(r.place)}.</td><td>${esc(short(r.team))}</td><td>${esc(r.games)}</td><td>${esc(r.won??'–')}</td><td>${esc(r.draw??'–')}</td><td>${esc(r.lost??'–')}</td><td>${esc(goalDifference?(r.goal_difference??'–'):(r.goals??'–'))}</td><td>${esc(r.points)}</td></tr>`).join('')}</tbody></table></div></section>`}
 
 const picker=document.getElementById('teamPick'),statusElement=document.getElementById('dataStatus');
 function redraw(){if(!data||!data.teams?.length)return;render();picker.value=String(index);document.getElementById('count').textContent=(index+1)+' von '+data.teams.length+' Mannschaften'}
-function choose(n){if(!data?.teams?.length)return;index=(n+data.teams.length)%data.teams.length;round=0;redraw()}
+function choose(n){if(!data?.teams?.length)return;index=(n+data.teams.length)%data.teams.length;redraw()}
 document.getElementById('previous').addEventListener('click',()=>choose(index-1));
 document.getElementById('following').addEventListener('click',()=>choose(index+1));
 picker.addEventListener('change',()=>choose(Number(picker.value)));
-document.getElementById('roundPick').addEventListener('change',e=>{round=Number(e.target.value);redraw()});
 function dateString(value){if(typeof value!=='string'&&typeof value!=='number')return '';
  const d=typeof value==='number'?new Date(value*1000):new Date(value);
  return Number.isNaN(d.getTime())?'':new Intl.DateTimeFormat('de-DE',{dateStyle:'medium',timeStyle:'short',timeZone:'Europe/Berlin'}).format(d);}
@@ -100,9 +89,8 @@ async function refresh(){
  catch(_){try{next=await readData('../data/fussball-tabellen-snapshot.json');origin='snapshot'}
  catch(_){statusElement.hidden=false;statusElement.textContent='Tabellendaten nicht verfügbar';if(!data)app.innerHTML='<div class="error">Tabellen derzeit nicht verfügbar.</div>';return}}
  const selection=data?.teams?.[index]?.display_name;
- const selectedArchive=data?.teams?.[index]?.table_archive?.[round-1]?.league_line;data=next;
+ data=next;
  index=Math.max(0,data.teams.findIndex(t=>t.display_name===selection));
- round=(data.teams[index].table_archive||[]).findIndex(t=>t.league_line===selectedArchive)+1;
  picker.replaceChildren();data.teams.forEach((t,i)=>{const o=document.createElement('option');o.value=String(i);o.textContent=t.display_name||'Mannschaft '+(i+1);picker.append(o)});
  picker.disabled=false;
  document.getElementById('previous').disabled=data.teams.length<2;
