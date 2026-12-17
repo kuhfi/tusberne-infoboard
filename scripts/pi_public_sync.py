@@ -48,7 +48,7 @@ MAX_REMOVALS = 3
 GAME_FIELDS = ("date", "time", "competition", "home", "away",
                "home_score", "away_score", "status")
 TABLE_FIELDS = ("place", "team", "games", "won", "draw",
-                "lost", "goals", "points")
+                "lost", "goals", "points", "goal_difference")
 
 
 def load_json(path):
@@ -84,6 +84,13 @@ def football_export():
     teams = original.get("teams")
     if not isinstance(teams, list) or len(teams) < 10 or len(teams) > 40:
         raise ValueError("Fussballdaten: unerwartete Mannschaftsanzahl")
+    verified_pi = original.get("field_competitions_verified") is True
+    if "field_competitions_verified" in original and not verified_pi:
+        raise ValueError("Fussballdaten: ungueltiger lokaler Verifikationsstatus")
+    if verified_pi:
+        from football_competitions import key, published_season, source_ok
+        seen = set()
+        season = None
     result = []
     for team in teams:
         if not isinstance(team, dict) or not isinstance(team.get("table"), list):
@@ -93,28 +100,49 @@ def football_export():
             row = clean_scalar_dict(raw, TABLE_FIELDS)
             if row is not None:
                 rows.append(row)
-        result.append({
+        entry = {
             "display_name": str(team.get("display_name", "")),
             "league_line": str(team.get("league_line", "")),
             "last_game": clean_scalar_dict(team.get("last_game"), GAME_FIELDS),
             "next_game": clean_scalar_dict(team.get("next_game"), GAME_FIELDS),
             "table": rows,
-        })
+        }
+        if verified_pi:
+            identity = key(entry["display_name"])
+            team_season = published_season(entry["league_line"])
+            url = team.get("table_source")
+            if (team.get("table_verified") is not True
+                    or not isinstance(url, str)
+                    or not source_ok(url, "/spieltagsuebersicht/")
+                    or "/staffel/" not in url or "?" in url or "#" in url
+                    or not identity or identity in seen or not team_season
+                    or (season is not None and team_season != season)
+                    or not rows or len(rows) != len(team["table"])
+                    or any(not {"place", "team", "games", "points"} <= row.keys()
+                           or not ({"won", "draw", "lost", "goals"} <= row.keys()
+                                   or "goal_difference" in row) for row in rows)):
+                raise ValueError("Fussballdaten: ungueltige verifizierte Pi-Tabelle: " + entry["display_name"])
+            seen.add(identity)
+            season = team_season
+            entry.update(table_verified=True, table_source=url)
+        result.append(entry)
     if sum(len(team["table"]) for team in result) < 80:
         raise ValueError("Fussballdaten unvollstaendig: weniger als 80 Tabellenzeilen")
     new = {"generated_at": original.get("generated_at"), "teams": result}
     target = REPO / "data/fussball_live_data.json"
-    # Im Export selbst ausführen, auch wenn ein bereits gestarteter
-    # Pi-Launcher noch die Befehlszeile der vorigen Version verwendet.
-    from football_competitions import production_get, update_tables
-
     old = load_json(target) if target.is_file() else {}
-    new = update_tables(new, old, get=production_get)
+    if verified_pi:
+        # Die lokale Quelle hat Staffel und Tabelle bereits gemeinsam geprueft.
+        # Keine erneute FUSSBALL.DE-Abfrage und kein Ueberschreiben der Tabellen.
+        print("Fussball: verifizierte Pi-Tabellen direkt uebernommen")
+    else:
+        # Rueckwaertskompatibel bei Ruecknahme der lokalen Integration.
+        from football_competitions import production_get, update_tables
+        new = update_tables(new, old, get=production_get)
     if old.get("teams") == new["teams"]:
         # Keine Commits allein wegen eines neuen Abruf-Zeitstempels.
         new["generated_at"] = old.get("generated_at") or new["generated_at"]
-    return target, encoded(new), len(teams)
-
+    return target, encoded(new), len(new["teams"])
 
 
 def verified_drive_manifest(manifest_bytes, tiles):

@@ -217,3 +217,14 @@ Das [öffentliche Fußballportal](https://kuhfi.github.io/tusberne-infoboard/fil
 - **Wiederherstellung:** Die früheren Dateistände sind in Git erhalten; es wurde kein separates Pi-Backup für diesen reinen Portal-Eingriff erstellt. Bei einer Rücknahme nur die betroffenen Dateien aus dem passenden Vorgängerstand übernehmen bzw. den betroffenen Commit gezielt rückgängig machen. Automatisch erzeugte JSON-Daten anschließend mit dem dazu passenden Export erneut erzeugen und im veröffentlichten Portal prüfen. Nicht den gesamten Zweig zurücksetzen. Die spätere Dokumentation und andere Änderungen bleiben erhalten.
 
 Der [HFV-Kalenderlink](docs/oeffentliche-pdf-dateien.md#externe-hfv-pdf-verweise--17122026) ist separat dokumentiert.
+
+### Gemeinsame Fußball-Datenbasis – 17.12.2026
+
+Nach der lokalen Integration auf dem Raspberry Pi (regulärer Lauf 10:40:16 MEZ mit 17 verifizierten Mannschaften) dient die bereits geprüfte lokale Fußball-JSON als gemeinsame Quelle für TV und Homepage. Der lokale Produzent übernimmt aktuelle Feldstaffel und Tabelle gemeinsam; die öffentliche Seite verwendet weiterhin nur freigegebene Felder.
+
+- Bei `field_competitions_verified: true` übernimmt `scripts/pi_public_sync.py` die verifizierten Ligazeilen und Tabellen direkt, ohne zweite FUSSBALL.DE-Abfrage. Mannschaftsidentität, einheitliche Saison, öffentliche Staffel-URL und Tabellenstruktur werden geprüft. Die Tordifferenz (`goal_difference`) kurzer Wintertabellen bleibt erhalten.
+- Fehlerhafte als verifiziert gekennzeichnete Daten werden nicht als Altformat behandelt. Nur bei fehlender neuer Markierung (z. B. Rücknahme der lokalen Integration) bleibt der bisherige Staffelabgleich als Kompatibilitätsweg verfügbar.
+- Spielstatus, letzte/nächste Spiele, bisherige Feldfilter und unveränderte Zeitstempel bei identischen öffentlichen Inhalten bleiben erhalten. Keine privaten Konfigurationsdateien oder internen Team-IDs werden exportiert.
+- Der vorhandene Publisher übernimmt GitHub-`main` per Fast-Forward vor dem Export. Keine neuen Timer, Dienste oder Pfade erforderlich.
+- Neun gezielte Offline-Tests des Exportabschnitts mit isolierten Testdaten bestanden; die Regressionstests liegen in `tests/test_pi_football_export.py`. Der vollständige Repository-Testlauf und die Abnahme des neuen Exportzweigs im regulären Pi-Dienst stehen zum Änderungszeitpunkt noch aus.
+- Rücknahme: ausschließlich den zusammengehörigen Export-/Test-/Dokumentationscommit revertieren; die lokale Fußballintegration bleibt dabei bestehen. Keine Rücksetzung des gesamten Zweigs.
