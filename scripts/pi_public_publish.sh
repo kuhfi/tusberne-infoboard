@@ -70,7 +70,7 @@ git fetch --quiet origin main
 git merge --ff-only origin/main
 
 echo "=== Freigegebene Inhalte vorbereiten ==="
-python3 scripts/pi_public_sync.py --apply
+python3 scripts/pi_public_sync.py --apply --verified-football
 # Erst nach erfolgreicher, datensparsamer Kabinenplan-Erzeugung wird
 # der neue Link in Kachel 2 freigeschaltet.
 if python3 scripts/pi_cabins_export.py --apply; then

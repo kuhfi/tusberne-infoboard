@@ -3,7 +3,7 @@
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
-      "league_line": "Herren Bezirksliga · BZL 02 · Saison 2026/27",
+      "league_line": "Bezirksliga · BZL 02 · Saison 26/27",
       "last_game": {
         "date": "12.12.2026",
         "time": "13:15",
@@ -28,167 +28,169 @@
           "place": 1,
           "team": "DSC Hanseat 1.Hr.",
           "games": 15,
+          "points": 37,
           "won": 12,
           "draw": 1,
           "lost": 2,
-          "goals": "56:14",
-          "points": 37
+          "goals": "56:14"
         },
         {
           "place": 2,
           "team": "UH-Adler 1.Hr.",
           "games": 17,
+          "points": 33,
           "won": 12,
           "draw": 0,
           "lost": 5,
-          "goals": "54:25",
-          "points": 33
+          "goals": "54:25"
         },
         {
           "place": 3,
           "team": "Duvenstedt 1.Hr.",
           "games": 16,
+          "points": 32,
           "won": 10,
           "draw": 2,
           "lost": 4,
-          "goals": "48:35",
-          "points": 32
+          "goals": "48:35"
         },
         {
           "place": 4,
           "team": "SV Groß Borstel 1.Hr.",
           "games": 17,
+          "points": 28,
           "won": 8,
           "draw": 4,
           "lost": 5,
-          "goals": "40:30",
-          "points": 28
+          "goals": "40:30"
         },
         {
           "place": 5,
           "team": "HSV 3.Hr.",
           "games": 17,
+          "points": 27,
           "won": 7,
           "draw": 6,
           "lost": 4,
-          "goals": "46:27",
-          "points": 27
+          "goals": "46:27"
         },
         {
           "place": 6,
           "team": "VfL 93 1.Hr.",
           "games": 15,
+          "points": 27,
           "won": 8,
           "draw": 3,
           "lost": 4,
-          "goals": "39:22",
-          "points": 27
+          "goals": "39:22"
         },
         {
           "place": 7,
           "team": "Sasel 2.Hr.",
           "games": 17,
+          "points": 26,
           "won": 8,
           "draw": 5,
           "lost": 4,
-          "goals": "41:30",
-          "points": 26
+          "goals": "41:30"
         },
         {
           "place": 8,
           "team": "Harksheide 2.Hr.",
           "games": 17,
+          "points": 25,
           "won": 7,
           "draw": 4,
           "lost": 6,
-          "goals": "34:35",
-          "points": 25
+          "goals": "34:35"
         },
         {
           "place": 9,
           "team": "HEBC 2.Hr.",
           "games": 17,
+          "points": 20,
           "won": 5,
           "draw": 5,
           "lost": 7,
-          "goals": "37:42",
-          "points": 20
+          "goals": "37:42"
         },
         {
           "place": 10,
           "team": "Polonia 1.Hr.",
           "games": 16,
+          "points": 19,
           "won": 5,
           "draw": 4,
           "lost": 7,
-          "goals": "32:41",
-          "points": 19
+          "goals": "32:41"
         },
         {
           "place": 11,
           "team": "Croatia 1.Hr.",
           "games": 17,
+          "points": 18,
           "won": 5,
           "draw": 3,
           "lost": 9,
-          "goals": "33:46",
-          "points": 18
+          "goals": "33:46"
         },
         {
           "place": 12,
           "team": "Wellingsbüttel 1.Hr.",
           "games": 17,
+          "points": 16,
           "won": 5,
           "draw": 4,
           "lost": 8,
-          "goals": "40:41",
-          "points": 16
+          "goals": "40:41"
         },
         {
           "place": 13,
           "team": "Alstertal-Langenhorn 1.Hr.",
           "games": 17,
+          "points": 16,
           "won": 5,
           "draw": 4,
           "lost": 8,
-          "goals": "28:41",
-          "points": 16
+          "goals": "28:41"
         },
         {
           "place": 14,
           "team": "tus BERNE 1.Hr.",
           "games": 16,
+          "points": 13,
           "won": 4,
           "draw": 1,
           "lost": 11,
-          "goals": "26:57",
-          "points": 13
+          "goals": "26:57"
         },
         {
           "place": 15,
           "team": "Eilbek 1.Hr.",
           "games": 17,
+          "points": 11,
           "won": 3,
           "draw": 2,
           "lost": 12,
-          "goals": "21:67",
-          "points": 11
+          "goals": "21:67"
         },
         {
           "place": 16,
           "team": "Walddörfer 1.Hr.",
           "games": 16,
+          "points": 8,
           "won": 3,
           "draw": 2,
           "lost": 11,
-          "goals": "31:53",
-          "points": 8
+          "goals": "31:53"
         }
-      ]
+      ],
+      "table_verified": true,
+      "table_source": "https://www.fussball.de/spieltagsuebersicht/bzl-02-bezirksebene-hamburg-bezirksliga-herren-saison2627-hamburg/-/staffel/0318JSU6K4000006VS5489BTVSK8S3O6-G"
     },
     {
       "display_name": "tus BERNE 3.Hr.",
-      "league_line": "Herren Kreisklasse · KK 06 · Saison 2026/27",
+      "league_line": "Kreisklasse · KK 06 · Saison 26/27",
       "last_game": {
         "date": "05.12.2026",
         "time": "15:00",
@@ -212,167 +214,169 @@
           "place": 1,
           "team": "Polonia 4.Hr.",
           "games": 17,
+          "points": 44,
           "won": 14,
           "draw": 2,
           "lost": 1,
-          "goals": "120:28",
-          "points": 44
+          "goals": "120:28"
         },
         {
           "place": 2,
           "team": "Alstertal-Langenhorn 3.Hr.",
           "games": 17,
+          "points": 43,
           "won": 14,
           "draw": 1,
           "lost": 2,
-          "goals": "114:22",
-          "points": 43
+          "goals": "114:22"
         },
         {
           "place": 3,
           "team": "Poppenbüttel 2.Hr.",
           "games": 17,
+          "points": 36,
           "won": 11,
           "draw": 3,
           "lost": 3,
-          "goals": "66:27",
-          "points": 36
+          "goals": "66:27"
         },
         {
           "place": 4,
           "team": "HSV 5.Hr.",
           "games": 17,
+          "points": 33,
           "won": 10,
           "draw": 3,
           "lost": 4,
-          "goals": "66:28",
-          "points": 33
+          "goals": "66:28"
         },
         {
           "place": 5,
           "team": "tus BERNE 3.Hr.",
           "games": 17,
+          "points": 31,
           "won": 9,
           "draw": 4,
           "lost": 4,
-          "goals": "62:36",
-          "points": 31
+          "goals": "62:36"
         },
         {
           "place": 6,
           "team": "DUWO 08 2.Hr.",
           "games": 17,
+          "points": 30,
           "won": 9,
           "draw": 3,
           "lost": 5,
-          "goals": "52:22",
-          "points": 30
+          "goals": "52:22"
         },
         {
           "place": 7,
           "team": "Nordlichter im NSV 2.Hr.",
           "games": 16,
+          "points": 30,
           "won": 9,
           "draw": 3,
           "lost": 4,
-          "goals": "37:25",
-          "points": 30
+          "goals": "37:25"
         },
         {
           "place": 8,
           "team": "Farmsen 2.Hr.",
           "games": 17,
+          "points": 27,
           "won": 8,
           "draw": 3,
           "lost": 6,
-          "goals": "58:39",
-          "points": 27
+          "goals": "58:39"
         },
         {
           "place": 9,
           "team": "Sasel 4.Hr.",
           "games": 17,
+          "points": 26,
           "won": 8,
           "draw": 2,
           "lost": 7,
-          "goals": "50:49",
-          "points": 26
+          "goals": "50:49"
         },
         {
           "place": 10,
           "team": "Bramfeld 4.Hr.",
           "games": 17,
+          "points": 24,
           "won": 8,
           "draw": 0,
           "lost": 9,
-          "goals": "39:71",
-          "points": 24
+          "goals": "39:71"
         },
         {
           "place": 11,
           "team": "Friedrichsgabe 1.Hr.",
           "games": 16,
+          "points": 23,
           "won": 6,
           "draw": 5,
           "lost": 5,
-          "goals": "49:30",
-          "points": 23
+          "goals": "49:30"
         },
         {
           "place": 12,
           "team": "Hummelsbüttel 1.Hr.",
           "games": 17,
+          "points": 18,
           "won": 6,
           "draw": 0,
           "lost": 11,
-          "goals": "49:67",
-          "points": 18
+          "goals": "49:67"
         },
         {
           "place": 13,
           "team": "FC Hamburg 1.Hr.",
           "games": 17,
+          "points": 8,
           "won": 2,
           "draw": 2,
           "lost": 13,
-          "goals": "38:94",
-          "points": 8
+          "goals": "38:94"
         },
         {
           "place": 14,
           "team": "Condor 4.Hr.",
           "games": 17,
+          "points": 5,
           "won": 1,
           "draw": 2,
           "lost": 14,
-          "goals": "19:82",
-          "points": 5
+          "goals": "19:82"
         },
         {
           "place": 15,
           "team": "Tonndorf-Lohe 2.Hr.",
           "games": 16,
+          "points": 4,
           "won": 1,
           "draw": 1,
           "lost": 14,
-          "goals": "28:103",
-          "points": 4
+          "goals": "28:103"
         },
         {
           "place": 16,
           "team": "Walddörfer 3.Hr.",
           "games": 16,
+          "points": 2,
           "won": 0,
           "draw": 2,
           "lost": 14,
-          "goals": "11:135",
-          "points": 2
+          "goals": "11:135"
         }
-      ]
+      ],
+      "table_verified": true,
+      "table_source": "https://www.fussball.de/spieltagsuebersicht/kk-06-kreisebene-hamburg-kreisklasse-herren-saison2627-hamburg/-/staffel/0318JU06VK00000EVS5489BTVSK8S3O6-G"
     },
     {
       "display_name": "tus BERNE 1.Ü32",
-      "league_line": "Herren Ü32 Landesliga · Ü32-LL 01 · Saison 2026/27",
+      "league_line": "Herren Ü32 Landesliga · Ü32-LL 01 · Saison 26/27",
       "last_game": {
         "date": "05.12.2026",
         "time": "11:00",
@@ -396,117 +400,119 @@
           "place": 1,
           "team": "Poppenbüttel 1.Ü32",
           "games": 9,
+          "points": 20,
           "won": 6,
           "draw": 2,
           "lost": 1,
-          "goals": "30:15",
-          "points": 20
+          "goals": "30:15"
         },
         {
           "place": 2,
           "team": "Eilbek 1.Ü32",
           "games": 10,
+          "points": 19,
           "won": 6,
           "draw": 1,
           "lost": 3,
-          "goals": "11:6",
-          "points": 19
+          "goals": "11:6"
         },
         {
           "place": 3,
           "team": "Bergstedt 1.Ü32",
           "games": 9,
+          "points": 17,
           "won": 5,
           "draw": 2,
           "lost": 2,
-          "goals": "19:10",
-          "points": 17
+          "goals": "19:10"
         },
         {
           "place": 4,
           "team": "UH-Adler 1.Ü32",
           "games": 10,
+          "points": 16,
           "won": 5,
           "draw": 1,
           "lost": 4,
-          "goals": "20:26",
-          "points": 16
+          "goals": "20:26"
         },
         {
           "place": 5,
           "team": "Rahlstedt 1.Ü32",
           "games": 9,
+          "points": 15,
           "won": 4,
           "draw": 3,
           "lost": 2,
-          "goals": "17:12",
-          "points": 15
+          "goals": "17:12"
         },
         {
           "place": 6,
           "team": "Victoria 2.Ü32",
           "games": 9,
+          "points": 14,
           "won": 4,
           "draw": 2,
           "lost": 3,
-          "goals": "18:16",
-          "points": 14
+          "goals": "18:16"
         },
         {
           "place": 7,
           "team": "Wellingsbüttel 1.Ü32",
           "games": 9,
+          "points": 11,
           "won": 3,
           "draw": 2,
           "lost": 4,
-          "goals": "18:17",
-          "points": 11
+          "goals": "18:17"
         },
         {
           "place": 8,
           "team": "BU 2.Ü32",
           "games": 10,
+          "points": 10,
           "won": 3,
           "draw": 1,
           "lost": 6,
-          "goals": "14:21",
-          "points": 10
+          "goals": "14:21"
         },
         {
           "place": 9,
           "team": "Ahrensburg 1.Ü32",
           "games": 8,
+          "points": 8,
           "won": 2,
           "draw": 2,
           "lost": 4,
-          "goals": "14:17",
-          "points": 8
+          "goals": "14:17"
         },
         {
           "place": 10,
           "team": "Alstertal-Langenhorn 1.Ü32",
           "games": 8,
+          "points": 5,
           "won": 1,
           "draw": 2,
           "lost": 5,
-          "goals": "14:19",
-          "points": 5
+          "goals": "14:19"
         },
         {
           "place": 11,
-          "team": "tus BERNE  1.Ü32",
+          "team": "tus BERNE 1.Ü32",
           "games": 9,
+          "points": 5,
           "won": 1,
           "draw": 2,
           "lost": 6,
-          "goals": "11:27",
-          "points": 5
+          "goals": "11:27"
         }
-      ]
+      ],
+      "table_verified": true,
+      "table_source": "https://www.fussball.de/spieltagsuebersicht/ue32-ll-01-hamburg-herren-ue32-landesliga-herren-ue32-saison2627-hamburg/-/staffel/031FKM57TK00000EVS5489BTVUS470OH-G"
     },
     {
       "display_name": "tus BERNE 1.Ü40",
-      "league_line": "Herren Ü40 Landesliga · Ü40-LL 01 · Saison 2026/27",
+      "league_line": "Herren Ü40 Landesliga · Ü40-LL 01 · Saison 26/27",
       "last_game": {
         "date": "11.12.2026",
         "time": "19:45",
@@ -530,127 +536,129 @@
           "place": 1,
           "team": "tus BERNE 1.Ü40",
           "games": 10,
+          "points": 30,
           "won": 10,
           "draw": 0,
           "lost": 0,
-          "goals": "58:10",
-          "points": 30
+          "goals": "58:10"
         },
         {
           "place": 2,
           "team": "Schwarzenbek 1.Ü40",
           "games": 10,
+          "points": 21,
           "won": 7,
           "draw": 0,
           "lost": 3,
-          "goals": "36:16",
-          "points": 21
+          "goals": "36:16"
         },
         {
           "place": 3,
           "team": "SC Wentorf 1.Ü40",
           "games": 11,
+          "points": 19,
           "won": 6,
           "draw": 1,
           "lost": 4,
-          "goals": "27:17",
-          "points": 19
+          "goals": "27:17"
         },
         {
           "place": 4,
           "team": "Wandsetal 1.Ü40",
           "games": 10,
+          "points": 17,
           "won": 5,
           "draw": 2,
           "lost": 3,
-          "goals": "30:18",
-          "points": 17
+          "goals": "30:18"
         },
         {
           "place": 5,
           "team": "Rahlstedt 1.Ü40",
           "games": 11,
+          "points": 17,
           "won": 5,
           "draw": 2,
           "lost": 4,
-          "goals": "19:32",
-          "points": 17
+          "goals": "19:32"
         },
         {
           "place": 6,
           "team": "Wellingsbüttel 1.Ü40",
           "games": 10,
+          "points": 16,
           "won": 5,
           "draw": 1,
           "lost": 4,
-          "goals": "25:16",
-          "points": 16
+          "goals": "25:16"
         },
         {
           "place": 7,
           "team": "Hoisbüttel 1.Ü40",
           "games": 11,
+          "points": 16,
           "won": 5,
           "draw": 1,
           "lost": 5,
-          "goals": "21:18",
-          "points": 16
+          "goals": "21:18"
         },
         {
           "place": 8,
-          "team": "Tonndorf-Lohe/​Condor 1.Ü40 SG",
+          "team": "Tonndorf-Lohe/Condor 1.Ü40 SG",
           "games": 10,
+          "points": 12,
           "won": 4,
           "draw": 0,
           "lost": 6,
-          "goals": "18:26",
-          "points": 12
+          "goals": "18:26"
         },
         {
           "place": 9,
           "team": "Billstedt-Horn 1.Ü40",
           "games": 10,
+          "points": 12,
           "won": 4,
           "draw": 0,
           "lost": 6,
-          "goals": "21:38",
-          "points": 12
+          "goals": "21:38"
         },
         {
           "place": 10,
           "team": "Voran Ohe 1.Ü40",
           "games": 10,
+          "points": 11,
           "won": 3,
           "draw": 2,
           "lost": 5,
-          "goals": "16:27",
-          "points": 11
+          "goals": "16:27"
         },
         {
           "place": 11,
           "team": "Curslack-Neuengamme 1.Ü40",
           "games": 10,
+          "points": 7,
           "won": 2,
           "draw": 1,
           "lost": 7,
-          "goals": "12:30",
-          "points": 7
+          "goals": "12:30"
         },
         {
           "place": 12,
           "team": "Walddörfer 2.Ü40",
           "games": 11,
+          "points": 3,
           "won": 1,
           "draw": 0,
           "lost": 10,
-          "goals": "14:49",
-          "points": 3
+          "goals": "14:49"
         }
-      ]
+      ],
+      "table_verified": true,
+      "table_source": "https://www.fussball.de/spieltagsuebersicht/ue40-ll-01-hamburg-herren-ue40-landesliga-herren-ue40-saison2627-hamburg/-/staffel/031FKMV89C00000EVS5489BTVUS470OH-G"
     },
     {
       "display_name": "tus BERNE 1.Ü50",
-      "league_line": "Herren Ü50 Kreisklasse · Ü50-KK 01 · Saison 2026/27",
+      "league_line": "Herren Ü50 Kreisklasse · Ü50-KK 01 · Saison 26/27",
       "last_game": {
         "date": "06.12.2026",
         "time": "11:00",
@@ -674,107 +682,109 @@
           "place": 1,
           "team": "Walddörfer 1.Ü50",
           "games": 8,
+          "points": 21,
           "won": 7,
           "draw": 0,
           "lost": 1,
-          "goals": "27:11",
-          "points": 21
+          "goals": "27:11"
         },
         {
           "place": 2,
-          "team": "Alteng./​SC V. M./​Cursl.-N. 1.Ü50 SG",
+          "team": "Alteng./SC V. M./Cursl.-N. 1.Ü50 SG",
           "games": 8,
+          "points": 19,
           "won": 6,
           "draw": 1,
           "lost": 1,
-          "goals": "25:7",
-          "points": 19
+          "goals": "25:7"
         },
         {
           "place": 3,
           "team": "Concordia 1.Ü50",
           "games": 7,
+          "points": 16,
           "won": 5,
           "draw": 1,
           "lost": 1,
-          "goals": "21:5",
-          "points": 16
+          "goals": "21:5"
         },
         {
           "place": 4,
-          "team": "Dassendorf/​Aumühle 1.Ü50 SG",
+          "team": "Dassendorf/Aumühle 1.Ü50 SG",
           "games": 7,
+          "points": 13,
           "won": 4,
           "draw": 1,
           "lost": 2,
-          "goals": "26:14",
-          "points": 13
+          "goals": "26:14"
         },
         {
           "place": 5,
           "team": "Düneberg 1.Ü50",
           "games": 8,
+          "points": 13,
           "won": 4,
           "draw": 1,
           "lost": 3,
-          "goals": "13:12",
-          "points": 13
+          "goals": "13:12"
         },
         {
           "place": 6,
-          "team": "SC V. M./​ Alteng./​ Cursl.-N. 1.Ü50 SG",
+          "team": "SC V. M./ Alteng./ Cursl.-N. 1.Ü50 SG",
           "games": 7,
+          "points": 12,
           "won": 4,
           "draw": 1,
           "lost": 2,
-          "goals": "18:9",
-          "points": 12
+          "goals": "18:9"
         },
         {
           "place": 7,
           "team": "tus BERNE 1.Ü50",
           "games": 8,
+          "points": 11,
           "won": 4,
           "draw": 0,
           "lost": 4,
-          "goals": "16:19",
-          "points": 11
+          "goals": "16:19"
         },
         {
           "place": 8,
-          "team": "Meiendorf/​Wandsetal/​Farmsen 1.Ü50 SG",
+          "team": "Meiendorf/Wandsetal/Farmsen 1.Ü50 SG",
           "games": 9,
+          "points": 7,
           "won": 2,
           "draw": 1,
           "lost": 6,
-          "goals": "8:33",
-          "points": 7
+          "goals": "8:33"
         },
         {
           "place": 9,
           "team": "Schwarzenbek 1.Ü50",
           "games": 9,
+          "points": 1,
           "won": 0,
           "draw": 1,
           "lost": 8,
-          "goals": "7:28",
-          "points": 1
+          "goals": "7:28"
         },
         {
           "place": 10,
           "team": "Stapelfeld 1.Ü50",
           "games": 9,
+          "points": 1,
           "won": 0,
           "draw": 1,
           "lost": 8,
-          "goals": "12:35",
-          "points": 1
+          "goals": "12:35"
         }
-      ]
+      ],
+      "table_verified": true,
+      "table_source": "https://www.fussball.de/spieltagsuebersicht/ue50-kk-01-kreisebene-hamburg-herren-ue50-kreisklasse-herren-ue50-saison2627-hamburg/-/staffel/031FKNV91S00000DVS5489BTVUS470OH-G"
     },
     {
       "display_name": "tus BERNE 1.A",
-      "league_line": "A-Junioren Landesliga · U18-LL 02 · Saison 2026/27",
+      "league_line": "A-Junioren Landesliga · U18-LL 02 · Saison 26/27",
       "last_game": {
         "date": "12.12.2026",
         "time": "12:00",
@@ -798,147 +808,149 @@
           "place": 1,
           "team": "Süderelbe 1.A-Jun. (J1)",
           "games": 11,
+          "points": 33,
           "won": 11,
           "draw": 0,
           "lost": 0,
-          "goals": "57:14",
-          "points": 33
+          "goals": "57:14"
         },
         {
           "place": 2,
           "team": "Sternschanze 2.A-Jun. (J1)",
           "games": 11,
+          "points": 28,
           "won": 9,
           "draw": 1,
           "lost": 1,
-          "goals": "50:17",
-          "points": 28
+          "goals": "50:17"
         },
         {
           "place": 3,
           "team": "Niendorf 2.A-Jun. (J1)",
           "games": 11,
+          "points": 26,
           "won": 8,
           "draw": 2,
           "lost": 1,
-          "goals": "38:12",
-          "points": 26
+          "goals": "38:12"
         },
         {
           "place": 4,
           "team": "Sasel 1.A-Jun. (J1)",
           "games": 11,
+          "points": 24,
           "won": 7,
           "draw": 3,
           "lost": 1,
-          "goals": "37:9",
-          "points": 24
+          "goals": "37:9"
         },
         {
           "place": 5,
           "team": "Nienstedten 2.A-Jun. (J1)",
           "games": 11,
+          "points": 19,
           "won": 6,
           "draw": 1,
           "lost": 4,
-          "goals": "59:32",
-          "points": 19
+          "goals": "59:32"
         },
         {
           "place": 6,
           "team": "tus BERNE 1.A-Jun. (J1)",
           "games": 11,
+          "points": 15,
           "won": 5,
           "draw": 0,
           "lost": 6,
-          "goals": "14:23",
-          "points": 15
+          "goals": "14:23"
         },
         {
           "place": 7,
           "team": "Altona 93 2.A-Jun. (J2)",
           "games": 11,
+          "points": 14,
           "won": 4,
           "draw": 2,
           "lost": 5,
-          "goals": "22:23",
-          "points": 14
+          "goals": "22:23"
         },
         {
           "place": 8,
           "team": "Willinghusen 2.A-Jun. (J1)",
           "games": 11,
+          "points": 14,
           "won": 4,
           "draw": 2,
           "lost": 5,
-          "goals": "23:30",
-          "points": 14
+          "goals": "23:30"
         },
         {
           "place": 9,
           "team": "Teutonia 05 3.A-Jun. (J2)",
           "games": 10,
+          "points": 11,
           "won": 3,
           "draw": 2,
           "lost": 5,
-          "goals": "30:32",
-          "points": 11
+          "goals": "30:32"
         },
         {
           "place": 10,
           "team": "Rissen 1.A-Jun. (J1)",
           "games": 11,
+          "points": 11,
           "won": 3,
           "draw": 2,
           "lost": 6,
-          "goals": "28:38",
-          "points": 11
+          "goals": "28:38"
         },
         {
           "place": 11,
           "team": "Nordlichter im NSV 1.A-Jun. (J1)",
           "games": 11,
+          "points": 10,
           "won": 3,
           "draw": 1,
           "lost": 7,
-          "goals": "21:32",
-          "points": 10
+          "goals": "21:32"
         },
         {
           "place": 12,
           "team": "BU 2.A-Jun. (J2)",
           "games": 10,
+          "points": 7,
           "won": 2,
           "draw": 1,
           "lost": 7,
-          "goals": "20:40",
-          "points": 7
+          "goals": "20:40"
         },
         {
           "place": 13,
           "team": "Glashütte 2.A-Jun. (J1)",
           "games": 11,
+          "points": 7,
           "won": 2,
           "draw": 1,
           "lost": 8,
-          "goals": "17:41",
-          "points": 7
+          "goals": "17:41"
         },
         {
           "place": 14,
           "team": "Walddörfer 3.A-Jun. (J2)",
           "games": 11,
+          "points": 0,
           "won": 0,
           "draw": 0,
           "lost": 11,
-          "goals": "7:80",
-          "points": 0
+          "goals": "7:80"
         }
-      ]
+      ],
+      "table_verified": true,
+      "table_source": "https://www.fussball.de/spieltagsuebersicht/u18-ll-02-hamburg-a-junioren-landesliga-a-junioren-saison2627-hamburg/-/staffel/031G10JPFC00000EVS5489BUVSJ4CRAP-G"
     },
     {
       "display_name": "tus BERNE 1.B",
-      "league_line": "B-Junioren Landesliga · U16-LL 04 · Saison 2026/27",
+      "league_line": "B-Junioren Landesliga · U16-LL 04 · Saison 26/27",
       "last_game": {
         "date": "13.12.2026",
         "time": "15:00",
@@ -962,107 +974,109 @@
           "place": 1,
           "team": "tus BERNE 1.B-Jun. (J1)",
           "games": 9,
+          "points": 21,
           "won": 6,
           "draw": 3,
           "lost": 0,
-          "goals": "42:15",
-          "points": 21
+          "goals": "42:15"
         },
         {
           "place": 2,
           "team": "Süderelbe 3.B-Jun. (J1)",
           "games": 9,
+          "points": 21,
           "won": 7,
           "draw": 0,
           "lost": 2,
-          "goals": "27:15",
-          "points": 21
+          "goals": "27:15"
         },
         {
           "place": 3,
           "team": "Vorw. Wacker 2.B-Jun. (J1)",
           "games": 9,
+          "points": 20,
           "won": 6,
           "draw": 2,
           "lost": 1,
-          "goals": "39:17",
-          "points": 20
+          "goals": "39:17"
         },
         {
           "place": 4,
           "team": "BU 2.B-Jun. (J1)",
           "games": 9,
+          "points": 16,
           "won": 5,
           "draw": 1,
           "lost": 3,
-          "goals": "25:18",
-          "points": 16
+          "goals": "25:18"
         },
         {
           "place": 5,
           "team": "Rahlstedt 2.B-Jun. (J1)",
           "games": 9,
+          "points": 14,
           "won": 4,
           "draw": 2,
           "lost": 3,
-          "goals": "26:20",
-          "points": 14
+          "goals": "26:20"
         },
         {
           "place": 6,
           "team": "Niendorf 2.B-Jun. (J1)",
           "games": 9,
+          "points": 13,
           "won": 4,
           "draw": 1,
           "lost": 4,
-          "goals": "25:22",
-          "points": 13
+          "goals": "25:22"
         },
         {
           "place": 7,
           "team": "Lemsahl 1.B-Jun. (J1)",
           "games": 9,
+          "points": 13,
           "won": 4,
           "draw": 1,
           "lost": 4,
-          "goals": "24:22",
-          "points": 13
+          "goals": "24:22"
         },
         {
           "place": 8,
           "team": "HSV 3.B-Jun. (J1)",
           "games": 9,
+          "points": 9,
           "won": 3,
           "draw": 0,
           "lost": 6,
-          "goals": "20:43",
-          "points": 9
+          "goals": "20:43"
         },
         {
           "place": 9,
           "team": "Curslack-Neuengamme 1.B-Jun. (J1)",
           "games": 9,
+          "points": 1,
           "won": 0,
           "draw": 1,
           "lost": 8,
-          "goals": "9:34",
-          "points": 1
+          "goals": "9:34"
         },
         {
           "place": 10,
           "team": "Einigkeit 1.B-Jun. (J1)",
           "games": 9,
+          "points": 1,
           "won": 0,
           "draw": 1,
           "lost": 8,
-          "goals": "8:39",
-          "points": 1
+          "goals": "8:39"
         }
-      ]
+      ],
+      "table_verified": true,
+      "table_source": "https://www.fussball.de/spieltagsuebersicht/u16-ll-04-hamburg-b-junioren-landesliga-b-junioren-saison2627-hamburg/-/staffel/031G16V52S000004VS5489BUVSJ4CRAP-G"
     },
     {
       "display_name": "tus BERNE 2.B",
-      "league_line": "B-Junioren Kreisliga · U16-KL 03 · Saison 2026/27",
+      "league_line": "B-Junioren Kreisklasse · U16-KK 07 Frühjahr · Saison 26/27",
       "last_game": {
         "date": "07.11.2026",
         "time": "13:00",
@@ -1086,57 +1100,116 @@
           "place": 1,
           "team": "Billstedt-Horn 1.B-Jun. (J1)",
           "games": 0,
+          "points": 0,
           "won": 0,
           "draw": 0,
           "lost": 0,
-          "goals": "0:0",
-          "points": 0
+          "goals": "0:0"
         },
         {
           "place": 1,
           "team": "HNT 1.B-Jun. (J1)",
           "games": 0,
+          "points": 0,
           "won": 0,
           "draw": 0,
           "lost": 0,
-          "goals": "0:0",
-          "points": 0
+          "goals": "0:0"
         },
         {
           "place": 1,
-          "team": "Hörnerkirchen/​Horst 1.B-Jun. (J1) SG",
+          "team": "Hörnerkirchen/Horst 1.B-Jun. (J1) SG",
           "games": 0,
+          "points": 0,
           "won": 0,
           "draw": 0,
           "lost": 0,
-          "goals": "0:0",
-          "points": 0
+          "goals": "0:0"
         },
         {
           "place": 1,
           "team": "Sternschanze 3.B-Jun. (J2)",
           "games": 0,
+          "points": 0,
           "won": 0,
           "draw": 0,
           "lost": 0,
-          "goals": "0:0",
-          "points": 0
+          "goals": "0:0"
         },
         {
           "place": 1,
           "team": "tus BERNE 2.B-Jun. (J2)",
           "games": 0,
+          "points": 0,
           "won": 0,
           "draw": 0,
           "lost": 0,
-          "goals": "0:0",
-          "points": 0
+          "goals": "0:0"
+        }
+      ],
+      "table_verified": true,
+      "table_source": "https://www.fussball.de/spieltagsuebersicht/u16-kk-07-fruehjahr-kreisebene-hamburg-b-junioren-kreisklasse-b-junioren-saison2627-hamburg/-/staffel/032V3M5UIS000003VS5489BTVVR6862L-G",
+      "table_archive": [
+        {
+          "league_line": "B-Junioren Kreisliga · U16-KL 03 · Saison 2026/27",
+          "table": [
+            {
+              "place": 1,
+              "team": "Billstedt-Horn 1.B-Jun. (J1)",
+              "games": 0,
+              "won": 0,
+              "draw": 0,
+              "lost": 0,
+              "goals": "0:0",
+              "points": 0
+            },
+            {
+              "place": 1,
+              "team": "HNT 1.B-Jun. (J1)",
+              "games": 0,
+              "won": 0,
+              "draw": 0,
+              "lost": 0,
+              "goals": "0:0",
+              "points": 0
+            },
+            {
+              "place": 1,
+              "team": "Hörnerkirchen/​Horst 1.B-Jun. (J1) SG",
+              "games": 0,
+              "won": 0,
+              "draw": 0,
+              "lost": 0,
+              "goals": "0:0",
+              "points": 0
+            },
+            {
+              "place": 1,
+              "team": "Sternschanze 3.B-Jun. (J2)",
+              "games": 0,
+              "won": 0,
+              "draw": 0,
+              "lost": 0,
+              "goals": "0:0",
+              "points": 0
+            },
+            {
+              "place": 1,
+              "team": "tus BERNE 2.B-Jun. (J2)",
+              "games": 0,
+              "won": 0,
+              "draw": 0,
+              "lost": 0,
+              "goals": "0:0",
+              "points": 0
+            }
+          ]
         }
       ]
     },
     {
       "display_name": "tus BERNE 1.C",
-      "league_line": "C-Junioren Bezirksliga · U15-BZL 02 · Saison 2026/27",
+      "league_line": "C-Junioren Bezirksliga · U15-BZL 02 · Saison 26/27",
       "last_game": {
         "date": "13.12.2026",
         "time": "13:00",
@@ -1161,107 +1234,109 @@
           "place": 1,
           "team": "Alstertal-Langenhorn 2.C-Jun. (A1)",
           "games": 8,
+          "points": 24,
           "won": 8,
           "draw": 0,
           "lost": 0,
-          "goals": "30:5",
-          "points": 24
+          "goals": "30:5"
         },
         {
           "place": 2,
           "team": "Farmsen 1.C-Jun. (A1)",
           "games": 9,
+          "points": 19,
           "won": 6,
           "draw": 1,
           "lost": 2,
-          "goals": "28:8",
-          "points": 19
+          "goals": "28:8"
         },
         {
           "place": 3,
           "team": "Rahlstedt 3.C-Jun. (A2)",
           "games": 9,
+          "points": 16,
           "won": 5,
           "draw": 1,
           "lost": 3,
-          "goals": "26:12",
-          "points": 16
+          "goals": "26:12"
         },
         {
           "place": 4,
           "team": "GW Eimsbüttel 1.C-Jun. (A1)",
           "games": 9,
+          "points": 16,
           "won": 5,
           "draw": 1,
           "lost": 3,
-          "goals": "23:13",
-          "points": 16
+          "goals": "23:13"
         },
         {
           "place": 5,
           "team": "Bramfeld 1.C-Jun. (A1)",
           "games": 7,
+          "points": 15,
           "won": 5,
           "draw": 0,
           "lost": 2,
-          "goals": "24:13",
-          "points": 15
+          "goals": "24:13"
         },
         {
           "place": 6,
           "team": "VfL 93 2.C-Jun. (A2)",
           "games": 8,
+          "points": 13,
           "won": 4,
           "draw": 1,
           "lost": 3,
-          "goals": "28:23",
-          "points": 13
+          "goals": "28:23"
         },
         {
           "place": 7,
           "team": "UH-Adler 1.C-Jun. (A1)",
           "games": 9,
+          "points": 13,
           "won": 4,
           "draw": 1,
           "lost": 4,
-          "goals": "26:26",
-          "points": 13
+          "goals": "26:26"
         },
         {
           "place": 8,
           "team": "tus BERNE 1.C-Jun. (A1)",
           "games": 9,
+          "points": 6,
           "won": 2,
           "draw": 0,
           "lost": 7,
-          "goals": "15:40",
-          "points": 6
+          "goals": "15:40"
         },
         {
           "place": 9,
           "team": "HSV 4.C-Jun. (A3)",
           "games": 9,
+          "points": 4,
           "won": 1,
           "draw": 1,
           "lost": 7,
-          "goals": "18:40",
-          "points": 4
+          "goals": "18:40"
         },
         {
           "place": 10,
           "team": "Sasel 4.C-Jun. (A2)",
           "games": 9,
+          "points": 0,
           "won": 0,
           "draw": 0,
           "lost": 9,
-          "goals": "9:47",
-          "points": 0
+          "goals": "9:47"
         }
-      ]
+      ],
+      "table_verified": true,
+      "table_source": "https://www.fussball.de/spieltagsuebersicht/u15-bzl-02-bezirksebene-hamburg-c-junioren-bezirksliga-c-junioren-saison2627-hamburg/-/staffel/031G19I3F8000004VS5489BUVSJ4CRAP-G"
     },
     {
       "display_name": "tus BERNE 2.C",
-      "league_line": "C-Junioren Kreisliga · U15-KL 03 · Saison 2026/27",
+      "league_line": "C-Junioren Kreisliga · U15-KL 03 · Saison 26/27",
       "last_game": {
         "date": "06.12.2026",
         "time": "17:00",
@@ -1285,67 +1360,69 @@
           "place": 1,
           "team": "Meiendorf 2.C-Jun. (A1)",
           "games": 6,
+          "points": 15,
           "won": 5,
           "draw": 0,
           "lost": 1,
-          "goals": "19:6",
-          "points": 15
+          "goals": "19:6"
         },
         {
           "place": 2,
           "team": "Glashütte 3.C-Jun. (A2)",
           "games": 7,
+          "points": 13,
           "won": 4,
           "draw": 1,
           "lost": 2,
-          "goals": "28:20",
-          "points": 13
+          "goals": "28:20"
         },
         {
           "place": 3,
           "team": "Poppenbüttel 3.C-Jun. (A2)",
           "games": 7,
+          "points": 11,
           "won": 3,
           "draw": 2,
           "lost": 2,
-          "goals": "26:24",
-          "points": 11
+          "goals": "26:24"
         },
         {
           "place": 4,
           "team": "tus BERNE 2.C-Jun. (A2)",
           "games": 7,
+          "points": 7,
           "won": 2,
           "draw": 1,
           "lost": 4,
-          "goals": "21:24",
-          "points": 7
+          "goals": "21:24"
         },
         {
           "place": 5,
           "team": "TuS Hamburg 2.C-Jun. (A1)",
           "games": 7,
+          "points": 7,
           "won": 2,
           "draw": 1,
           "lost": 4,
-          "goals": "15:22",
-          "points": 7
+          "goals": "15:22"
         },
         {
           "place": 6,
           "team": "DUWO 08 1.C-Jun. (A1)",
           "games": 6,
+          "points": 3,
           "won": 0,
           "draw": 3,
           "lost": 3,
-          "goals": "11:24",
-          "points": 3
+          "goals": "11:24"
         }
-      ]
+      ],
+      "table_verified": true,
+      "table_source": "https://www.fussball.de/spieltagsuebersicht/u15-kl-03-kreisebene-hamburg-c-junioren-kreisliga-c-junioren-saison2627-hamburg/-/staffel/032LAK7VAK000004VS5489BUVT7T9F23-G"
     },
     {
       "display_name": "tus BERNE 3.C",
-      "league_line": "C-Junioren Kreisliga · U14-KL 06 Herbst · Saison 2026/27",
+      "league_line": "C-Junioren Kreisliga · U14-KL 12 Frühjahr · Saison 26/27",
       "last_game": {
         "date": "28.11.2026",
         "time": "09:00",
@@ -1367,89 +1444,158 @@
       "table": [
         {
           "place": 1,
-          "team": "Bramfeld 2.C-Jun. (J1)",
-          "games": 7,
-          "won": 7,
-          "draw": 0,
-          "lost": 0,
-          "goals": "36:10",
-          "points": 21
-        },
-        {
-          "place": 2,
-          "team": "Walddörfer 2.C-Jun. (J1)",
-          "games": 7,
-          "won": 6,
-          "draw": 0,
-          "lost": 1,
-          "goals": "37:12",
-          "points": 18
-        },
-        {
-          "place": 3,
-          "team": "tus BERNE 3.C-Jun. (J1)",
-          "games": 7,
-          "won": 5,
-          "draw": 0,
-          "lost": 2,
-          "goals": "29:19",
-          "points": 15
-        },
-        {
-          "place": 4,
-          "team": "SV Groß Borstel 4.C-Jun. (J2)",
-          "games": 7,
-          "won": 4,
-          "draw": 0,
-          "lost": 3,
-          "goals": "22:16",
-          "points": 12
-        },
-        {
-          "place": 5,
-          "team": "Sperber 1.C-Jun. (J1)",
-          "games": 7,
-          "won": 3,
-          "draw": 0,
-          "lost": 4,
-          "goals": "27:29",
-          "points": 9
-        },
-        {
-          "place": 6,
-          "team": "Meiendorf 3.C-Jun. (J2)",
-          "games": 7,
-          "won": 2,
-          "draw": 0,
-          "lost": 5,
-          "goals": "9:34",
-          "points": 6
-        },
-        {
-          "place": 7,
-          "team": "Duvenstedt 1.C-Jun. (J1)",
-          "games": 7,
-          "won": 1,
-          "draw": 0,
-          "lost": 6,
-          "goals": "6:34",
-          "points": 3
-        },
-        {
-          "place": 8,
-          "team": "Lemsahl 1.C-Jun. (J1)",
-          "games": 7,
+          "team": "Concordia 4.C-Jun. (J2)",
+          "games": 0,
+          "points": 0,
           "won": 0,
           "draw": 0,
-          "lost": 7,
-          "goals": "11:23",
-          "points": 0
+          "lost": 0,
+          "goals": "0:0"
+        },
+        {
+          "place": 1,
+          "team": "HT 16 3.C-Jun. (J2)",
+          "games": 0,
+          "points": 0,
+          "won": 0,
+          "draw": 0,
+          "lost": 0,
+          "goals": "0:0"
+        },
+        {
+          "place": 1,
+          "team": "Sperber 1.C-Jun. (J1)",
+          "games": 0,
+          "points": 0,
+          "won": 0,
+          "draw": 0,
+          "lost": 0,
+          "goals": "0:0"
+        },
+        {
+          "place": 1,
+          "team": "Sternschanze 2.C-Jun. (J2)",
+          "games": 0,
+          "points": 0,
+          "won": 0,
+          "draw": 0,
+          "lost": 0,
+          "goals": "0:0"
+        },
+        {
+          "place": 1,
+          "team": "West-Eimsbüttel 2.C-Jun. (J1)",
+          "games": 0,
+          "points": 0,
+          "won": 0,
+          "draw": 0,
+          "lost": 0,
+          "goals": "0:0"
+        },
+        {
+          "place": 1,
+          "team": "tus BERNE 3.C-Jun. (J1)",
+          "games": 0,
+          "points": 0,
+          "won": 0,
+          "draw": 0,
+          "lost": 0,
+          "goals": "0:0"
+        }
+      ],
+      "table_verified": true,
+      "table_source": "https://www.fussball.de/spieltagsuebersicht/u14-kl-12-fruehjahr-kreisebene-hamburg-c-junioren-kreisliga-c-junioren-saison2627-hamburg/-/staffel/032V3RDE74000004VS5489BTVVR6862L-G",
+      "table_archive": [
+        {
+          "league_line": "C-Junioren Kreisliga · U14-KL 06 Herbst · Saison 2026/27",
+          "table": [
+            {
+              "place": 1,
+              "team": "Bramfeld 2.C-Jun. (J1)",
+              "games": 7,
+              "won": 7,
+              "draw": 0,
+              "lost": 0,
+              "goals": "36:10",
+              "points": 21
+            },
+            {
+              "place": 2,
+              "team": "Walddörfer 2.C-Jun. (J1)",
+              "games": 7,
+              "won": 6,
+              "draw": 0,
+              "lost": 1,
+              "goals": "37:12",
+              "points": 18
+            },
+            {
+              "place": 3,
+              "team": "tus BERNE 3.C-Jun. (J1)",
+              "games": 7,
+              "won": 5,
+              "draw": 0,
+              "lost": 2,
+              "goals": "29:19",
+              "points": 15
+            },
+            {
+              "place": 4,
+              "team": "SV Groß Borstel 4.C-Jun. (J2)",
+              "games": 7,
+              "won": 4,
+              "draw": 0,
+              "lost": 3,
+              "goals": "22:16",
+              "points": 12
+            },
+            {
+              "place": 5,
+              "team": "Sperber 1.C-Jun. (J1)",
+              "games": 7,
+              "won": 3,
+              "draw": 0,
+              "lost": 4,
+              "goals": "27:29",
+              "points": 9
+            },
+            {
+              "place": 6,
+              "team": "Meiendorf 3.C-Jun. (J2)",
+              "games": 7,
+              "won": 2,
+              "draw": 0,
+              "lost": 5,
+              "goals": "9:34",
+              "points": 6
+            },
+            {
+              "place": 7,
+              "team": "Duvenstedt 1.C-Jun. (J1)",
+              "games": 7,
+              "won": 1,
+              "draw": 0,
+              "lost": 6,
+              "goals": "6:34",
+              "points": 3
+            },
+            {
+              "place": 8,
+              "team": "Lemsahl 1.C-Jun. (J1)",
+              "games": 7,
+              "won": 0,
+              "draw": 0,
+              "lost": 7,
+              "goals": "11:23",
+              "points": 0
+            }
+          ]
         }
       ]
     },
     {
       "display_name": "tus BERNE 4.C 7er",
-      "league_line": "C-Junioren Kreisklasse 7er · U15-KK 71 7er Herbst · Saison 2026/27",
+      "league_line": "C-Junioren Kreisklasse · U15-KK 77 7er Frühjahr · Saison 26/27",
       "last_game": {
         "date": "28.11.2026",
         "time": "13:00",
@@ -1471,59 +1617,148 @@
       "table": [
         {
           "place": 1,
-          "team": "Nordlichter im NSV 1.C-Jun. (A1) 7er",
-          "games": 8,
-          "won": 7,
-          "draw": 1,
-          "lost": 0,
-          "goals": "46:5",
-          "points": 22
-        },
-        {
-          "place": 2,
-          "team": "Polonia 1.C-Jun. (A1) 7er",
-          "games": 8,
-          "won": 5,
-          "draw": 1,
-          "lost": 2,
-          "goals": "40:11",
-          "points": 16
-        },
-        {
-          "place": 3,
-          "team": "Hummelsbüttel 1.C-Jun. (A1) 7er",
-          "games": 8,
-          "won": 2,
-          "draw": 1,
-          "lost": 5,
-          "goals": "12:33",
-          "points": 7
-        },
-        {
-          "place": 4,
-          "team": "tus BERNE 4.C-Jun. (A3) 7er",
-          "games": 8,
-          "won": 2,
-          "draw": 1,
-          "lost": 5,
-          "goals": "19:45",
-          "points": 7
-        },
-        {
-          "place": 5,
-          "team": "Sternschanze 3.C-Jun. (A1)",
-          "games": 8,
-          "won": 2,
+          "team": "Düneberg 3.C-Jun. (A3) 7er",
+          "games": 0,
+          "points": 0,
+          "won": 0,
           "draw": 0,
-          "lost": 6,
-          "goals": "13:36",
-          "points": 6
+          "lost": 0,
+          "goals": "0:0"
+        },
+        {
+          "place": 1,
+          "team": "Eilbek 2.C-Jun. (A2) 7er",
+          "games": 0,
+          "points": 0,
+          "won": 0,
+          "draw": 0,
+          "lost": 0,
+          "goals": "0:0"
+        },
+        {
+          "place": 1,
+          "team": "Hummelsbüttel 1.C-Jun. (A1) 7er",
+          "games": 0,
+          "points": 0,
+          "won": 0,
+          "draw": 0,
+          "lost": 0,
+          "goals": "0:0"
+        },
+        {
+          "place": 1,
+          "team": "Meiendorf 4.C-Jun. (A2) 7er",
+          "games": 0,
+          "points": 0,
+          "won": 0,
+          "draw": 0,
+          "lost": 0,
+          "goals": "0:0"
+        },
+        {
+          "place": 1,
+          "team": "Moorburg 1.C-Jun. (A1) 7er",
+          "games": 0,
+          "points": 0,
+          "won": 0,
+          "draw": 0,
+          "lost": 0,
+          "goals": "0:0"
+        },
+        {
+          "place": 1,
+          "team": "Urania 2.C-Jun. (A2) 7er",
+          "games": 0,
+          "points": 0,
+          "won": 0,
+          "draw": 0,
+          "lost": 0,
+          "goals": "0:0"
+        },
+        {
+          "place": 1,
+          "team": "Voran Ohe 3.C-Jun. (A1) 7er",
+          "games": 0,
+          "points": 0,
+          "won": 0,
+          "draw": 0,
+          "lost": 0,
+          "goals": "0:0"
+        },
+        {
+          "place": 1,
+          "team": "tus BERNE 4.C-Jun. (A3) 7er",
+          "games": 0,
+          "points": 0,
+          "won": 0,
+          "draw": 0,
+          "lost": 0,
+          "goals": "0:0"
+        }
+      ],
+      "table_verified": true,
+      "table_source": "https://www.fussball.de/spieltagsuebersicht/u15-kk-77-7er-fruehjahr-kreisebene-hamburg-c-junioren-kreisklasse-c-junioren-saison2627-hamburg/-/staffel/032V3TQUH0000005VS5489BTVVR6862L-G",
+      "table_archive": [
+        {
+          "league_line": "C-Junioren Kreisklasse 7er · U15-KK 71 7er Herbst · Saison 2026/27",
+          "table": [
+            {
+              "place": 1,
+              "team": "Nordlichter im NSV 1.C-Jun. (A1) 7er",
+              "games": 8,
+              "won": 7,
+              "draw": 1,
+              "lost": 0,
+              "goals": "46:5",
+              "points": 22
+            },
+            {
+              "place": 2,
+              "team": "Polonia 1.C-Jun. (A1) 7er",
+              "games": 8,
+              "won": 5,
+              "draw": 1,
+              "lost": 2,
+              "goals": "40:11",
+              "points": 16
+            },
+            {
+              "place": 3,
+              "team": "Hummelsbüttel 1.C-Jun. (A1) 7er",
+              "games": 8,
+              "won": 2,
+              "draw": 1,
+              "lost": 5,
+              "goals": "12:33",
+              "points": 7
+            },
+            {
+              "place": 4,
+              "team": "tus BERNE 4.C-Jun. (A3) 7er",
+              "games": 8,
+              "won": 2,
+              "draw": 1,
+              "lost": 5,
+              "goals": "19:45",
+              "points": 7
+            },
+            {
+              "place": 5,
+              "team": "Sternschanze 3.C-Jun. (A1)",
+              "games": 8,
+              "won": 2,
+              "draw": 0,
+              "lost": 6,
+              "goals": "13:36",
+              "points": 6
+            }
+          ]
         }
       ]
     },
     {
       "display_name": "tus BERNE 1.D",
-      "league_line": "D-Junioren Verbandsliga · U13-OL 02 Herbst · Saison 2026/27",
+      "league_line": "D-Junioren Verbandsliga · U13-OL 02 Herbst · Saison 26/27",
       "last_game": {
         "date": "05.12.2026",
         "time": "18:00",
@@ -1547,57 +1782,59 @@
           "place": 1,
           "team": "tus BERNE 1.D-Jun. (A1)",
           "games": 4,
+          "points": 9,
           "won": 3,
           "draw": 0,
           "lost": 1,
-          "goals": "23:6",
-          "points": 9
+          "goals": "23:6"
         },
         {
           "place": 2,
           "team": "Vorw. Wacker 1.D-Jun. (A1)",
           "games": 4,
+          "points": 9,
           "won": 3,
           "draw": 0,
           "lost": 1,
-          "goals": "22:8",
-          "points": 9
+          "goals": "22:8"
         },
         {
           "place": 3,
           "team": "Poppenbüttel 1.D-Jun. (A1)",
           "games": 4,
+          "points": 7,
           "won": 2,
           "draw": 1,
           "lost": 1,
-          "goals": "22:15",
-          "points": 7
+          "goals": "22:15"
         },
         {
           "place": 4,
           "team": "Condor 1.D-Jun. (A1)",
           "games": 4,
+          "points": 4,
           "won": 1,
           "draw": 1,
           "lost": 2,
-          "goals": "12:24",
-          "points": 4
+          "goals": "12:24"
         },
         {
           "place": 5,
           "team": "Concordia 1.D-Jun. (A1)",
           "games": 4,
+          "points": 0,
           "won": 0,
           "draw": 0,
           "lost": 4,
-          "goals": "4:30",
-          "points": 0
+          "goals": "4:30"
         }
-      ]
+      ],
+      "table_verified": true,
+      "table_source": "https://www.fussball.de/spieltagsuebersicht/u13-ol-02-herbst-hamburg-d-junioren-verbandsliga-d-junioren-saison2627-hamburg/-/staffel/031G9J2134000005VS5489BTVVG7L386-G"
     },
     {
       "display_name": "tus BERNE 2.D",
-      "league_line": "D-Junioren Landesliga · U12-LL 09 Herbst · Saison 2026/27",
+      "league_line": "D-Junioren Landesliga · U12-LL 04 Winter · Saison 26/27",
       "last_game": {
         "date": "13.12.2026",
         "time": "13:00",
@@ -1622,47 +1859,96 @@
           "place": 1,
           "team": "Rahlstedt 3.D-Jun. (J1)",
           "games": 3,
+          "points": 9,
           "won": 3,
           "draw": 0,
           "lost": 0,
-          "goals": "20:8",
-          "points": 9
+          "goals": "20:8"
         },
         {
           "place": 2,
           "team": "Germania 1.D-Jun. (J1)",
           "games": 3,
+          "points": 6,
           "won": 2,
           "draw": 0,
           "lost": 1,
-          "goals": "13:7",
-          "points": 6
+          "goals": "13:7"
         },
         {
           "place": 3,
           "team": "tus BERNE 2.D-Jun. (J1)",
           "games": 3,
+          "points": 3,
           "won": 1,
           "draw": 0,
           "lost": 2,
-          "goals": "8:16",
-          "points": 3
+          "goals": "8:16"
         },
         {
           "place": 4,
           "team": "Sasel 13.D-Jun. (J7)",
           "games": 3,
+          "points": 0,
           "won": 0,
           "draw": 0,
           "lost": 3,
-          "goals": "6:16",
-          "points": 0
+          "goals": "6:16"
+        }
+      ],
+      "table_verified": true,
+      "table_source": "https://www.fussball.de/spieltagsuebersicht/u12-ll-04-winter-hamburg-d-junioren-landesliga-d-junioren-saison2627-hamburg/-/staffel/032EHEP6QO000004VS5489BUVSGKI48U-G",
+      "table_archive": [
+        {
+          "league_line": "D-Junioren Landesliga · U12-LL 09 Herbst · Saison 2026/27",
+          "table": [
+            {
+              "place": 1,
+              "team": "Rahlstedt 3.D-Jun. (J1)",
+              "games": 3,
+              "won": 3,
+              "draw": 0,
+              "lost": 0,
+              "goals": "20:8",
+              "points": 9
+            },
+            {
+              "place": 2,
+              "team": "Germania 1.D-Jun. (J1)",
+              "games": 3,
+              "won": 2,
+              "draw": 0,
+              "lost": 1,
+              "goals": "13:7",
+              "points": 6
+            },
+            {
+              "place": 3,
+              "team": "tus BERNE 2.D-Jun. (J1)",
+              "games": 3,
+              "won": 1,
+              "draw": 0,
+              "lost": 2,
+              "goals": "8:16",
+              "points": 3
+            },
+            {
+              "place": 4,
+              "team": "Sasel 13.D-Jun. (J7)",
+              "games": 3,
+              "won": 0,
+              "draw": 0,
+              "lost": 3,
+              "goals": "6:16",
+              "points": 0
+            }
+          ]
         }
       ]
     },
     {
       "display_name": "tus BERNE 3.D",
-      "league_line": "D-Junioren Kreisliga · U13-KL 03 Herbst · Saison 2026/27",
+      "league_line": "D-Junioren Kreisturnier · U13-Single Winter · Saison 26/27",
       "last_game": {
         "date": "05.12.2026",
         "time": "13:35",
@@ -1684,69 +1970,148 @@
       "table": [
         {
           "place": 1,
-          "team": "Alstertal-Langenhorn 7.D-Jun. (A4)",
-          "games": 5,
-          "won": 4,
-          "draw": 0,
-          "lost": 1,
-          "goals": "26:20",
-          "points": 12
+          "team": "Farmsen 7.D-Jun. (A3)-S",
+          "games": 4,
+          "points": 12,
+          "goal_difference": 8
         },
         {
           "place": 2,
-          "team": "DUWO 08 1.D-Jun. (A1)",
-          "games": 5,
-          "won": 3,
-          "draw": 0,
-          "lost": 2,
-          "goals": "28:20",
-          "points": 9
+          "team": "Eilbek 4.D-Jun. (J3)-S",
+          "games": 4,
+          "points": 9,
+          "goal_difference": 4
         },
         {
-          "place": 3,
-          "team": "Nordlichter im NSV 1.D-Jun. (A1)",
-          "games": 5,
-          "won": 3,
-          "draw": 0,
-          "lost": 2,
-          "goals": "28:24",
-          "points": 9
+          "place": 2,
+          "team": "Meiendorf 1.D-Jun. (A1)-S",
+          "games": 4,
+          "points": 9,
+          "goal_difference": 4
         },
         {
           "place": 4,
           "team": "tus BERNE 3.D-Jun. (A2)-S",
-          "games": 5,
-          "won": 3,
-          "draw": 0,
-          "lost": 2,
-          "goals": "24:24",
-          "points": 9
+          "games": 4,
+          "points": 7,
+          "goal_difference": 2
         },
         {
           "place": 5,
-          "team": "Bergstedt 2.D-Jun. (A1)",
+          "team": "Condor 9.D (A5)-S",
           "games": 5,
-          "won": 1,
-          "draw": 1,
-          "lost": 3,
-          "goals": "21:28",
-          "points": 4
+          "points": 7,
+          "goal_difference": 0
         },
         {
           "place": 6,
-          "team": "Halstenbek-Rellingen 2.D-Jun. (A2)",
+          "team": "Walddörfer 3.D-Jun. (A2)-S",
           "games": 5,
-          "won": 0,
-          "draw": 1,
-          "lost": 4,
-          "goals": "19:30",
-          "points": 1
+          "points": 6,
+          "goal_difference": 0
+        },
+        {
+          "place": 7,
+          "team": "Einigkeit 12.D-Jun. (A5)-S",
+          "games": 3,
+          "points": 4,
+          "goal_difference": 0
+        },
+        {
+          "place": 8,
+          "team": "Eilbek 3.D-Jun. (A2)-S",
+          "games": 4,
+          "points": 4,
+          "goal_difference": -2
+        },
+        {
+          "place": 9,
+          "team": "Walddörfer 4.D-Jun. (A3)-S",
+          "games": 5,
+          "points": 1,
+          "goal_difference": -8
+        },
+        {
+          "place": 10,
+          "team": "Curslack-Neuengamme 2.D-Jun. (A1)-S",
+          "games": 0,
+          "points": 0,
+          "goal_difference": 0
+        }
+      ],
+      "table_verified": true,
+      "table_source": "https://www.fussball.de/spieltagsuebersicht/u13-single-winter-kreisebene-hamburg-d-junioren-kreisturnier-d-junioren-saison2627-hamburg/-/staffel/032LKO1L40000000VS5489BTVSIO88SN-C",
+      "table_archive": [
+        {
+          "league_line": "D-Junioren Kreisliga · U13-KL 03 Herbst · Saison 2026/27",
+          "table": [
+            {
+              "place": 1,
+              "team": "Alstertal-Langenhorn 7.D-Jun. (A4)",
+              "games": 5,
+              "won": 4,
+              "draw": 0,
+              "lost": 1,
+              "goals": "26:20",
+              "points": 12
+            },
+            {
+              "place": 2,
+              "team": "DUWO 08 1.D-Jun. (A1)",
+              "games": 5,
+              "won": 3,
+              "draw": 0,
+              "lost": 2,
+              "goals": "28:20",
+              "points": 9
+            },
+            {
+              "place": 3,
+              "team": "Nordlichter im NSV 1.D-Jun. (A1)",
+              "games": 5,
+              "won": 3,
+              "draw": 0,
+              "lost": 2,
+              "goals": "28:24",
+              "points": 9
+            },
+            {
+              "place": 4,
+              "team": "tus BERNE 3.D-Jun. (A2)-S",
+              "games": 5,
+              "won": 3,
+              "draw": 0,
+              "lost": 2,
+              "goals": "24:24",
+              "points": 9
+            },
+            {
+              "place": 5,
+              "team": "Bergstedt 2.D-Jun. (A1)",
+              "games": 5,
+              "won": 1,
+              "draw": 1,
+              "lost": 3,
+              "goals": "21:28",
+              "points": 4
+            },
+            {
+              "place": 6,
+              "team": "Halstenbek-Rellingen 2.D-Jun. (A2)",
+              "games": 5,
+              "won": 0,
+              "draw": 1,
+              "lost": 4,
+              "goals": "19:30",
+              "points": 1
+            }
+          ]
         }
       ]
     },
     {
       "display_name": "tus BERNE 4.D",
-      "league_line": "D-Junioren Kreisliga · U12-KL 09 Herbst · Saison 2026/27",
+      "league_line": "D-Junioren Kreisliga · U12-KL 09 Herbst · Saison 26/27",
       "last_game": {
         "date": "08.11.2026",
         "time": "09:00",
@@ -1762,63 +2127,65 @@
           "place": 1,
           "team": "Duvenstedt 1.D-Jun. (J1)",
           "games": 5,
+          "points": 13,
           "won": 4,
           "draw": 1,
           "lost": 0,
-          "goals": "32:19",
-          "points": 13
+          "goals": "32:19"
         },
         {
           "place": 2,
           "team": "Ahrensburg 2.D-Jun. (J2)",
           "games": 5,
+          "points": 12,
           "won": 4,
           "draw": 0,
           "lost": 1,
-          "goals": "30:20",
-          "points": 12
+          "goals": "30:20"
         },
         {
           "place": 3,
           "team": "tus BERNE 4.D-Jun. (J2)",
           "games": 5,
+          "points": 10,
           "won": 3,
           "draw": 1,
           "lost": 1,
-          "goals": "25:16",
-          "points": 10
+          "goals": "25:16"
         },
         {
           "place": 4,
           "team": "Meiendorf 2.D-Jun. (J1)",
           "games": 5,
+          "points": 6,
           "won": 2,
           "draw": 0,
           "lost": 3,
-          "goals": "27:22",
-          "points": 6
+          "goals": "27:22"
         },
         {
           "place": 5,
           "team": "Sasel 7.D-Jun. (J4)",
           "games": 5,
+          "points": 1,
           "won": 0,
           "draw": 1,
           "lost": 4,
-          "goals": "13:29",
-          "points": 1
+          "goals": "13:29"
         },
         {
           "place": 6,
           "team": "Farmsen 2.D-Jun. (J1)",
           "games": 5,
+          "points": 1,
           "won": 0,
           "draw": 1,
           "lost": 4,
-          "goals": "12:33",
-          "points": 1
+          "goals": "12:33"
         }
-      ]
+      ],
+      "table_verified": true,
+      "table_source": "https://www.fussball.de/spieltagsuebersicht/u12-kl-09-herbst-kreisebene-hamburg-d-junioren-kreisliga-d-junioren-saison2627-hamburg/-/staffel/031G9S7Q2O000004VS5489BTVVG7L386-G"
     }
   ]
 }

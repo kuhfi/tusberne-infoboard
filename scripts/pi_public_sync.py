@@ -238,6 +238,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--apply", action="store_true",
                         help="gepruefte Dateien in die Git-Arbeitskopie schreiben; kein Push")
+    parser.add_argument("--verified-football", action="store_true",
+                        help="Staffeln und Tabellen aus FUSSBALL.DE gemeinsam abgleichen")
     args = parser.parse_args()
 
     if not (REPO / ".git").exists():
@@ -326,6 +328,14 @@ def main():
     index["items"] = items
 
     football_path, football_bytes, team_count = football_export()
+    if args.verified_football:
+        from football_competitions import production_get, update_tables
+
+        previous = load_json(football_path) if football_path.is_file() else {}
+        football = update_tables(json.loads(football_bytes), previous, get=production_get)
+        if football["teams"] == previous.get("teams"):
+            football["generated_at"] = previous.get("generated_at") or football["generated_at"]
+        football_bytes = encoded(football)
     staged[football_path] = football_bytes
     staged[index_file] = encoded(index)
 
