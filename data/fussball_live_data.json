@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:31:51+01:00",
+  "generated_at": "2026-12-17T13:13:33+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -672,8 +672,8 @@
         "competition": "Kreisklasse",
         "home": "tus BERNE 1.Ü50",
         "away": "Alteng./​SC V. M./​Cursl.-N. 1.Ü50 SG",
-        "home_score": "0",
-        "away_score": "3",
+        "home_score": null,
+        "away_score": null,
         "status": "U"
       },
       "next_game": {
@@ -1909,8 +1909,8 @@
         "competition": "Bezirksliga",
         "home": "tus BERNE 7.D-Jun. (J4)",
         "away": "Sasel 5.D-Jun. (J2)",
-        "home_score": "5",
-        "away_score": "4",
+        "home_score": null,
+        "away_score": null,
         "status": null
       },
       "next_game": {
