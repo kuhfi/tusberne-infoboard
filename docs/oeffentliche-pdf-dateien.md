@@ -74,3 +74,14 @@ Rücknahme bei Bedarf durch gezieltes Revert dieses Commits; ursprünglicher
 HTML-Blob: `3d8e3541a0dbe27206cd5fd85a99809f55864c7a`.
 Der Pi-Publisher führt `intern/index.html` nicht in seiner Veröffentlichungsliste.
 Es wurden keine Pi-, Timer- oder Drive-Pfadänderungen vorgenommen.
+
+## Externe HFV-PDF-Verweise – 17.12.2026
+
+In `intern/index.html`, Bereich `#hfv-dfbnet`, wurde nur das Ziel des
+Links „Rahmenterminkalender 2026/2027“ geändert. Der alte Stand vom
+03.12.2026 wurde durch die [offizielle Fassung vom 16.12.2026](https://www.hfv.de/wp-content/uploads/2026/12/26-12-16-RTK-26_27.pdf) ersetzt.
+
+- Vorher: https://www.hfv.de/wp-content/uploads/2026/12/26-12-03-RTK-26_27.pdf
+- [Commit vom 17.12.2026, 07:46 Uhr MEZ](https://github.com/kuhfi/tusberne-infoboard/commit/ceea081b028cffd3173a22257405fce2aa5c368e)
+- **Geprüft:** Genau die eine URL wurde ausgetauscht, der übrige HTML-Inhalt blieb unverändert. Die veröffentlichte Seite zeigte den neuen Link; das Ziel war als zweiseitiges PDF mit dem neuen Stand abrufbar. Die einzelnen Termine wurden nicht geprüft.
+- **Rücknahme:** Gezielter Revert des Link-Commits bzw. Wiederherstellung nur dieser URL. Der alte HTML-Blob liegt in Git (`12495a0ae460fa488ba45fea1f5948842df77ec3`). Kein Eingriff in Pi, TV oder PDF-Synchronisierung.
