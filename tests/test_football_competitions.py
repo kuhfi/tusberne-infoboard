@@ -82,6 +82,22 @@ class CompetitionTests(unittest.TestCase):
         src = {fc.CLUB: club(SPRING, competing)}
         self.assertEqual(fc.update_tables(current(), {}, src.__getitem__), current())
 
+    def test_explicit_supplement_added_only_with_verified_rows_and_kept_offline(self):
+        league = "U12 BZL 01 Winter"
+        src = {fc.CLUB: club(league).replace("3.C-Jun. (J1)", "7.D-Jun. (J4)"),
+               url(0): page(league).replace(NAME, "tus BERNE 7.D-Jun. (J4)")}
+        merged = fc.update_tables(current(), {}, src.__getitem__)
+        self.assertEqual(len(merged["teams"]), 2)
+        self.assertEqual(merged["teams"][-1]["display_name"], "tus BERNE 7.D (J4)")
+        self.assertIn(league, merged["teams"][-1]["league_line"])
+        self.assertEqual(merged["teams"][-1]["table"][-1]["team"], "tus BERNE 7.D-Jun. (J4)")
+        def offline(_):
+            raise OSError("offline")
+        self.assertEqual(fc.update_tables(current(), merged, offline), merged)
+        self.assertEqual(fc.update_tables(current(), {}, offline), current())
+        # If the Pi later includes this team, never add a duplicate.
+        self.assertEqual(len(fc.update_tables(merged, merged, src.__getitem__)["teams"]), 2)
+
     def test_frontend_uses_label_and_rows_of_same_round(self):
         html = (path.parents[1] / "files/fussball-tabellen.html").read_text()
         self.assertIn("rows=t.table||[]", html)

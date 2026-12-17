@@ -1871,6 +1871,56 @@
       ],
       "table_verified": true,
       "table_source": "https://www.fussball.de/spieltagsuebersicht/u12-kl-09-herbst-kreisebene-hamburg-d-junioren-kreisliga-d-junioren-saison2627-hamburg/-/staffel/031G9S7Q2O000004VS5489BTVVG7L386-G"
+    },
+    {
+      "display_name": "tus BERNE 7.D (J4)",
+      "last_game": null,
+      "next_game": null,
+      "league_line": "D-Junioren Bezirksliga · U12 BZL 01 Winter · Saison 26/27",
+      "table": [
+        {
+          "place": 1,
+          "team": "Sasel 5.D-Jun. (J2)",
+          "games": 4,
+          "points": 9,
+          "won": 3,
+          "draw": 0,
+          "lost": 1,
+          "goals": "24:15"
+        },
+        {
+          "place": 2,
+          "team": "DUWO 08 3.D-Jun. (J1)",
+          "games": 3,
+          "points": 6,
+          "won": 2,
+          "draw": 0,
+          "lost": 1,
+          "goals": "20:8"
+        },
+        {
+          "place": 3,
+          "team": "Rahlstedt 7.D-Jun. (J4)",
+          "games": 3,
+          "points": 3,
+          "won": 1,
+          "draw": 0,
+          "lost": 2,
+          "goals": "12:15"
+        },
+        {
+          "place": 4,
+          "team": "tus BERNE 7.D-Jun. (J4)",
+          "games": 4,
+          "points": 3,
+          "won": 1,
+          "draw": 0,
+          "lost": 3,
+          "goals": "9:27"
+        }
+      ],
+      "table_verified": true,
+      "table_source": "https://www.fussball.de/spieltagsuebersicht/u12-bzl-01-winter-bezirksebene-hamburg-d-junioren-bezirksliga-d-junioren-saison2627-hamburg/-/staffel/032DIUVBVO000004VS5489BTVU989P58-G"
     }
   ]
 }

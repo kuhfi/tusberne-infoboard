@@ -230,6 +230,13 @@ def update_tables(current, previous, get=fetch):
             return ""
 
     sources = discover(attempt(CLUB), season)
+    # Diese Mannschaft fehlt bislang im Pi-Export. Nur mit einer passenden
+    # Feldstaffel aufnehmen; bei Ausfall eine schon gepruefte Tabelle behalten.
+    supplement = ("7", "d")
+    needs_supplement = not any(key(t["display_name"]) == supplement for t in teams)
+    if needs_supplement:
+        teams = [*teams, {"display_name": "tus BERNE 7.D (J4)",
+                          "last_game": None, "next_game": None}]
     selections = {}
     for t in teams:
         k = key(t["display_name"])
@@ -264,7 +271,8 @@ def update_tables(current, previous, get=fetch):
             for field in ("league_line", "table", "table_verified", "table_source"):
                 t[field] = old[field]
 
-        new_teams.append(t)
+        if not (needs_supplement and k == supplement) or t.get("table_verified"):
+            new_teams.append(t)
     return {**current, "teams": new_teams}
 
 
