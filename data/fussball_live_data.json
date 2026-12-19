@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:20:16+01:00",
+  "generated_at": "2026-12-19T20:10:16+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -1574,7 +1574,8 @@
         "home": "HT 16 1.D-Jun. (A1)",
         "away": "tus BERNE 1.D-Jun. (A1)",
         "home_score": null,
-        "away_score": null
+        "away_score": null,
+        "status": "AUSGEFALLEN"
       },
       "table": [
         {
