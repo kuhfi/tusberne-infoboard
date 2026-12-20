@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:10:16+01:00",
+  "generated_at": "2026-12-20T17:00:16+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -1559,15 +1559,6 @@
       "display_name": "tus BERNE 1.D",
       "league_line": "D-Junioren Verbandsliga · U13-OL 02 Herbst · Saison 26/27",
       "last_game": {
-        "date": "05.12.2026",
-        "time": "18:00",
-        "competition": "Bezirksfreundschaftsspiele",
-        "home": "tus BERNE 1.D-Jun. (A1)",
-        "away": "Niedersachsen Döhren",
-        "home_score": "4",
-        "away_score": "1"
-      },
-      "next_game": {
         "date": "20.12.2026",
         "time": "14:00",
         "competition": "Bezirksfreundschaftsspiele",
@@ -1577,6 +1568,7 @@
         "away_score": null,
         "status": "AUSGEFALLEN"
       },
+      "next_game": null,
       "table": [
         {
           "place": 1,
