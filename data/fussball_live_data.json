@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:50:16+01:00",
+  "generated_at": "2026-12-31T14:40:17+01:00",
   "teams": [
     {
       "display_name": "tus BERNE 1.Hr.",
@@ -1376,11 +1376,11 @@
         "away_score": "2"
       },
       "next_game": {
-        "date": "23.01.2027",
-        "time": "09:00",
-        "competition": "Kreisliga",
-        "home": "Concordia 4.C-Jun. (J2)",
-        "away": "tus BERNE 3.C-Jun. (J1)",
+        "date": "17.01.2027",
+        "time": "11:00",
+        "competition": "Kreisfreundschaftsspiele",
+        "home": "tus BERNE 3.C-Jun. (J1)",
+        "away": "TSV Trittau",
         "home_score": null,
         "away_score": null
       },

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T06:31:31+01:00",
+  "generated_at": "2026-12-31T14:40:39+01:00",
   "period": {
     "weeks": [
       {
@@ -13,5 +13,18 @@
       }
     ]
   },
-  "games": []
+  "games": [
+    {
+      "date": "2027-01-10",
+      "time": "11:00",
+      "kind": "Freundschaftsspiel",
+      "league": "Kreisfreundschaftsspiele",
+      "home": "tus BERNE 1.E (A1)",
+      "away": "Meiendorf 1.E (A1)",
+      "home_cabin": "1",
+      "guest_cabin": "3",
+      "sr_cabin": "SR1",
+      "festival": false
+    }
+  ]
 }
